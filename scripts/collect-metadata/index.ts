@@ -101,6 +101,10 @@ export async function runCollectMetadata({
   logger.info("Starting unified metadata collection...");
   resetRepositoryApiMetrics();
 
+  if (FORCE_REFRESH) {
+    logger.info("Refreshing repository metadata without using cached API responses.");
+  }
+
   if (!process.env.GITHUB_TOKEN) {
     logger.warn("GITHUB_TOKEN is not set. Rate limits will be strict and processing may be slow.");
   }

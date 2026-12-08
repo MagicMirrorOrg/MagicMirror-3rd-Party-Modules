@@ -73,10 +73,12 @@ The pipeline implements intelligent caching and skip logic to avoid redundant wo
 
 | Scope             | Optimization     | Current Behavior                                                                           | Why It Helps                                                         |
 | ----------------- | ---------------- | ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------- |
-| Metadata          | API cache TTL    | Reuses recent host API responses during `collect-metadata`                                 | Reduces external API traffic                                         |
+| Metadata          | API cache TTL    | Reuses recent host API responses unless `FORCE_REFRESH=true`                               | Reduces external API traffic                                         |
 | Module processing | Clone reuse      | Reuses fresh repositories in `modules/`; `modules_temp/` is temporary staging only         | Avoids unnecessary full re-clones                                    |
 | Module processing | Task pool        | Dispatches one module per task to a bounded child-process pool                             | Limits active processes and isolates timeouts/crashes per module     |
 | Analysis cache    | Cache read/write | Worker-compatible `moduleCache.json` drives skip/read/write/prune in `parallel-processing` | Restores second-run skip behavior while preserving worker throughput |
+
+Scheduled and manual container builds set `FORCE_REFRESH=true` so a cached commit timestamp cannot hide module updates. The previous catalogue remains available as a fallback if requests fail. Push test builds still use the API cache. The analysis cache remains enabled for all of these builds.
 
 ---
 

@@ -1,7 +1,7 @@
 import { deepEqual, equal, ok, rejects } from "node:assert/strict";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { join, resolve } from "node:path";
-import { mkdir, mkdtemp, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import process from "node:process";
 import { test } from "node:test";
 import { tmpdir } from "node:os";
@@ -31,6 +31,67 @@ test("local-only metadata uses the previous catalogue and discards old findings"
 test("local-only metadata fails without a previous catalogue", async () => {
   const { runCollectMetadata } = await import("../index.ts");
   await rejects(runCollectMetadata({ localOnly: true, previousModulesMap: new Map() }), /requires an existing website\/data\/modules\.json/u);
+});
+
+test("forced metadata refresh picks up a new commit despite a valid API cache entry", async (context) => {
+  const tempRoot = await mkdtemp(join(tmpdir(), "collect-metadata-refresh-test-"));
+  context.after(() => rm(tempRoot, { recursive: true, force: true }));
+  const cacheDir = join(tempRoot, "website", "data", "cache");
+  const cachePath = join(cacheDir, "repository-api-cache.json");
+  const repoId = "example/MMM-Refresh";
+  const oldCommit = "2026-01-01T00:00:00Z";
+  const newCommit = "2026-01-02T00:00:00Z";
+  const now = Date.now();
+  await mkdir(cacheDir, { recursive: true });
+  await writeFile(cachePath, JSON.stringify({
+    version: "repository-api/v3",
+    generatedAt: new Date(now).toISOString(),
+    entries: {
+      [repoId]: {
+        updatedAt: new Date(now).toISOString(),
+        expiresAt: new Date(now + 60_000).toISOString(),
+        ttlMs: 60_000,
+        value: { lastCommit: oldCommit }
+      }
+    }
+  }));
+
+  const previousCwd = process.cwd();
+  const { FORCE_REFRESH: previousRefresh, GITHUB_TOKEN: previousToken } = process.env;
+  const fetch = context.mock.method(globalThis, "fetch", (url) => {
+    equal(url, "https://api.github.com/graphql");
+    return Response.json({ data: { repo0: { defaultBranchRef: { target: { committedDate: newCommit } } } } });
+  });
+  const markdown = `
+### Test
+| [MMM-Refresh](https://github.com/example/MMM-Refresh) | [example](https://github.com/example) | Test module |
+`;
+  process.chdir(tempRoot);
+  process.env.GITHUB_TOKEN = "test-token";
+
+  try {
+    const moduleUrl = pathToFileURL(join(projectRoot, "scripts", "collect-metadata", "index.ts")).href;
+    for (const [forceRefresh, expectedCommit, expectedCalls] of [["false", oldCommit, 0], ["true", newCommit, 1]]) {
+      process.env.FORCE_REFRESH = forceRefresh;
+      const { runCollectMetadata } = await import(`${moduleUrl}?forceRefresh=${forceRefresh}`);
+      const { modules: [module] } = await runCollectMetadata({ markdown, previousModulesMap: new Map() });
+      equal(module.lastCommit, expectedCommit);
+      equal(fetch.mock.callCount(), expectedCalls);
+    }
+    const persistedCache = JSON.parse(await readFile(cachePath, "utf8"));
+    equal(persistedCache.entries[repoId].value.lastCommit, newCommit);
+  }
+  finally {
+    process.chdir(previousCwd);
+    for (const [key, value] of [["FORCE_REFRESH", previousRefresh], ["GITHUB_TOKEN", previousToken]]) {
+      if (typeof value === "string") {
+        process.env[key] = value;
+      }
+      else {
+        delete process.env[key];
+      }
+    }
+  }
 });
 
 test("runCollectMetadata retries repositories even when a stale negative cache entry exists", async () => {

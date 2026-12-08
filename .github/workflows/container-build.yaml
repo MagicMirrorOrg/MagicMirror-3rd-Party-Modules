@@ -73,15 +73,16 @@ jobs:
       - name: Build container
         run: |
           VERSION="${GITHUB_SHA::12}"
-          RUN_KIND="${{ github.event_name }}"
-          case "$RUN_KIND" in
-            workflow_dispatch|schedule)
+          case "$CACHE_SCOPE" in
+            full)
               # full run (manual trigger or cron) – build and push the image with ref-specific tag
+              FORCE_REFRESH=true
               REPO="$(echo "$GITHUB_REPOSITORY" | tr "[:upper:]" "[:lower:]")"
               PARAMS="--output type=image,\"name=ghcr.io/${REPO}:${{ github.ref_name }}\",push=true"
               ;;
             *)
               # lightweight fallback (e.g. push event) – skip image push and use reduced wiki dataset
+              FORCE_REFRESH=false
               PARAMS="--output type=image,push=false --opt build-arg:WIKI_FILE=website/test/3rd-Party-Modules.md"
               ;;
           esac
@@ -96,6 +97,7 @@ jobs:
             --local context=. \
             --local dockerfile=container \
             --opt build-arg:GITHUB_TOKEN=${{ secrets.GITHUB_TOKEN }} \
+            --opt build-arg:FORCE_REFRESH="$FORCE_REFRESH" \
             --opt build-arg:ASSET_VERSION="$VERSION" \
             --opt build-arg:CATALOGUE_REVISION="$GITHUB_SHA" \
             $PARAMS \
