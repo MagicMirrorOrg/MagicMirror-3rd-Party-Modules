@@ -19,29 +19,7 @@ jobs:
     timeout-minutes: 60
     env:
       CACHE_SCOPE: ${{ (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule') && 'full' || 'test' }}
-    container:
-      image: moby/buildkit:latest
-      options: --privileged
     steps:
-      - name: Ensure GNU tar is available
-        run: |
-          if command -v tar >/dev/null 2>&1; then
-            if tar --version 2>/dev/null | grep -qi "gnu tar"; then
-              echo "GNU tar already present"; exit 0;
-            fi
-          fi
-          if command -v apt-get >/dev/null 2>&1; then
-            apt-get update
-            DEBIAN_FRONTEND=noninteractive apt-get install -y tar
-          elif command -v apk >/dev/null 2>&1; then
-            apk add --no-cache tar
-          elif command -v yum >/dev/null 2>&1; then
-            yum install -y tar
-          else
-            echo "Unable to install GNU tar: unsupported package manager" >&2
-            exit 1
-          fi
-          command -v tar >/dev/null 2>&1 || { echo "tar still missing" >&2; exit 1; }
       - name: Checkout code
         uses: actions/checkout@v7
       - name: Restore repository API cache
@@ -70,38 +48,47 @@ jobs:
             catalogue-v1-${{ env.CACHE_SCOPE }}-
       - name: Ensure cache directory exists
         run: mkdir -p website/data/cache
-      - name: Build container
+      - name: Configure container build
+        id: build-config
         run: |
-          VERSION="${GITHUB_SHA::12}"
-          case "$CACHE_SCOPE" in
-            full)
-              # full run (manual trigger or cron) – build and push the image with ref-specific tag
-              FORCE_REFRESH=true
-              REPO="$(echo "$GITHUB_REPOSITORY" | tr "[:upper:]" "[:lower:]")"
-              PARAMS="--output type=image,\"name=ghcr.io/${REPO}:${{ github.ref_name }}\",push=true"
-              ;;
-            *)
-              # lightweight fallback (e.g. push event) – skip image push and use reduced wiki dataset
-              FORCE_REFRESH=false
-              PARAMS="--output type=image,push=false --opt build-arg:WIKI_FILE=website/test/3rd-Party-Modules.md"
-              ;;
-          esac
-          # registry credentials
-          export DOCKER_CONFIG="$(pwd)/container"
-          echo "{\"auths\":{\"ghcr.io\":{\"auth\":\"$(echo -n ${{ github.actor }}:${{ secrets.GITHUB_TOKEN }} | base64 -w 0)\"}}}" > $DOCKER_CONFIG/config.json
-          echo "ASSET_VERSION=$VERSION"
-          # build
-          buildctl-daemonless.sh build \
-            --progress plain \
-            --frontend=dockerfile.v0 \
-            --local context=. \
-            --local dockerfile=container \
-            --opt build-arg:GITHUB_TOKEN=${{ secrets.GITHUB_TOKEN }} \
-            --opt build-arg:FORCE_REFRESH="$FORCE_REFRESH" \
-            --opt build-arg:ASSET_VERSION="$VERSION" \
-            --opt build-arg:CATALOGUE_REVISION="$GITHUB_SHA" \
-            $PARAMS \
-            --output type=local,dest=build-output
+          {
+            echo "asset-version=${GITHUB_SHA::12}"
+            echo "force-refresh=$([[ "$CACHE_SCOPE" == full ]] && echo true || echo false)"
+            echo "wiki-file=$([[ "$CACHE_SCOPE" == full ]] && echo "" || echo website/test/3rd-Party-Modules.md)"
+          } >> "$GITHUB_OUTPUT"
+
+          {
+            echo "outputs<<EOF"
+            echo "type=local,dest=build-output"
+            if [[ "$CACHE_SCOPE" == full ]]; then
+              echo "type=image,name=ghcr.io/${GITHUB_REPOSITORY,,}:${GITHUB_REF_NAME},push=true"
+            fi
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v4
+      - name: Log in to GitHub Container Registry
+        if: env.CACHE_SCOPE == 'full'
+        uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build container
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          file: container/Dockerfile
+          secrets: |
+            github_token=${{ secrets.GITHUB_TOKEN }}
+          build-args: |
+            FORCE_REFRESH=${{ steps.build-config.outputs.force-refresh }}
+            WIKI_FILE=${{ steps.build-config.outputs.wiki-file }}
+            ASSET_VERSION=${{ steps.build-config.outputs.asset-version }}
+            CATALOGUE_REVISION=${{ github.sha }}
+          outputs: ${{ steps.build-config.outputs.outputs }}
+      - name: Collect build output
+        run: |
           # The local exporter writes the final image filesystem; our website
           # data lives under /usr/share/nginx/website (see container/Dockerfile).
           # The pipeline always writes both of these files, so a missing file

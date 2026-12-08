@@ -4,15 +4,17 @@ WORKDIR /workspace
 
 COPY . .
 
-ARG GITHUB_TOKEN WIKI_FILE ASSET_VERSION CATALOGUE_REVISION FORCE_REFRESH
+ARG WIKI_FILE ASSET_VERSION CATALOGUE_REVISION FORCE_REFRESH
 
-RUN <<EOF
+RUN --mount=type=secret,id=github_token <<EOF
 set -e
-export GITHUB_TOKEN="${GITHUB_TOKEN}"
 export FORCE_REFRESH="${FORCE_REFRESH}"
 export PIPELINE_CATALOGUE_REVISION="${CATALOGUE_REVISION}"
 export SKIP_INSTALL_SIMPLE_GIT_HOOKS=1
 npm clean-install
+if [ -f /run/secrets/github_token ]; then
+	export GITHUB_TOKEN="$(cat /run/secrets/github_token)"
+fi
 node --run all
 
 # Replace cache-busting placeholder with the current commit SHA for deployed assets.
