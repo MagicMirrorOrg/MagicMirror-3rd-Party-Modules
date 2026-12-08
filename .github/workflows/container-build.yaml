@@ -149,6 +149,9 @@ jobs:
             website/images
           key: repository-api-v2-${{ env.CACHE_SCOPE }}-${{ github.ref_name }}-${{ github.run_id }}
 
+  # Keep validation independent: a reported skipped module must not prevent the
+  # catalogue image from being built and pushed. The job result still marks
+  # the pipeline run as failed and preserves a diagnostic report.
   validate-skipped-modules:
     needs: build
     runs-on: ubuntu-slim
