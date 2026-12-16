@@ -280,6 +280,38 @@ test("analyzer accepts biome config as linting setup", async () => {
   assert.equal(issues.some(issue => issue.includes("lint script in package.json does not contain `eslint`")), false);
 });
 
+test("analyzer accepts XO configuration", async (context) => {
+  const moduleRoot = await createTempModule();
+  context.after(() => fsPromises.rm(moduleRoot, { recursive: true, force: true }));
+  await fsPromises.writeFile(join(moduleRoot, "xo.config.js"), "export default {};\n");
+  await fsPromises.writeFile(
+    join(moduleRoot, "package.json"),
+    JSON.stringify({
+      name: "mmm-xo-test",
+      version: "1.0.0"
+    })
+  );
+
+  const files = [
+    join(moduleRoot, "README.md"),
+    join(moduleRoot, "CHANGELOG.md"),
+    join(moduleRoot, "CODE_OF_CONDUCT.md"),
+    join(moduleRoot, "LICENSE.md"),
+    join(moduleRoot, "xo.config.js"),
+    join(moduleRoot, "package.json")
+  ];
+
+  const result = await analyzeModule(
+    moduleRoot,
+    "MMM-XO-Test",
+    "https://github.com/example/MMM-XO-Test",
+    files
+  );
+
+  const issues = formatIssues(result.issues);
+  assert.equal(issues.some(issue => issue.includes("No linter configuration was found")), false);
+});
+
 test("analyzer preserves ESLint setup findings for multiple and unreadable manifests", async (context) => {
   const moduleRoot = await createTempModule();
   context.after(() => fsPromises.rm(moduleRoot, { recursive: true, force: true }));
