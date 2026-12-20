@@ -39,7 +39,7 @@ async function runModuleAnalyzer(module: ModuleInput, config: ProcessModuleConfi
         analysisIssues: [createIssue("Error", "Unable to read module files for analysis")]
       };
     }
-    const result = await performModuleAnalysis(cloneDir, module.name, module.url, files);
+    const result = await performModuleAnalysis(cloneDir, module.name, module.url, files, module.branch);
     return { analysisIssues: result.issues };
   }
   catch (error) {

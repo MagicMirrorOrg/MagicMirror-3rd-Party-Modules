@@ -302,6 +302,13 @@ const RULE_DEFINITIONS: RuleDefinition[] = [
     description: "Consider renaming the `master` default branch to `main`."
   },
   {
+    id: "repo-recommend-stale-master-link",
+    scope: "module-analysis",
+    patterns: ["repository link to old master branch"],
+    category: "Recommendation",
+    description: "Update own repository links that still reference `master` after the default branch changed."
+  },
+  {
     id: "text-recommend-actions-checkout",
     scope: "module-analysis",
     patterns: [`actions/checkout@vN where N < ${WORKFLOW_VERSION_POLICY.actions["actions/checkout"].currentMajor}`],

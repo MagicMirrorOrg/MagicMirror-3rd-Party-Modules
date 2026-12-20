@@ -4,6 +4,7 @@ import { join } from "node:path";
 import { loadPreviousModules } from "../module-list.ts";
 import { test } from "node:test";
 import { tmpdir } from "node:os";
+import { validateStageFile } from "../../lib/schemaValidator.ts";
 import { writePublishedCatalogueOutputs } from "../module-catalogue-output.ts";
 
 async function createProjectRoot (prefix = "module-catalogue-output-test-") {
@@ -15,9 +16,11 @@ async function createProjectRoot (prefix = "module-catalogue-output-test-") {
 function createProcessedModule (overrides = {}) {
   return {
     category: "Test",
+    description: "A test module.",
     id: "owner/module-a",
     issues: [],
     maintainer: "Owner",
+    maintainerURL: "https://github.com/owner",
     name: "module-a",
     url: "https://github.com/owner/module-a",
     ...overrides
@@ -42,6 +45,8 @@ test("writePublishedCatalogueOutputs writes outputs on first publish and reports
   equal(result.wroteOutputs, true);
   equal(modules.modules[0].branch, "master");
   equal(minifiedModules.modules[0].branch, "master");
+  await validateStageFile("modules.final", result.modulesJsonPath);
+  await validateStageFile("modules.min", result.modulesMinPath);
   ok(result.changeSummary);
   equal(result.changeSummary.hasChanges, true);
   equal(result.changeSummary.addedCount, 1);

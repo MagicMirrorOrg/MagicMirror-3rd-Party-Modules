@@ -246,6 +246,9 @@
               "null"
             ]
           },
+          "branch": {
+            "type": "string"
+          },
           "tags": {
             "type": "array",
             "minItems": 1,

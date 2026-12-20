@@ -218,7 +218,8 @@ export async function analyzeModule(
   modulePath: string,
   moduleName: string,
   moduleUrl: string,
-  files: string[]
+  files: string[],
+  defaultBranch?: string | null
 ): Promise<AnalysisResult> {
   const issues: Issue[] = [];
   const moduleRepoId = getRepositoryId(moduleUrl);
@@ -304,6 +305,22 @@ export async function analyzeModule(
     const relativePath = filePath.startsWith(modulePath)
       ? filePath.slice(modulePath.length).replace(/^\/+/, "")
       : filePath;
+
+    if (defaultBranch && defaultBranch !== "master") {
+      const ownRepositoryUrl = moduleUrl.replace(/\.git$/u, "").replace(/\/$/u, "");
+      const escapedRepositoryUrl = ownRepositoryUrl.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&");
+      const staleBranchPattern = new RegExp(`${escapedRepositoryUrl}/(?:-?/)?(?:blob|tree|src)/master/`, "u");
+      if (staleBranchPattern.test(content)) {
+        const rule = getRuleById("repo-recommend-stale-master-link");
+        if (rule) {
+          issues.push(createIssue(
+            rule.category,
+            `In \`${relativePath}\`: the repository link still uses the old \`master\` branch while the default branch is \`${defaultBranch}\`. Update the link.`,
+            { ruleId: rule.id, severity: rule.severity }
+          ));
+        }
+      }
+    }
 
     if (!isExcludedForMomentScan(modulePath, filePath) && !filenameLower.endsWith(".min.js")) {
       if (MOMENT_USAGE_REGEX.test(content) || MOMENT_CORE_INDICATOR_REGEX.test(content)) {
