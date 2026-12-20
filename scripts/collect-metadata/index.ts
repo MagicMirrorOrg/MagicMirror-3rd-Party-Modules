@@ -14,22 +14,17 @@ import fs from "node:fs";
 import { loadPreviousModules } from "../shared/module-list.ts";
 import { parseModuleList } from "./parser.ts";
 import type { ParsedModuleEntry } from "./parser.ts";
+import { validateRegistryDirectory } from "../module-submission/validate-registry.ts";
 import path from "node:path";
 import process from "node:process";
 
 type EnrichedModule = ParsedModuleEntry;
 
-interface FetchTextResult {
-  data: string;
-  ok: boolean;
-  status: number;
-  statusText?: string;
-}
-
 interface RunCollectMetadataOptions {
   localOnly?: boolean;
   markdown?: string;
   previousModulesMap?: Map<string, EnrichedModule>;
+  registryRoot?: string;
 }
 
 interface RunCollectMetadataResult {
@@ -38,7 +33,6 @@ interface RunCollectMetadataResult {
 
 const logger = createLogger({ name: "collect-metadata" });
 
-const WIKI_URL = "https://raw.githubusercontent.com/wiki/MagicMirrorOrg/MagicMirror/3rd-Party-Modules.md";
 const REPOSITORY_CACHE_PATH = path.join("website", "data", "cache", "repository-api-cache.json");
 const REPOSITORY_CACHE_TTL_MS = 1000 * 60 * 60 * 24 * 3; // 3 days
 const FORCE_REFRESH = process.env.FORCE_REFRESH === "true";
@@ -56,28 +50,34 @@ const repositoryCache = createPersistentCache({
   version: "repository-api/v3"
 });
 
-/**
- * Fetch the raw Markdown content from the Wiki or a local file.
- */
-async function fetchMarkdown(): Promise<string> {
-  const wikiFile = process.env.WIKI_FILE;
-  if (wikiFile) {
-    logger.info(`Reading module list from local file: ${wikiFile}`);
-    return fs.readFileSync(wikiFile, "utf8");
+function toCollectedModule(module: ReturnType<typeof validateRegistryDirectory>[number]["module"]): EnrichedModule {
+  const repositoryId = getRepositoryId(module.url);
+  if (!repositoryId) {
+    throw new Error(`Cannot derive repository identity from ${module.url}`);
   }
-
-  logger.info(`Fetching module list from Wiki: ${WIKI_URL}`);
-  const result = await httpClient.getText(WIKI_URL) as FetchTextResult;
-  if (!result.ok) {
-    throw new Error(`Failed to fetch Wiki: ${result.status} ${result.statusText}`);
+  const parsedUrl = new URL(module.url);
+  const owner = parsedUrl.pathname.split("/").filter(Boolean)[0];
+  const collectedModule: EnrichedModule = {
+    category: module.category,
+    description: module.description,
+    id: repositoryId,
+    issues: [],
+    maintainer: module.maintainer,
+    maintainerURL: `${parsedUrl.origin}/${owner}`,
+    name: module.name,
+    url: module.url
+  };
+  if (module.outdated) {
+    collectedModule.outdated = module.outdated;
   }
-  return result.data;
+  return collectedModule;
 }
 
 export async function runCollectMetadata({
   localOnly = false,
   markdown,
-  previousModulesMap = loadPreviousModules<EnrichedModule>()
+  previousModulesMap = loadPreviousModules<EnrichedModule>(),
+  registryRoot
 }: RunCollectMetadataOptions = {}): Promise<RunCollectMetadataResult> {
   if (localOnly) {
     if (previousModulesMap.size === 0) {
@@ -100,14 +100,22 @@ export async function runCollectMetadata({
     logger.warn("GITHUB_TOKEN is not set. Rate limits will be strict and processing may be slow.");
   }
 
-  const markdownSource = typeof markdown === "string" ? markdown : await fetchMarkdown();
-  const { modules } = parseModuleList(markdownSource);
-  logger.info(`Parsed ${modules.length} modules from Wiki.`);
+  let modules: EnrichedModule[];
+  if (typeof markdown === "string") {
+    modules = parseModuleList(markdown).modules;
+  }
+  else {
+    modules = validateRegistryDirectory(registryRoot).map(({ module }) => toCollectedModule(module));
+    logger.info(`Loaded ${modules.length} modules from registry.`);
+  }
 
-  for (const module of modules) {
-    if (module.category === "Outdated Modules" && !module.outdated) {
-      module.outdated = "This module is marked as outdated in the official module list.";
-    }
+  if (process.env.WIKI_FILE && typeof markdown !== "string") {
+    const selectedIds = new Set(parseModuleList(fs.readFileSync(process.env.WIKI_FILE, "utf8")).modules.map(module => module.id));
+    modules = modules.filter(module => selectedIds.has(module.id));
+    logger.info(`Selected ${modules.length} registry modules from WIKI_FILE.`);
+  }
+  if (modules.length === 0) {
+    throw new Error("Registry is empty; refusing to publish an incomplete catalogue.");
   }
 
   await repositoryCache.load();

@@ -21,7 +21,7 @@ npm install
 
 ## Running the pipeline
 
-Use the canonical helper scripts from `package.json` or call the orchestrator directly:
+Use the canonical helper scripts from `package.json`. A full run bootstraps the registry from the wiki before the orchestrator reads registry entries; a local-only run skips the bootstrap:
 
 | Scope              | Command                          | Purpose                                                   |
 | ------------------ | -------------------------------- | --------------------------------------------------------- |
@@ -37,7 +37,7 @@ The orchestrator is the only pipeline CLI. Use `node --run all` for the full ref
 - **Worker count**: pass `--workers=<number>`.
 - **Cache bypass**: pass `--no-cache` to the processing stage.
 - **Machine-readable logs**: set `LOG_FORMAT=json`.
-- **Debug a small source list**: set `WIKI_FILE=path/to/3rd-Party-Modules.md` before the full run.
+- **Debug a small source list**: set `WIKI_FILE=path/to/3rd-Party-Modules.md` before the full run. The registry is updated from that subset without pruning unrelated files, and the pipeline processes only the selected registry entries.
 
 ### Stage details
 

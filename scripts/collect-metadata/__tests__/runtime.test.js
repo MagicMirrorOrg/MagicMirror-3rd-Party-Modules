@@ -97,6 +97,56 @@ test("forced metadata refresh picks up a new commit despite a valid API cache en
   }
 });
 
+test("full metadata collection reads the synchronized registry", async (context) => {
+  const tempRoot = await mkdtemp(join(tmpdir(), "collect-metadata-registry-test-"));
+  context.after(() => rm(tempRoot, { recursive: true, force: true }));
+  const registryRoot = join(tempRoot, "module-submissions", "registry");
+  const entryDir = join(registryRoot, "github.com", "example");
+  await mkdir(entryDir, { recursive: true });
+  await writeFile(join(entryDir, "MMM-Registry.json"), `${JSON.stringify({
+    category: "Utilities",
+    description: "From the registry",
+    maintainer: "Example",
+    name: "MMM-Registry",
+    url: "https://github.com/example/MMM-Registry"
+  })}\n`, "utf8");
+
+  const previousCwd = process.cwd();
+  const previousToken = process.env.GITHUB_TOKEN;
+  process.chdir(tempRoot);
+  process.env.GITHUB_TOKEN = "test-token";
+  context.mock.method(globalThis, "fetch", () => Response.json({
+    data: {
+      repo0: {
+        defaultBranchRef: { target: { committedDate: "2026-01-01T00:00:00Z" } },
+        hasIssuesEnabled: true,
+        isArchived: false,
+        isDisabled: false,
+        licenseInfo: { spdxId: "MIT" },
+        pushedAt: "2026-01-01T00:00:00Z",
+        stargazerCount: 2,
+        watchers: { totalCount: 3 }
+      }
+    }
+  }));
+
+  try {
+    const moduleUrl = `${pathToFileURL(join(projectRoot, "scripts", "collect-metadata", "index.ts")).href}?registry=${Date.now()}`;
+    const { runCollectMetadata } = await import(moduleUrl);
+    const { modules } = await runCollectMetadata({ previousModulesMap: new Map(), registryRoot });
+    equal(modules.length, 1);
+    equal(modules[0].name, "MMM-Registry");
+    equal(modules[0].description, "From the registry");
+  } finally {
+    process.chdir(previousCwd);
+    if (typeof previousToken === "string") {
+      process.env.GITHUB_TOKEN = previousToken;
+    } else {
+      delete process.env.GITHUB_TOKEN;
+    }
+  }
+});
+
 test("runCollectMetadata retries repositories even when a stale negative cache entry exists", async () => {
   const tempRoot = await mkdtemp(join(tmpdir(), "collect-metadata-runtime-test-"));
   const cacheDir = join(tempRoot, "website", "data", "cache");

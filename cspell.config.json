@@ -87,6 +87,7 @@
     "node_modules/",
     "modules/",
     "modules_temp/",
+    "module-submissions/registry/**",
     "website/**",
     "eslint-config-DEBUG.json",
     "container/",

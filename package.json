@@ -28,10 +28,12 @@
   },
   "scripts": {
     "start": "node scripts/menu.ts",
-    "all": "node scripts/orchestrator/index.ts",
+    "all": "node scripts/orchestrator/entry.ts",
     "all:local": "node scripts/orchestrator/index.ts --local-only",
     "docs:rules": "node scripts/check-modules/generate-rule-docs.js",
     "fixtures": "node scripts/fixtures.ts",
+    "registry:bootstrap-wiki": "node scripts/module-submission/bootstrap-wiki-registry.ts",
+    "registry:validate": "node scripts/module-submission/validate-registry.ts",
     "release:validate": "node scripts/validate_release_artifacts.ts",
     "lint": "eslint && prettier --check .",
     "lint:fix": "eslint --fix && prettier . --write",

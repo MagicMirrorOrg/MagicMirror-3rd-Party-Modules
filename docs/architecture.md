@@ -4,7 +4,7 @@ Visibility into the automation that builds and publishes the third-party module 
 
 ## Pipeline
 
-The supported production pipeline is orchestrated via `node scripts/orchestrator/index.ts` (also exposed as `node --run all`). The orchestrator drives three stages: metadata collection, parallel module processing, and publication.
+The supported production pipeline entry point is `node --run all`, which runs `scripts/orchestrator/entry.ts`. During migration, the entry point synchronizes the per-module registry from the wiki and then starts the three orchestrator stages: metadata collection, parallel module processing, and publication.
 
 ### Stage Overview
 
@@ -19,9 +19,11 @@ The supported production pipeline is orchestrated via `node scripts/orchestrator
 ```mermaid
 flowchart TB
   orchestrator[[Orchestrator<br>3-stage execution]]
+  wiki[("Wiki source during migration")] --> bootstrap{{"Bootstrap registry"}}
+  bootstrap --> registry[("Per-module registry")]
 
   subgraph metadataPhase["Phase 1: Metadata Collection"]
-    seed[("Wiki module list<br>or WIKI_FILE")] --> collect{{"1. Collect metadata"}}
+    registry --> collect{{"1. Collect metadata"}}
     previous[("Previous modules.json")] --> collect
     hosts["Repository host APIs"] <--> collect
     apiCache[("repository-api-cache.json")] <--> collect
@@ -49,12 +51,12 @@ flowchart TB
   orchestrator -.controls.-> publish
 ```
 
-This shows the normal run; `--local-only` uses the previous catalogue and existing clones without fetching the wiki or repository metadata. Markdown generation normally receives statistics in memory and falls back to `stats.json` if they are unavailable.
+This shows the normal transition run: the wiki is synchronized into registry files before the orchestrator reads them. `--local-only` skips the bootstrap, uses the previous catalogue, and avoids repository metadata requests. Markdown generation normally receives statistics in memory and falls back to `stats.json` if they are unavailable.
 
 ### Key Features
 
-- **Orchestrator**: `scripts/orchestrator/index.ts` parses CLI options once and calls the three stages in order
-- **Metadata Collection**: `collect-metadata/index.ts` coordinates source parsing and cache lifecycle; host batching, fallbacks, and recovery live in `scripts/repository-api/enrich.ts`
+- **Pipeline Entry Point**: `scripts/orchestrator/entry.ts` parses CLI options and runs the wiki-to-registry bootstrap unless `--local-only` is set; `index.ts` then executes the three stages
+- **Metadata Collection**: `collect-metadata/index.ts` validates and reads registry files, optionally filtering them for `WIKI_FILE`; host batching, fallbacks, and recovery live in `scripts/repository-api/enrich.ts`
 - **Worker Pool Stage**: `parallel-processing` encapsulates clone, enrich, image, and analysis work behind a single supported stage
 - **Publication Stage**: `publish` writes and validates the JSON artifacts before generating the Markdown report from the in-memory analysis payload
 - **Typed Module Contract**: Metadata, workers, IPC, aggregation, and Markdown share the module shape from `scripts/shared/module.ts`
@@ -83,7 +85,7 @@ No persisted intermediate stage boundary remains. Stage handoffs are fully in-me
 
 ## Execution
 
-Run the complete pipeline with `node --run all` or `node scripts/orchestrator/index.ts`. The stages run sequentially and stop on the first failure; there is no partial-stage CLI. During publication, AJV validates `issues.json`, `modules.json`, `modules.min.json`, and `stats.json` against the schemas in `dist/schemas/` before Markdown is generated.
+Run the complete pipeline with `node --run all`. Directly calling `node scripts/orchestrator/index.ts` is only appropriate when the registry has already been synchronized. The stages run sequentially and stop on the first failure; there is no partial-stage CLI. During publication, AJV validates `issues.json`, `modules.json`, `modules.min.json`, and `stats.json` against the schemas in `dist/schemas/` before Markdown is generated.
 
 - `--workers=<number>` sets the worker count, overriding `PIPELINE_WORKER_COUNT`.
 - `--no-cache` disables the module analysis cache; `PIPELINE_CACHE_DISABLED=1` has the same effect.
@@ -109,6 +111,8 @@ This section shows how module data enters the system and reaches the website and
 ```mermaid
 flowchart LR
   wiki[(module wiki list)]
+  bootstrap{{wiki-to-registry bootstrap}}
+  registry[(per-module registry)]
   pipeline{{automation pipeline}}
   api[(published<br>modules.json)]
   websiteData[(modules.min.json<br>stats.json<br>skipped_modules.json)]
@@ -118,7 +122,7 @@ flowchart LR
   mmpm[mmpm]
   moduleWebsite[website<br>modules.magicmirror.builders]
 
-  wiki --> pipeline --> api
+  wiki --> bootstrap --> registry --> pipeline --> api
   pipeline --> websiteData --> moduleWebsite
   api --> mmpm
   api --> remote

@@ -2,6 +2,7 @@ import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { parsePipelineOptions, publishCatalogue } from "../index.ts";
 import assert from "node:assert/strict";
 import { join } from "node:path";
+import { shouldBootstrapWiki } from "../entry.ts";
 import test from "node:test";
 import { tmpdir } from "node:os";
 
@@ -19,6 +20,11 @@ test("parses pipeline options in one place", () => {
 
 test("rejects invalid numeric pipeline options", () => {
   assert.throws(() => parsePipelineOptions(["--workers=0"]), /positive integer/u);
+});
+
+test("bootstraps the wiki only for non-local pipeline runs", () => {
+  assert.equal(shouldBootstrapWiki([]), true);
+  assert.equal(shouldBootstrapWiki(["--local-only"]), false);
 });
 
 test("publishes validated catalogue outputs and markdown without changing unchanged outputs", async (context) => {

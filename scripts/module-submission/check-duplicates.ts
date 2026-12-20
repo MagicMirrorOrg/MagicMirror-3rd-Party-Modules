@@ -5,8 +5,9 @@
  * Usage: node scripts/module-submission/check-duplicates.ts
  */
 
-import { join, resolve } from "node:path";
+import { resolve } from "node:path";
 import { readFileSync, writeFileSync } from "node:fs";
+import { validateRegistryDirectory } from "./validate-registry.ts";
 import process from "node:process";
 
 interface SubmissionEntry {
@@ -14,14 +15,10 @@ interface SubmissionEntry {
   url: string;
 }
 
-interface RegistryData {
-  modules?: SubmissionEntry[];
-}
-
 interface DuplicateRecord {
   existingName: string;
   existingUrl: string;
-  field: "name" | "url";
+  field: "url";
   name: string;
 }
 
@@ -36,22 +33,12 @@ const results: DuplicateCheckResults = {
   duplicates: []
 };
 
-// Load existing approved modules
-const approvedDir = resolve(process.cwd(), "module-submissions/approved");
+// Load the complete, validated registry.
 const existingModules = new Map<string, SubmissionEntry>();
+const registry = validateRegistryDirectory();
 
-try {
-  const registryPath = join(approvedDir, "modules-registry.json");
-  const registry = JSON.parse(readFileSync(registryPath, "utf8")) as RegistryData;
-
-  for (const module of registry.modules || []) {
-    existingModules.set(module.url.toLowerCase(), module);
-    existingModules.set(module.name.toLowerCase(), module);
-  }
-}
-catch {
-  // Registry doesn't exist yet - this is fine for initial setup
-  console.log("ℹ️  No existing registry found - assuming this is a new setup");
+for (const { module } of registry) {
+  existingModules.set(module.url.toLowerCase(), module);
 }
 
 // Check each new submission
@@ -75,16 +62,6 @@ for (const file of changedFiles) {
       });
     }
 
-    // Check for name duplicate
-    const nameDuplicate = existingModules.get(submission.name.toLowerCase());
-    if (nameDuplicate && nameDuplicate.url.toLowerCase() !== submission.url.toLowerCase()) {
-      results.duplicates.push({
-        name: submission.name,
-        field: "name",
-        existingUrl: nameDuplicate.url,
-        existingName: nameDuplicate.name
-      });
-    }
   }
   catch (error) {
     const message = error instanceof Error ? error.message : String(error);
@@ -93,7 +70,7 @@ for (const file of changedFiles) {
 }
 
 // Write results
-writeFileSync("validation-results/duplicates.json", JSON.stringify(results, null, 2));
+writeFileSync("validation-results/duplicates.json", `${JSON.stringify(results, null, 2)}\n`);
 
 // Report
 if (results.duplicates.length > 0) {
