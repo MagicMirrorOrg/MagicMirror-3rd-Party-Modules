@@ -28,7 +28,7 @@ Use the canonical helper scripts from `package.json` or call the orchestrator di
 | Full canonical run | `node --run all`                 | Execute `full-refresh-parallel` end-to-end.               |
 | Local recheck      | `node --run all -- --local-only` | Recheck existing clones and regenerate published reports. |
 
-The `parallel-processing` stage is the expensive part of the run: it clones repositories, extracts metadata and screenshots, and performs the deeper checks that produce the analysis payload in memory. The follow-up `aggregate-catalogue` stage turns that payload into `issues.json`, `modules.json`, `modules.min.json`, and `stats.json`.
+The `parallel-processing` stage is the expensive part of the run: it clones repositories, extracts metadata and screenshots, and performs the deeper checks that produce the analysis payload in memory. The follow-up `publish` stage turns that payload into the JSON catalogue artifacts and the Markdown report.
 
 ### Orchestrator execution
 

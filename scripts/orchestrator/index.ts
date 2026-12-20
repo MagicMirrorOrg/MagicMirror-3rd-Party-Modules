@@ -3,16 +3,17 @@
 import { parseArgs } from "node:util";
 import process from "node:process";
 import { resolve } from "node:path";
-import { runAggregateCatalogue } from "../aggregate-catalogue.ts";
 import { runCollectMetadata } from "../collect-metadata/index.ts";
 import { runGenerateResultMarkdown } from "../generate-result-markdown.ts";
 import { runParallelProcessing, writeSkippedModulesFile } from "../parallel-processing.ts";
 import { validateStageFile } from "../lib/schemaValidator.ts";
 import { createLogger, createStageProgressLogger, type LogFormat, type StageProgressLogger } from "../shared/logger.ts";
+import type { ProcessedModule } from "../shared/module.ts";
+import { writePublishedCatalogueOutputs } from "../shared/module-catalogue-output.ts";
 
 const PIPELINE_ID = "full-refresh-parallel";
 const PROJECT_ROOT = resolve(process.cwd());
-const TOTAL_STAGES = 4;
+const TOTAL_STAGES = 3;
 
 interface PipelineOptions {
   cacheDisabled: boolean;
@@ -96,13 +97,13 @@ async function runStage<T>(
   }
 }
 
-async function validatePublishedOutput(id: string, path: string, schemaId: string, logger: StageProgressLogger): Promise<void> {
+async function validatePublishedOutput(id: string, path: string, schemaId: string, projectRoot: string, logger: StageProgressLogger): Promise<void> {
   try {
-    await validateStageFile(schemaId, resolve(PROJECT_ROOT, path));
+    await validateStageFile(schemaId, resolve(projectRoot, path));
   }
   catch (error) {
     if (error instanceof Error) {
-      error.message = `Stage "aggregate-catalogue" produced invalid artifact "${id}" (${path}):\n${error.message}`;
+      error.message = `Stage "publish" produced invalid artifact "${id}" (${path}):\n${error.message}`;
     }
     throw error;
   }
@@ -112,6 +113,25 @@ async function validatePublishedOutput(id: string, path: string, schemaId: strin
   else {
     console.log(`   ↳ validated ${id} against ${schemaId}`);
   }
+}
+
+export async function publishCatalogue(processedModules: ProcessedModule[], projectRoot: string, logger: StageProgressLogger): Promise<void> {
+  if (!Array.isArray(processedModules)) {
+    throw new TypeError("publishCatalogue requires processedModules from the in-memory pipeline handoff");
+  }
+  const result = await writePublishedCatalogueOutputs(processedModules, projectRoot);
+  const { addedCount, changedCount, hasChanges, removedCount, unchangedCount } = result.changeSummary;
+  logger.info(`Diff summary: +${addedCount} ~${changedCount} -${removedCount} =${unchangedCount}`);
+  if (!hasChanges && !result.wroteOutputs) {
+    logger.info("No module-level changes detected; reusing existing published outputs");
+  }
+  logger.info(`Aggregated ${processedModules.length} module(s) into published catalogue outputs`);
+  await validatePublishedOutput("issues-json", "website/data/issues.json", "issues", projectRoot, logger);
+  await validatePublishedOutput("modules-json", "website/data/modules.json", "modules.final", projectRoot, logger);
+  await validatePublishedOutput("modules-json-min", "website/data/modules.min.json", "modules.min", projectRoot, logger);
+  await validatePublishedOutput("stats-json", "website/data/stats.json", "stats", projectRoot, logger);
+  logger.info("Generating result markdown");
+  await runGenerateResultMarkdown({ processedModules, projectRoot, runLogger: logger, stats: result.stats });
 }
 
 export async function runPipeline(options: PipelineOptions): Promise<void> {
@@ -146,33 +166,11 @@ export async function runPipeline(options: PipelineOptions): Promise<void> {
       return result;
     }
   );
-  const aggregate = await runStage(
-    { id: "aggregate-catalogue", name: "Aggregate catalogue outputs" },
+  await runStage(
+    { id: "publish", name: "Publish catalogue outputs" },
     3,
     logger,
-    async () => {
-      const result = await runAggregateCatalogue({
-        processedModules: processing.processedModules,
-        projectRoot: PROJECT_ROOT,
-        runLogger: logger
-      });
-      await validatePublishedOutput("issues-json", "website/data/issues.json", "issues", logger);
-      await validatePublishedOutput("modules-json", "website/data/modules.json", "modules.final", logger);
-      await validatePublishedOutput("modules-json-min", "website/data/modules.min.json", "modules.min", logger);
-      await validatePublishedOutput("stats-json", "website/data/stats.json", "stats", logger);
-      return result;
-    }
-  );
-  await runStage(
-    { id: "generate-result-markdown", name: "Generate result markdown" },
-    4,
-    logger,
-    () => runGenerateResultMarkdown({
-      processedModules: processing.processedModules,
-      projectRoot: PROJECT_ROOT,
-      runLogger: logger,
-      stats: aggregate.stats
-    })
+    () => publishCatalogue(processing.processedModules, PROJECT_ROOT, logger)
   );
 
   if (logFormat === "json") {

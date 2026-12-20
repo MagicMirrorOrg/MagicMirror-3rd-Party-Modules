@@ -4,22 +4,21 @@ Visibility into the automation that builds and publishes the third-party module 
 
 ## Pipeline
 
-The supported production pipeline is orchestrated via `node scripts/orchestrator/index.ts` (also exposed as `node --run all`). The orchestrator drives four stages across three operational phases: metadata collection, parallel module processing, and publication. The publication phase contains stages 3 and 4.
+The supported production pipeline is orchestrated via `node scripts/orchestrator/index.ts` (also exposed as `node --run all`). The orchestrator drives three stages: metadata collection, parallel module processing, and publication.
 
 ### Stage Overview
 
-| Order | Stage ID                   | Key Outputs                                                                                                                                      |
-| ----- | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 1     | `collect-metadata`         | in-memory metadata payload, `website/data/cache/repository-api-cache.json`                                                                       |
-| 2     | `parallel-processing`      | in-memory analysis payload, `modules/`, `modules_temp/`, `website/images/`, `website/data/moduleCache.json`, `website/data/skipped_modules.json` |
-| 3     | `aggregate-catalogue`      | `issues.json`, `modules.json`, `modules.min.json`, `stats.json`                                                                                  |
-| 4     | `generate-result-markdown` | `result.md`                                                                                                                                      |
+| Order | Stage ID              | Key Outputs                                                                                                                                      |
+| ----- | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1     | `collect-metadata`    | in-memory metadata payload, `website/data/cache/repository-api-cache.json`                                                                       |
+| 2     | `parallel-processing` | in-memory analysis payload, `modules/`, `modules_temp/`, `website/images/`, `website/data/moduleCache.json`, `website/data/skipped_modules.json` |
+| 3     | `publish`             | `issues.json`, `modules.json`, `modules.min.json`, `stats.json`, `result.md`                                                                     |
 
 ### Current Workflow Diagram
 
 ```mermaid
 flowchart TB
-  orchestrator[[Orchestrator<br>4-stage execution]]
+  orchestrator[[Orchestrator<br>3-stage execution]]
 
   subgraph metadataPhase["Phase 1: Metadata Collection"]
     seed[("Wiki module list<br>or WIKI_FILE")] --> collect{{"1. Collect metadata"}}
@@ -40,28 +39,24 @@ flowchart TB
   end
 
   subgraph publicationPhase["Phase 3: Catalogue Aggregation and Publication"]
-    analysisPayload --> aggregate{{"3. Aggregate catalogue"}}
-    aggregate --> outputs[("modules.json<br>modules.min.json<br>stats.json<br>issues.json")]
-    aggregate --> stats["statistics (in-memory)"]
-    analysisPayload --> result{{"4. Generate result markdown"}}
-    stats --> result
-    result --> resultMd[("result.md")]
+    analysisPayload --> publish{{"3. Publish catalogue"}}
+    publish --> outputs[("modules.json<br>modules.min.json<br>stats.json<br>issues.json")]
+    publish --> resultMd[("result.md")]
   end
 
   orchestrator -.controls.-> collect
   orchestrator -.controls.-> parallel
-  orchestrator -.controls.-> aggregate
-  orchestrator -.controls.-> result
+  orchestrator -.controls.-> publish
 ```
 
 This shows the normal run; `--local-only` uses the previous catalogue and existing clones without fetching the wiki or repository metadata. Markdown generation normally receives statistics in memory and falls back to `stats.json` if they are unavailable.
 
 ### Key Features
 
-- **Orchestrator**: `scripts/orchestrator/index.ts` parses CLI options once and calls the four typed stages in order
+- **Orchestrator**: `scripts/orchestrator/index.ts` parses CLI options once and calls the three stages in order
 - **Metadata Collection**: `collect-metadata/index.ts` coordinates source parsing and cache lifecycle; host batching, fallbacks, and recovery live in `scripts/repository-api/enrich.ts`
 - **Worker Pool Stage**: `parallel-processing` encapsulates clone, enrich, image, and analysis work behind a single supported stage
-- **Aggregation Stage**: `aggregate-catalogue` builds published JSON artifacts from the in-memory analysis payload
+- **Publication Stage**: `publish` writes and validates the JSON artifacts before generating the Markdown report from the in-memory analysis payload
 - **Typed Module Contract**: Metadata, workers, IPC, aggregation, and Markdown share the module shape from `scripts/shared/module.ts`
 - **Structured Issues**: Workers carry findings as objects with message, severity, optional category, and rule ID; `issues.json` preserves the full machine-readable findings while Markdown renders them as text
 - **Schema Validation**: JSON schemas enforce contracts at the published boundaries (`issues.json`, `modules.json`, `modules.min.json`, `stats.json`)
@@ -88,7 +83,7 @@ No persisted intermediate stage boundary remains. Stage handoffs are fully in-me
 
 ## Execution
 
-Run the complete pipeline with `node --run all` or `node scripts/orchestrator/index.ts`. The stages run sequentially and stop on the first failure; there is no partial-stage CLI. After aggregation, AJV validates `issues.json`, `modules.json`, `modules.min.json`, and `stats.json` against the schemas in `dist/schemas/`.
+Run the complete pipeline with `node --run all` or `node scripts/orchestrator/index.ts`. The stages run sequentially and stop on the first failure; there is no partial-stage CLI. During publication, AJV validates `issues.json`, `modules.json`, `modules.min.json`, and `stats.json` against the schemas in `dist/schemas/` before Markdown is generated.
 
 - `--workers=<number>` sets the worker count, overriding `PIPELINE_WORKER_COUNT`.
 - `--no-cache` disables the module analysis cache; `PIPELINE_CACHE_DISABLED=1` has the same effect.
