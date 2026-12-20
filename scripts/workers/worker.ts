@@ -72,7 +72,7 @@ if (!process.send) {
 
 logger.info(`Worker started (PID: ${process.pid})`);
 let busy = false;
-process.on("message", async (value: unknown) => {
+process.on("message", (value: unknown) => {
   if (!isWorkerMessage(value)) {
     return;
   }
@@ -87,8 +87,12 @@ process.on("message", async (value: unknown) => {
     return;
   }
   busy = true;
-  await runTask(value.payload);
-  busy = false;
+  runTask(value.payload).then(() => {
+    busy = false;
+  }).catch((error: unknown) => {
+    logger.error("Worker task failed unexpectedly:", error);
+    process.exit(1);
+  });
 });
 
 process.on("SIGTERM", () => process.exit(0));

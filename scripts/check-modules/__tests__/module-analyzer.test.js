@@ -3,7 +3,9 @@ import { analyzeModule } from "../../check-modules/module-analyzer.ts";
 import { strict as assert } from "node:assert";
 import { formatIssues } from "../issue.ts";
 import { join } from "node:path";
+import process from "node:process";
 import { runEslintCheck } from "../eslint-check.ts";
+import { spawnSync } from "node:child_process";
 import { test } from "node:test";
 import { tmpdir } from "node:os";
 
@@ -87,6 +89,27 @@ async function createTempModule() {
 
   return root;
 }
+
+test("dependency checks run only when package.json exists", async (context) => {
+  const moduleRoot = await fsPromises.mkdtemp(join(tmpdir(), "dependency-integrations-test-"));
+  context.after(() => fsPromises.rm(moduleRoot, { recursive: true, force: true }));
+  const integrationUrl = new URL("../dependency-integrations.ts", import.meta.url).href;
+  const source = `import { applyDependencyIntegrations } from ${JSON.stringify(integrationUrl)}; await applyDependencyIntegrations(process.argv[1], [], {});`;
+  const run = () => spawnSync(process.execPath, ["--input-type=module", "-e", source, moduleRoot], {
+    encoding: "utf8",
+    env: { ...process.env, LOG_LEVEL: "warn", PATH: "" }
+  });
+
+  const withoutPackage = run();
+  assert.equal(withoutPackage.status, 0);
+  assert.equal(withoutPackage.stderr, "");
+
+  await fsPromises.writeFile(join(moduleRoot, "package.json"), "{}");
+  const withPackage = run();
+  assert.equal(withPackage.status, 0);
+  assert.match(withPackage.stderr, /npm-check-updates failed/u);
+  assert.match(withPackage.stderr, /npm-deprecated-check failed/u);
+});
 
 test("analyzer recommends migrating a root .eslintignore", async (context) => {
   const moduleRoot = await createTempModule();

@@ -64,7 +64,7 @@ async function runDeprecatedCheck(moduleDir: string): Promise<string | null> {
 
 export async function applyDependencyIntegrations(moduleDir: string, issues: Issue[], config: DependencyIntegrationConfig): Promise<void> {
   const analysisConfig = config.analysisConfig ?? {};
-  if (analysisConfig.deep === false || !fileExists(path.join(moduleDir, "package.json")) || issues.length >= ISSUE_POLICY.maxBeforeDependencyChecks) {
+  if (analysisConfig.deep === false || !(await fileExists(path.join(moduleDir, "package.json"))) || issues.length >= ISSUE_POLICY.maxBeforeDependencyChecks) {
     return;
   }
 

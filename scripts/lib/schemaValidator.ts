@@ -137,5 +137,8 @@ export function assertStageOrExit(stageId: string, filePath: string): void {
     if (code !== 0) {
       process.exit(code);
     }
+  }).catch((error: unknown) => {
+    console.error(error);
+    process.exit(1);
   });
 }
