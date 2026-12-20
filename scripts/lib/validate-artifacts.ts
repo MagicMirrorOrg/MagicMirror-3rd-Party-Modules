@@ -19,7 +19,7 @@ export async function validateArtifactSet({
   projectRoot,
   successMessage
 }: ValidationOptions): Promise<boolean> {
-  const failures: Array<{ artifact: ArtifactDefinition; error: unknown }> = [];
+  const failures: { artifact: ArtifactDefinition; error: unknown }[] = [];
 
   for (const artifact of artifacts) {
     const absolutePath = path.join(projectRoot, artifact.relativePath);

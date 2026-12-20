@@ -171,7 +171,7 @@ async function fetchGitHubBatch(modules: EnrichedModule[], client: HttpClient, l
       return { results: {}, failed: true, error: `HTTP ${response.status}` };
     }
 
-    const payload = response.data as { data?: Record<string, unknown>; errors?: Array<{ message?: string }> } | null;
+    const payload = response.data as { data?: Record<string, unknown>; errors?: { message?: string }[] } | null;
     if (!payload || typeof payload !== "object") {
       return { results: {}, failed: true, error: "Invalid GraphQL payload" };
     }

@@ -25,7 +25,7 @@ interface CacheSnapshot {
   version: CacheVersion;
 }
 
-interface CacheEntryView extends StoredCacheEntry {}
+type CacheEntryView = StoredCacheEntry;
 
 interface SetOptions {
   metadata?: unknown;
@@ -43,7 +43,7 @@ interface CreatePersistentCacheOptions {
 
 interface PersistentCacheApi {
   delete: (key: string) => void;
-  entries: () => Array<{ entry: CacheEntryView; key: string }>;
+  entries: () => { entry: CacheEntryView; key: string }[];
   flush: () => Promise<void>;
   get: (key: string) => CacheEntryView | null;
   getAllKeys: () => string[];
@@ -275,7 +275,7 @@ export function createPersistentCache({
     }
   }
 
-  function entries(): Array<{ key: string; entry: CacheEntryView }> {
+  function entries(): { key: string; entry: CacheEntryView }[] {
     return Object.entries(state.entries).map(([key, entry]) => ({ key, entry: cloneCacheEntry(entry) }));
   }
 

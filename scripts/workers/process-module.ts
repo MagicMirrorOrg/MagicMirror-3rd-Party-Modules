@@ -1,6 +1,5 @@
 import { buildModuleAnalysisCacheKey } from "../shared/module-analysis-cache.ts";
 import { mergeUniqueIssues, normalizeIssues } from "../check-modules/issue.ts";
-import { getErrorMessage } from "../shared/errors.ts";
 import { createLogger } from "../shared/logger.ts";
 import fs from "node:fs";
 import path from "node:path";

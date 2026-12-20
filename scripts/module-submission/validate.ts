@@ -30,7 +30,7 @@ const validate = ajv.compile(schema);
 const changedFiles = process.env.CHANGED_FILES?.split(" ") || [];
 
 interface ValidationFileResult {
-  errors: Array<ErrorObject | string>;
+  errors: (ErrorObject | string)[];
   file: string;
   valid: boolean | null | undefined;
 }

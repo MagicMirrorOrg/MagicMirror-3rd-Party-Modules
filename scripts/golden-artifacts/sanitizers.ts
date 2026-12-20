@@ -1,8 +1,5 @@
 export const PLACEHOLDER_TIMESTAMP = "1970-01-01T00:00:00.000Z";
 
-type JsonPrimitive = boolean | number | string | null;
-type JsonValue = JsonPrimitive | JsonValue[] | { [key: string]: JsonValue };
-
 interface ModuleLike {
   id?: string;
   name?: string;

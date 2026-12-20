@@ -92,7 +92,7 @@ function levelNameFromPriority(priority: number): string {
   return "info";
 }
 
-function safeJoinParts(parts: Array<string | null | undefined>): string {
+function safeJoinParts(parts: (string | null | undefined)[]): string {
   return parts.filter(Boolean).join(" ");
 }
 

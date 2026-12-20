@@ -40,7 +40,7 @@ interface RepositoryApiData {
   issues_enabled?: boolean;
   license?: { key?: string; spdx_id?: string } | null;
   licenseInfo?: { spdxId?: string | null } | null;
-  licenses?: Array<string | null>;
+  licenses?: (string | null)[];
   mainbranch?: { name?: string | null } | null;
   pushedAt?: string | null;
   pushed_at?: string | null;

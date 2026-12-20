@@ -3,9 +3,7 @@ import process from "node:process";
 
 import type { RateLimiter } from "./rate-limiter.ts";
 
-export interface HttpHeaders {
-  [key: string]: string | undefined;
-}
+export type HttpHeaders = Record<string, string | undefined>;
 
 export interface HttpResponse<TData = unknown> {
   data: TData;

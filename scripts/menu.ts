@@ -7,9 +7,7 @@ import path from "node:path";
 import process from "node:process";
 import { fileURLToPath } from "node:url";
 
-interface PackageScripts {
-  [key: string]: string;
-}
+type PackageScripts = Record<string, string>;
 
 interface PackageJson {
   menu?: {

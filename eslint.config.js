@@ -80,6 +80,7 @@ export default defineConfig([
   },
   {
     files: ["**/*.ts"],
+    extends: [tseslint.configs.recommended, tseslint.configs.stylistic],
     languageOptions: {
       ecmaVersion: "latest",
       globals: {
@@ -95,8 +96,6 @@ export default defineConfig([
       "@stylistic": stylistic
     },
     rules: {
-      ...tseslint.configs.recommended.rules,
-      ...tseslint.configs.stylistic.rules,
       "@typescript-eslint/no-explicit-any": "warn",
       "@typescript-eslint/no-floating-promises": "error",
       "@typescript-eslint/no-misused-promises": "error"

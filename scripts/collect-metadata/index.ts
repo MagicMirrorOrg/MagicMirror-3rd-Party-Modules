@@ -7,9 +7,7 @@ import {
 import { enrichModules } from "../repository-api/enrich.ts";
 import { getRepositoryId } from "../repository-api/helpers.ts";
 import { createHttpClient } from "../shared/http-client.ts";
-import type { HttpClient } from "../shared/http-client.ts";
 import { createLogger } from "../shared/logger.ts";
-import { getErrorMessage } from "../shared/errors.ts";
 import { createPersistentCache } from "../shared/persistent-cache.ts";
 import { createRateLimiter } from "../shared/rate-limiter.ts";
 import fs from "node:fs";
@@ -36,14 +34,6 @@ interface RunCollectMetadataOptions {
 
 interface RunCollectMetadataResult {
   modules: EnrichedModule[];
-}
-
-/**
- * Returns true when an error message indicates a definitive "repository does not
- * exist" response (HTTP 404) rather than a transient failure.
- */
-function isDefinitive404(errorMessage: string): boolean {
-  return errorMessage.includes("404");
 }
 
 const logger = createLogger({ name: "collect-metadata" });

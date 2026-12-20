@@ -23,17 +23,13 @@ interface GoldenArtifact {
   target: string;
 }
 
-function sanitizeUnknownArray(input: unknown): unknown[] {
-  return Array.isArray(input) ? input : [];
-}
-
-function sanitizeUnknownFinalModules(input: unknown): { [key: string]: unknown } {
+function sanitizeUnknownFinalModules(input: unknown): Record<string, unknown> {
   return input !== null && typeof input === "object"
     ? sanitizeFinalModules(input as never)
     : sanitizeFinalModules(undefined);
 }
 
-function sanitizeUnknownStats(input: unknown): { [key: string]: unknown } {
+function sanitizeUnknownStats(input: unknown): Record<string, unknown> {
   return input !== null && typeof input === "object"
     ? sanitizeStats(input as never)
     : sanitizeStats(undefined);

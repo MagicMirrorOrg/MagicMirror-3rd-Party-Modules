@@ -141,9 +141,9 @@ function formatMiB(bytes: number): string {
   return `${(bytes / 1024 / 1024).toFixed(1)} MiB`;
 }
 
-function findReadmeConfigObjects(content: string): Array<{ hasTrailingComma: boolean }> {
+function findReadmeConfigObjects(content: string): { hasTrailingComma: boolean }[] {
   const lines = content.split(/\r?\n/u);
-  const objects: Array<{ hasTrailingComma: boolean }> = [];
+  const objects: { hasTrailingComma: boolean }[] = [];
   const headingRegex = /^(#{2,6})\s+(.+?)\s*$/u;
   const fenceOpenRegex = /^```([A-Za-z0-9_-]+)?\s*$/u;
   const fenceCloseRegex = /^```\s*$/u;
@@ -238,7 +238,7 @@ export async function analyzeModule(
   );
 
   let moduleSize = 0;
-  const largeFiles: Array<{ path: string; size: number }> = [];
+  const largeFiles: { path: string; size: number }[] = [];
 
   for (const filePath of relevantFiles) {
     if (isExcludedFromSizeScan(modulePath, filePath)) {
