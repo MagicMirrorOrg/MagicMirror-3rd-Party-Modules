@@ -30,10 +30,10 @@ jobs:
             website/data/cache
             website/data/moduleCache.json
             website/images
-          key: repository-api-v2-${{ env.CACHE_SCOPE }}-${{ github.ref_name }}-${{ github.run_id }}
+          key: repository-api-v3-${{ env.CACHE_SCOPE }}-${{ github.ref_name }}-${{ github.run_id }}
           restore-keys: |
-            repository-api-v2-${{ env.CACHE_SCOPE }}-${{ github.ref_name }}-
-            repository-api-v2-${{ env.CACHE_SCOPE }}-
+            repository-api-v3-${{ env.CACHE_SCOPE }}-${{ github.ref_name }}-
+            repository-api-v3-${{ env.CACHE_SCOPE }}-
       - name: Restore previous catalogue
         uses: actions/cache/restore@v6
         with:
@@ -134,7 +134,7 @@ jobs:
             website/data/cache
             website/data/moduleCache.json
             website/images
-          key: repository-api-v2-${{ env.CACHE_SCOPE }}-${{ github.ref_name }}-${{ github.run_id }}
+          key: repository-api-v3-${{ env.CACHE_SCOPE }}-${{ github.ref_name }}-${{ github.run_id }}
 
   # Keep validation independent: a reported skipped module must not prevent the
   # catalogue image from being built and pushed. The job result still marks

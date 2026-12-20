@@ -47,7 +47,7 @@ const httpClient = createHttpClient({ rateLimiter });
 const repositoryCache = createPersistentCache({
   filePath: REPOSITORY_CACHE_PATH,
   defaultTtlMs: REPOSITORY_CACHE_TTL_MS,
-  version: "repository-api/v3"
+  version: "repository-api/v4"
 });
 
 function toCollectedModule(module: ReturnType<typeof validateRegistryDirectory>[number]["module"]): EnrichedModule {

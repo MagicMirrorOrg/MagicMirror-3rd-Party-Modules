@@ -45,7 +45,7 @@ test("forced metadata refresh picks up a new commit despite a valid API cache en
   const now = Date.now();
   await mkdir(cacheDir, { recursive: true });
   await writeFile(cachePath, JSON.stringify({
-    version: "repository-api/v3",
+    version: "repository-api/v4",
     generatedAt: new Date(now).toISOString(),
     entries: {
       [repoId]: {
