@@ -381,6 +381,7 @@
     "basti0001": 1,
     "bccmba": 1,
     "bdavj": 1,
+    "bderickson": 1,
     "bendardenne": 2,
     "benjaminflessner": 1,
     "bertieuk": 1,
@@ -888,13 +889,13 @@
     "zuo000": 1,
     "zzflops": 1
   },
-  "moduleCounter": 1578,
-  "modulesWithImageCounter": 956,
-  "modulesWithIssuesCounter": 1554,
+  "moduleCounter": 1579,
+  "modulesWithImageCounter": 957,
+  "modulesWithIssuesCounter": 1553,
   "repositoryHoster": {
     "bitbucket": 1,
     "codeberg": 1,
-    "github": 1565,
+    "github": 1566,
     "gitlab": 11
   }
 }

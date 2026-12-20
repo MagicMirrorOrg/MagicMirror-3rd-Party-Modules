@@ -1,14 +1,15 @@
 {
   "modules": [
     {
+      "branch": "master",
       "category": "Weather",
-      "defaultSortWeight": 15,
+      "defaultSortWeight": 16,
       "description": "Displays the current and forecasted UV Index for a given location given its longitude and latitude. It requires a free API token from <https://www.openuv.io/>.",
       "hasGithubIssues": false,
       "id": "rsperezn/mmm-uvindex",
       "isArchived": false,
       "issues": true,
-      "lastCommit": "2026-12-20T13:14:06.270Z",
+      "lastCommit": "2026-12-20T19:59:46.646Z",
       "maintainer": "rsperezn",
       "maintainerURL": "https://bitbucket.org/rsperezn",
       "name": "MMM-UVIndex",
@@ -16,6 +17,7 @@
       "url": "https://bitbucket.org/rsperezn/mmm-uvindex"
     },
     {
+      "branch": "main",
       "category": "Transport / Travel",
       "defaultSortWeight": 16,
       "description": "Displays bus information for the Nottingham bus company, NCT.",
@@ -37,8 +39,9 @@
       "url": "https://codeberg.org/drdisgust/MMM-NCTtimes"
     },
     {
+      "branch": "master",
       "category": "Transport / Travel",
-      "defaultSortWeight": 14,
+      "defaultSortWeight": 15,
       "description": "Station monitor for bicycle networks based on the Socialbicycles API/Infrastructure, e.g. Wavelo in Kraków, Poland.",
       "hasGithubIssues": false,
       "id": "0lek/MMM-socialbicycles",
@@ -58,8 +61,9 @@
       "url": "https://github.com/0lek/MMM-socialbicycles"
     },
     {
+      "branch": "master",
       "category": "Sports",
-      "defaultSortWeight": 12,
+      "defaultSortWeight": 13,
       "description": "Display live scores of your favorite football leagues/competitions.",
       "hasGithubIssues": true,
       "id": "0m4r/MMM-SoccerLiveScore",
@@ -80,6 +84,7 @@
       "url": "https://github.com/0m4r/MMM-SoccerLiveScore"
     },
     {
+      "branch": "main",
       "category": "Outdated Modules",
       "defaultSortWeight": 901,
       "description": "Live covid19 numbers provided via <https://covid19api.com/>.",
@@ -101,6 +106,7 @@
       "url": "https://github.com/0m4r/MMM-covid19"
     },
     {
+      "branch": "main",
       "category": "Sports",
       "defaultSortWeight": 15,
       "description": "Display live scores of Euro 2024 football games.",
@@ -118,6 +124,7 @@
       "url": "https://github.com/0m4r/MMM-euro2024"
     },
     {
+      "branch": "main",
       "category": "Sports",
       "defaultSortWeight": 9,
       "description": "Displays biathlon race results and upcoming events. It relies on the official biathlon API to provide up-to-date information.",
@@ -139,6 +146,7 @@
       "url": "https://github.com/2hdlockness/MMM-Biathlon"
     },
     {
+      "branch": "main",
       "category": "Entertainment / Misc",
       "defaultSortWeight": 11,
       "description": "Nice gifs on the theme of \"IronMan\".",
@@ -156,6 +164,7 @@
       "url": "https://github.com/2hdlockness/MMM-IronManGIF"
     },
     {
+      "branch": "main",
       "category": "Utility / IoT / 3rd Party / Integration",
       "defaultSortWeight": 34,
       "description": "A module to retrieve and display Linky consumption data using CONSO API. Intended for French users.",
@@ -181,8 +190,9 @@
       "url": "https://github.com/2hdlockness/MMM-Linky"
     },
     {
+      "branch": "master",
       "category": "Entertainment / Misc",
-      "defaultSortWeight": 10,
+      "defaultSortWeight": 11,
       "description": "Show exhibits of the Rijks Museum.",
       "hasGithubIssues": true,
       "id": "73cirdan/MMM-Rijks",
@@ -202,8 +212,9 @@
       "url": "https://github.com/73cirdan/MMM-Rijks"
     },
     {
+      "branch": "master",
       "category": "Transport / Travel",
-      "defaultSortWeight": 15,
+      "defaultSortWeight": 16,
       "description": "Display Dutch bus and some other public transports for a targeted set of bus stops.",
       "hasGithubIssues": true,
       "id": "73cirdan/MMM-bustimes",
@@ -224,8 +235,9 @@
       "url": "https://github.com/73cirdan/MMM-bustimes"
     },
     {
+      "branch": "master",
       "category": "Weather",
-      "defaultSortWeight": 14,
+      "defaultSortWeight": 15,
       "description": "2 hour Dutch rain forecast graph based on Buienradar.",
       "hasGithubIssues": true,
       "id": "73cirdan/MMM-rainfc",
@@ -245,6 +257,7 @@
       "url": "https://github.com/73cirdan/MMM-rainfc"
     },
     {
+      "branch": "main",
       "category": "Weather",
       "defaultSortWeight": 11,
       "description": "Weather aware background image generator using a free AI service, which is highly configureable",
@@ -262,6 +275,7 @@
       "url": "https://github.com/AJOCHAM/MMM-AIWallpaper"
     },
     {
+      "branch": "main",
       "category": "Education",
       "defaultSortWeight": 14,
       "description": "Displays a simple timetable. Configuration exclusively via config.js. Supports iCal holiday calendars, multiple children, colors, times, and rooms.",
@@ -279,6 +293,7 @@
       "url": "https://github.com/AJOCHAM/MMM-Stundenplan"
     },
     {
+      "branch": "main",
       "category": "Cryptocurrency",
       "defaultSortWeight": 12,
       "description": "Display the current status of a BitAXE OS open source bitcoin miner.",
@@ -304,8 +319,9 @@
       "url": "https://github.com/ASteinsdoerfer/MMM-Gamma601"
     },
     {
+      "branch": "master",
       "category": "Utility / IoT / 3rd Party / Integration",
-      "defaultSortWeight": 20,
+      "defaultSortWeight": 21,
       "description": "Displays the current status of a Husqvarna Automower.",
       "hasGithubIssues": true,
       "id": "ASteinsdoerfer/MMM-HusqvarnaAutomower",
@@ -321,8 +337,9 @@
       "url": "https://github.com/ASteinsdoerfer/MMM-HusqvarnaAutomower"
     },
     {
+      "branch": "master",
       "category": "Development / Core MagicMirror²",
-      "defaultSortWeight": 10,
+      "defaultSortWeight": 11,
       "description": "Basic template how to open a local textfile, extract data and display on screen.",
       "hasGithubIssues": true,
       "id": "ASteinsdoerfer/MMM-Photovoltaik",
@@ -343,6 +360,7 @@
       "url": "https://github.com/ASteinsdoerfer/MMM-Photovoltaik"
     },
     {
+      "branch": "main",
       "category": "Utility / IoT / 3rd Party / Integration",
       "defaultSortWeight": 14,
       "description": "Displays Woot! featured daily deals in a carousel like grid.",
@@ -363,8 +381,9 @@
       "url": "https://github.com/AdamKogut/MMM-WootDeals"
     },
     {
+      "branch": "master",
       "category": "Sports",
-      "defaultSortWeight": 12,
+      "defaultSortWeight": 13,
       "description": "Displays the Top 25 College Football Teams (USA) based on the Associated Press Polling.",
       "hasGithubIssues": true,
       "id": "AdamMoses-GitHub/MMM-CollegeFootballTop25",
@@ -380,8 +399,9 @@
       "url": "https://github.com/AdamMoses-GitHub/MMM-CollegeFootballTop25"
     },
     {
+      "branch": "master",
       "category": "Transport / Travel",
-      "defaultSortWeight": 26,
+      "defaultSortWeight": 27,
       "description": "Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.",
       "hasGithubIssues": true,
       "id": "AdamMoses-GitHub/MMM-DCMetroTrainTimes",
@@ -397,8 +417,9 @@
       "url": "https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes"
     },
     {
+      "branch": "master",
       "category": "Entertainment / Misc",
-      "defaultSortWeight": 12,
+      "defaultSortWeight": 13,
       "description": "Displays the Rotten Tomatoes meter score for the current box office and movies coming soon.",
       "hasGithubIssues": true,
       "id": "AdamMoses-GitHub/MMM-RottenTomatoes",
@@ -414,8 +435,9 @@
       "url": "https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes"
     },
     {
+      "branch": "master",
       "category": "Entertainment / Misc",
-      "defaultSortWeight": 18,
+      "defaultSortWeight": 19,
       "description": "Displays tweets a few at a time from a user's home timeline or list.",
       "hasGithubIssues": true,
       "id": "AdamMoses-GitHub/MMM-TweetsByTimelineOrList",
@@ -431,8 +453,9 @@
       "url": "https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList"
     },
     {
+      "branch": "master",
       "category": "Entertainment / Misc",
-      "defaultSortWeight": 18,
+      "defaultSortWeight": 19,
       "description": "Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic.",
       "hasGithubIssues": true,
       "id": "AdamMoses-GitHub/MMM-TwitterTrendsByPlace",
@@ -455,15 +478,16 @@
       "url": "https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace"
     },
     {
+      "branch": "master",
       "category": "Transport / Travel",
-      "defaultSortWeight": 15,
+      "defaultSortWeight": 16,
       "description": "Display real-time estimations for public transport stops in Bratislava, Slovakia.",
       "hasGithubIssues": true,
       "id": "Adman/MMM-imhdsk",
       "image": "MMM-imhdsk---Adman.webp",
       "isArchived": false,
       "issues": true,
-      "lastCommit": "2022-12-10T04:35:08Z",
+      "lastCommit": "2021-05-10T17:48:29Z",
       "license": "MIT",
       "maintainer": "Adman",
       "maintainerURL": "https://github.com/Adman",
@@ -478,10 +502,11 @@
       "url": "https://github.com/Adman/MMM-imhdsk"
     },
     {
+      "branch": "master",
       "category": "Utility / IoT / 3rd Party / Integration",
-      "defaultSortWeight": 25,
+      "defaultSortWeight": 26,
       "description": "Display live snapshot of Netatmo Presence and Welcome cameras and an events timeline of all your Netatmo Presence cameras.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AgP42/MMM-Netatmo-Presence",
       "image": "MMM-Netatmo-Presence---AgP42.webp",
       "isArchived": false,
@@ -500,10 +525,11 @@
       "url": "https://github.com/AgP42/MMM-Netatmo-Presence"
     },
     {
+      "branch": "master",
       "category": "Utility / IoT / 3rd Party / Integration",
-      "defaultSortWeight": 21,
+      "defaultSortWeight": 22,
       "description": "An iFrame module to display any web content to your MagicMirror² (including YouTube, IP cameras, etc.). Several functionalities like auto-refresh, Ping the URL before to display it and last update time display. See also [MMM-SmartWebDisplay](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm).",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AgP42/MMM-iFrame-Ping",
       "image": "MMM-iFrame-Ping---AgP42.webp",
       "isArchived": false,
@@ -521,10 +547,11 @@
       "url": "https://github.com/AgP42/MMM-iFrame-Ping"
     },
     {
+      "branch": "master",
       "category": "Outdated Modules",
-      "defaultSortWeight": 900,
+      "defaultSortWeight": 901,
       "description": "Simple player to play your music.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AlexDespain01/mm-music-player",
       "isArchived": false,
       "issues": true,
@@ -537,10 +564,11 @@
       "url": "https://github.com/AlexDespain01/mm-music-player"
     },
     {
+      "branch": "main",
       "category": "Entertainment / Misc",
       "defaultSortWeight": 12,
       "description": "Display upcoming rocket launch data from TheSpaceDevs API in a table or detail view.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AlexMNet/MMM-TheSpaceDevs",
       "image": "MMM-TheSpaceDevs---AlexMNet.webp",
       "isArchived": false,
@@ -559,10 +587,11 @@
       "url": "https://github.com/AlexMNet/MMM-TheSpaceDevs"
     },
     {
+      "branch": "master",
       "category": "Entertainment / Misc",
-      "defaultSortWeight": 21,
+      "defaultSortWeight": 22,
       "description": "Display your Instagram photos and comments. It makes use of the new Facebook Instagram Graph API.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AlexanderSalter/MMM-Instagram2020",
       "image": "MMM-Instagram2020---AlexanderSalter.webp",
       "isArchived": false,
@@ -580,6 +609,7 @@
       "url": "https://github.com/AlexanderSalter/MMM-Instagram2020"
     },
     {
+      "branch": "main",
       "category": "Calendar",
       "defaultSortWeight": 12,
       "description": "Parses a Google Calendar iCal feed for events tagged with people's initials (e.g. [A], [M], [A&M]) to display upcoming days off. Makes it easy to see shared vs individual days off for household planning.",
@@ -603,10 +633,11 @@
       "url": "https://github.com/AliceNewsum/MMM-DaysOff"
     },
     {
+      "branch": "main",
       "category": "Utility / IoT / 3rd Party / Integration",
       "defaultSortWeight": 10,
       "description": "Scans IMAP email accounts for shipping notifications from carriers like Amazon, UPS, FedEx, and USPS. Automatically detects carrier and delivery status (Shipped, Out for Delivery, Delivered) with item name extraction and deduplication.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AliceNewsum/MMM-Packages",
       "isArchived": false,
       "issues": true,
@@ -1283,7 +1314,7 @@
     },
     {
       "category": "Transport / Travel",
-      "defaultSortWeight": 6,
+      "defaultSortWeight": 7,
       "description": "Displays live bus departure times for a specified stop within Wellington, New Zealand's Metlink public transport network.",
       "hasGithubIssues": null,
       "id": "BlueberryEggTart88/MMM-metlinkBus",
@@ -4555,7 +4586,7 @@
     },
     {
       "category": "Utility / IoT / 3rd Party / Integration",
-      "defaultSortWeight": 2,
+      "defaultSortWeight": 3,
       "description": "Settings page that edits config.js in place: only changes what you edit, keeps comments, validates before saving, backs up every change, and live-reloads custom.css.",
       "hasGithubIssues": null,
       "id": "Justin-Shultz/MMM-ConfigEditor",
@@ -5733,14 +5764,14 @@
     },
     {
       "category": "Utility / IoT / 3rd Party / Integration",
-      "defaultSortWeight": 43,
+      "defaultSortWeight": -1,
       "description": "Interact with your mirror via Telegram.",
       "hasGithubIssues": null,
       "id": "MMRIZE/MMM-TelegramBot",
       "image": "MMM-TelegramBot---MMRIZE.webp",
       "isArchived": false,
-      "issues": true,
-      "lastCommit": "2026-12-10T18:14:15Z",
+      "issues": false,
+      "lastCommit": "2026-12-20T16:24:53Z",
       "license": "MIT",
       "maintainer": "MMRIZE",
       "maintainerURL": "https://github.com/MMRIZE",
@@ -5882,14 +5913,14 @@
     },
     {
       "category": "Calendar",
-      "defaultSortWeight": 4,
+      "defaultSortWeight": 0,
       "description": "Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`.",
       "hasGithubIssues": true,
       "id": "MagicMirrorModules/MMM-CalendarExtPlan",
       "image": "MMM-CalendarExtPlan---klaernie.webp",
       "isArchived": false,
-      "issues": true,
-      "lastCommit": "2026-12-11T00:00:26Z",
+      "issues": false,
+      "lastCommit": "2026-12-20T14:15:09Z",
       "license": "MIT",
       "maintainer": "klaernie",
       "maintainerURL": "https://github.com/MagicMirrorModules",
@@ -6278,6 +6309,7 @@
       "maintainer": "Michdo93",
       "maintainerURL": "https://github.com/Michdo93",
       "name": "MMM-Face-Gesture",
+      "stars": 0,
       "tags": [
         "face recognition",
         "gesture",
@@ -6303,6 +6335,7 @@
       "maintainer": "Michdo93",
       "maintainerURL": "https://github.com/Michdo93",
       "name": "MMM-Voice-Offline",
+      "stars": 0,
       "tags": [
         "voice",
         "speech recognition",
@@ -6327,6 +6360,7 @@
       "maintainer": "Michdo93",
       "maintainerURL": "https://github.com/Michdo93",
       "name": "MMM-openHAB-Floorplan",
+      "stars": 0,
       "tags": [
         "openhab",
         "openhab5",
@@ -6349,6 +6383,7 @@
       "maintainer": "Michdo93",
       "maintainerURL": "https://github.com/Michdo93",
       "name": "MMM-openHAB-Items",
+      "stars": 0,
       "tags": [
         "openhab",
         "openhab5",
@@ -6371,6 +6406,7 @@
       "maintainer": "Michdo93",
       "maintainerURL": "https://github.com/Michdo93",
       "name": "MMM-openHAB-QuickWatch",
+      "stars": 0,
       "tags": [
         "openhab",
         "openhab5",
@@ -6393,6 +6429,7 @@
       "maintainer": "Michdo93",
       "maintainerURL": "https://github.com/Michdo93",
       "name": "MMM-openHAB-Remote",
+      "stars": 0,
       "tags": [
         "openhab",
         "openhab5",
@@ -8662,6 +8699,7 @@
       "maintainer": "TouaregWarrior",
       "maintainerURL": "https://github.com/TouaregWarrior",
       "name": "MMM-AntarcticIcebergTracker",
+      "stars": 0,
       "tags": [
         "icebergs",
         "antarctica",
@@ -8684,6 +8722,7 @@
       "maintainer": "TouaregWarrior",
       "maintainerURL": "https://github.com/TouaregWarrior",
       "name": "MMM-AsteroidWatch",
+      "stars": 0,
       "tags": [
         "asteroid",
         "astronomy",
@@ -8707,6 +8746,7 @@
       "maintainer": "TouaregWarrior",
       "maintainerURL": "https://github.com/TouaregWarrior",
       "name": "MMM-DeepSpaceNetwork",
+      "stars": 0,
       "tags": [
         "space",
         "nasa",
@@ -8730,6 +8770,7 @@
       "maintainer": "TouaregWarrior",
       "maintainerURL": "https://github.com/TouaregWarrior",
       "name": "MMM-Earthquake",
+      "stars": 0,
       "tags": [
         "earthquake",
         "usgs",
@@ -8797,6 +8838,7 @@
       "maintainer": "TouaregWarrior",
       "maintainerURL": "https://github.com/TouaregWarrior",
       "name": "MMM-NetworkWatch",
+      "stars": 0,
       "tags": [
         "network",
         "ping",
@@ -9108,7 +9150,7 @@
     },
     {
       "category": "Weather",
-      "defaultSortWeight": 7,
+      "defaultSortWeight": 8,
       "description": "A compact clock and current temperature display.",
       "hasGithubIssues": true,
       "id": "TouaregWarrior/MMM-WeatherClock",
@@ -11035,6 +11077,26 @@
         "energy"
       ],
       "url": "https://github.com/bdavj/MMM-AgileGlance"
+    },
+    {
+      "category": "Entertainment / Misc",
+      "defaultSortWeight": 5,
+      "description": "Shows a dad joke from GroanDeck every hour. Optional max length keeps it on one line. No API key needed.",
+      "hasGithubIssues": null,
+      "id": "bderickson/MMM-DadJoke",
+      "image": "MMM-DadJoke---bderickson.webp",
+      "isArchived": false,
+      "issues": true,
+      "lastCommit": "2026-12-20T17:42:52Z",
+      "license": "MIT",
+      "maintainer": "bderickson",
+      "maintainerURL": "https://github.com/bderickson",
+      "name": "MMM-DadJoke",
+      "tags": [
+        "dad-jokes",
+        "jokes"
+      ],
+      "url": "https://github.com/bderickson/MMM-DadJoke"
     },
     {
       "category": "Transport / Travel",
@@ -14870,7 +14932,7 @@
       "image": "MMM-MusicAssistant---egeekial.webp",
       "isArchived": false,
       "issues": true,
-      "lastCommit": "2026-12-19T18:02:29Z",
+      "lastCommit": "2026-12-20T19:09:02Z",
       "license": "MIT",
       "maintainer": "egeekial",
       "maintainerURL": "https://github.com/egeekial",
@@ -15221,7 +15283,7 @@
     },
     {
       "category": "Calendar",
-      "defaultSortWeight": 9,
+      "defaultSortWeight": 10,
       "description": "Displays today's calendar events in a clean, minimal block.",
       "hasGithubIssues": null,
       "id": "ex247/MMM-TodayBlock",
@@ -16804,6 +16866,7 @@
       "maintainer": "guffisk7",
       "maintainerURL": "https://github.com/guffisk7",
       "name": "MMM-OutfitCoach",
+      "stars": 0,
       "tags": [
         "ollama",
         "llm",
@@ -17523,7 +17586,7 @@
     },
     {
       "category": "Sports",
-      "defaultSortWeight": 15,
+      "defaultSortWeight": 16,
       "description": "Display the driver standings from the current Formula 1 season.",
       "hasGithubIssues": null,
       "id": "ianperrin/MMM-Formula1",
@@ -19135,7 +19198,7 @@
       "id": "jupadin/MMM-XKCD",
       "isArchived": false,
       "issues": true,
-      "lastCommit": "2025-12-26T13:42:30Z",
+      "lastCommit": "2025-12-26T13:43:02Z",
       "license": "MIT",
       "maintainer": "jupadin",
       "maintainerURL": "https://github.com/jupadin",
@@ -19282,7 +19345,7 @@
       "id": "juzim/MMM-Api",
       "isArchived": false,
       "issues": true,
-      "lastCommit": "2021-10-22T18:35:48Z",
+      "lastCommit": "2018-03-10T20:54:43Z",
       "license": "MIT",
       "maintainer": "JuZim",
       "maintainerURL": "https://github.com/juzim",
@@ -20299,14 +20362,14 @@
     },
     {
       "category": "News / Information",
-      "defaultSortWeight": 9,
+      "defaultSortWeight": 10,
       "description": "Display the daily special deal from [eshopspecials.gr](https://www.eshopspecials.gr/) — including the product image, price, and description.",
       "hasGithubIssues": null,
       "id": "mariosgouros/MMM-eshopspecials",
       "image": "MMM-eshopspecials---MSg.webp",
       "isArchived": false,
       "issues": true,
-      "lastCommit": "2026-12-07T08:51:20Z",
+      "lastCommit": "2026-12-20T16:02:07Z",
       "license": "MIT",
       "maintainer": "MSg",
       "maintainerURL": "https://github.com/mariosgouros",
@@ -30413,8 +30476,9 @@
       "url": "https://github.com/zzflops/MMM-Caltrain"
     },
     {
+      "branch": "master",
       "category": "Weather",
-      "defaultSortWeight": 11,
+      "defaultSortWeight": 12,
       "description": "Displays snow reports from bergfex.at. Countries provided by bergfex.at can be configured and set.",
       "hasGithubIssues": false,
       "id": "MajorChris1983/MMM-bergfex",
@@ -30438,8 +30502,9 @@
       "url": "https://gitlab.com/MajorChris1983/MMM-bergfex"
     },
     {
+      "branch": "master",
       "category": "Transport / Travel",
-      "defaultSortWeight": 21,
+      "defaultSortWeight": 22,
       "description": "Display next passing times and traffic information from the RATP for Metros, RERs, and Tramways of Paris, France. Fully featured.",
       "hasGithubIssues": false,
       "id": "closingin/mmm-ratp",
@@ -30454,8 +30519,9 @@
       "url": "https://gitlab.com/closingin/mmm-ratp"
     },
     {
+      "branch": "master",
       "category": "Entertainment / Misc",
-      "defaultSortWeight": 20,
+      "defaultSortWeight": 21,
       "description": "Display your Instagram photos, videos, multiple media postings, and post description. Makes use of the Facebook Instagram Graph API.",
       "hasGithubIssues": false,
       "id": "doctorfree/MMM-InstagramView",
@@ -30475,8 +30541,9 @@
       "url": "https://gitlab.com/doctorfree/MMM-InstagramView"
     },
     {
+      "branch": "master",
       "category": "Utility / IoT / 3rd Party / Integration",
-      "defaultSortWeight": 12,
+      "defaultSortWeight": 13,
       "description": "Embed YouTube videos and playlists using the Electron webview tag rather than an iframe. May assist access to YouTube videos blocked in an iframe.",
       "hasGithubIssues": false,
       "id": "doctorfree/MMM-YouTubeWebView",
@@ -30495,8 +30562,9 @@
       "url": "https://gitlab.com/doctorfree/MMM-YouTubeWebView"
     },
     {
+      "branch": "master",
       "category": "Transport / Travel",
-      "defaultSortWeight": 11,
+      "defaultSortWeight": 12,
       "description": "Displays current flights in a defined area with a map containing the plane positions.",
       "hasGithubIssues": false,
       "id": "khassel/MMM-Flights",
@@ -30517,8 +30585,9 @@
       "url": "https://gitlab.com/khassel/MMM-Flights"
     },
     {
+      "branch": "master",
       "category": "Entertainment / Misc",
-      "defaultSortWeight": 7,
+      "defaultSortWeight": 8,
       "description": "Displays current position of the International Space Station on a map.",
       "hasGithubIssues": false,
       "id": "khassel/MMM-ISS-Map",
@@ -30539,8 +30608,9 @@
       "url": "https://gitlab.com/khassel/MMM-ISS-Map"
     },
     {
+      "branch": "master",
       "category": "Utility / IoT / 3rd Party / Integration",
-      "defaultSortWeight": 8,
+      "defaultSortWeight": 9,
       "description": "Simplifies module installation in MagicMirror.",
       "hasGithubIssues": false,
       "id": "khassel/MMM-ModInstall",
@@ -30554,8 +30624,9 @@
       "url": "https://gitlab.com/khassel/MMM-ModInstall"
     },
     {
+      "branch": "master",
       "category": "Utility / IoT / 3rd Party / Integration",
-      "defaultSortWeight": 8,
+      "defaultSortWeight": 9,
       "description": "Shows repository statistics for DockerHub, GitHub and GitLab.",
       "hasGithubIssues": false,
       "id": "khassel/MMM-RepoStats",
@@ -30581,8 +30652,9 @@
       "url": "https://gitlab.com/khassel/MMM-RepoStats"
     },
     {
+      "branch": "master",
       "category": "Utility / IoT / 3rd Party / Integration",
-      "defaultSortWeight": 7,
+      "defaultSortWeight": 8,
       "description": "Shows output of commands executed on the host.",
       "hasGithubIssues": false,
       "id": "khassel/MMM-Shell-Output",
@@ -30601,8 +30673,9 @@
       "url": "https://gitlab.com/khassel/MMM-Shell-Output"
     },
     {
+      "branch": "master",
       "category": "Utility / IoT / 3rd Party / Integration",
-      "defaultSortWeight": 8,
+      "defaultSortWeight": 9,
       "description": "A simple PIR motion sensor module where you can specify your own commands for controlling gpio and screen.",
       "hasGithubIssues": false,
       "id": "khassel/MMM-Universal-Pir",
@@ -30616,8 +30689,9 @@
       "url": "https://gitlab.com/khassel/MMM-Universal-Pir"
     },
     {
+      "branch": "master",
       "category": "Weather Themes",
-      "defaultSortWeight": 14,
+      "defaultSortWeight": 15,
       "description": "Weather module theme which uses [skycons](https://github.com/maxdow/skycons).",
       "hasGithubIssues": false,
       "id": "khassel/MMT-WeatherSkycons",

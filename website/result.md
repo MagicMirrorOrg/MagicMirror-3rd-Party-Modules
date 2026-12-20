@@ -1,6 +1,6 @@
 # Result of the module analysis
 
-Last update: 2026-12-20T13:14:06.270Z
+Last update: 2026-12-20T19:59:46.646Z
 
 ## General notes
 
@@ -11,13 +11,13 @@ Last update: 2026-12-20T13:14:06.270Z
 
 |                      | number   |
 |:---------------------|:--------:|
-| modules analyzed     |   1578   |
-| maintainers          |    886   |
-| modules with issues  |   1554   |
-| issues               |  23302   |
+| modules analyzed     |   1579   |
+| maintainers          |    887   |
+| modules with issues  |   1553   |
+| issues               |  23294   |
 | modules at bitbucket |      1   |
 | modules at codeberg  |      1   |
-| modules at github    |   1565   |
+| modules at github    |   1566   |
 | modules at gitlab    |     11   |
 
 ## Modules with issues
@@ -25,20 +25,21 @@ Last update: 2026-12-20T13:14:06.270Z
 ### [MMM-UVIndex by rsperezn](https://bitbucket.org/rsperezn/mmm-uvindex)
 
 1. There is no `package.json`. We need this file to gather information about the module for the module list page.
-2. Typo: Found `Magic Mirror` in file `MMM-UVIndex.js`: Replace it with `MagicMirror²`.
-3. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-4. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
-5. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-6. Recommendation: The README seems to have incorrect clone instructions. Please check the URL.
-7. Warning: No LICENSE file ([example LICENSE file](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS/blob/main/LICENSE.md)).
-8. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-9. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-10. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-11. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-12. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-UVIndex.js`. Please declare and import your own dependency.
-13. Recommendation: In `MMM-UVIndex.js:232:36`: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-14. ESLint: MMM-UVIndex.js: Line 210, Column 51: 'payload' is defined but never used. (rule: no-unused-vars)
-15. ESLint: MMM-UVIndex.js: Line 210, Column 60: 'sender' is defined but never used. (rule: no-unused-vars)
+2. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+3. Typo: Found `Magic Mirror` in file `MMM-UVIndex.js`: Replace it with `MagicMirror²`.
+4. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+5. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
+6. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+7. Recommendation: The README seems to have incorrect clone instructions. Please check the URL.
+8. Warning: No LICENSE file ([example LICENSE file](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS/blob/main/LICENSE.md)).
+9. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+10. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+11. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+12. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+13. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-UVIndex.js`. Please declare and import your own dependency.
+14. Recommendation: In `MMM-UVIndex.js:232:36`: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+15. ESLint: MMM-UVIndex.js: Line 210, Column 51: 'payload' is defined but never used. (rule: no-unused-vars)
+16. ESLint: MMM-UVIndex.js: Line 210, Column 60: 'sender' is defined but never used. (rule: no-unused-vars)
 
 ### [MMM-NCTtimes by dnmmrdr](https://codeberg.org/drdisgust/MMM-NCTtimes)
 
@@ -61,35 +62,37 @@ Last update: 2026-12-20T13:14:06.270Z
 
 ### [MMM-socialbicycles by 0lek](https://github.com/0lek/MMM-socialbicycles)
 
-1. Issues are not enabled in the GitHub repository. So users cannot report bugs. Please enable issues in your repo.
-2. Typo: Found `Magic Mirror` in file `MMM-socialbicycles.js`: Replace it with `MagicMirror²`.
-3. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
-4. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-5. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-6. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
-7. Warning: No LICENSE file ([example LICENSE file](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS/blob/main/LICENSE.md)).
-8. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-9. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-10. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-11. Deprecated: In `node_helper.js:9:23`: request: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-12. ESLint: node_helper.js: Line 52, Column 7: The value assigned to 'socialBikeData' is not used in subsequent statements. (rule: no-useless-assignment)
-13. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-14. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Issues are not enabled in the GitHub repository. So users cannot report bugs. Please enable issues in your repo.
+3. Typo: Found `Magic Mirror` in file `MMM-socialbicycles.js`: Replace it with `MagicMirror²`.
+4. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
+5. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+6. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+7. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
+8. Warning: No LICENSE file ([example LICENSE file](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS/blob/main/LICENSE.md)).
+9. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+10. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+11. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+12. Deprecated: In `node_helper.js:9:23`: request: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+13. ESLint: node_helper.js: Line 52, Column 7: The value assigned to 'socialBikeData' is not used in subsequent statements. (rule: no-useless-assignment)
+14. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+15. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
 
 ### [MMM-SoccerLiveScore by 0m4r](https://github.com/0m4r/MMM-SoccerLiveScore)
 
-1. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-2. Deprecated: Found `"lockfileVersion": 2` in file `package-lock.json`: Run `npm update` to update to lockfileVersion 3.
-3. Recommendation: Found `eslint .` in file `package.json`: Drop the trailing '.' when invoking ESLint v9 or newer.
-4. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-5. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-6. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-7. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-8. Recommendation: In `.github/workflows/github-traffic-action_cron-trigger.yml:16:13`: Upgrade workflows to use actions/checkout@v7.
-9. Recommendation: In `.github/workflows/github-traffic-action_manual-trigger.yml:14:13`: Upgrade workflows to use actions/checkout@v7.
-10. ESLint: MMM-SoccerLiveScore.js: Line 455, Column 32: 'position' is defined but never used. (rule: no-unused-vars)
-11. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-12. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+3. Deprecated: Found `"lockfileVersion": 2` in file `package-lock.json`: Run `npm update` to update to lockfileVersion 3.
+4. Recommendation: Found `eslint .` in file `package.json`: Drop the trailing '.' when invoking ESLint v9 or newer.
+5. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+6. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+7. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+8. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+9. Recommendation: In `.github/workflows/github-traffic-action_cron-trigger.yml:16:13`: Upgrade workflows to use actions/checkout@v7.
+10. Recommendation: In `.github/workflows/github-traffic-action_manual-trigger.yml:14:13`: Upgrade workflows to use actions/checkout@v7.
+11. ESLint: MMM-SoccerLiveScore.js: Line 455, Column 32: 'position' is defined but never used. (rule: no-unused-vars)
+12. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+13. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
 
 ### [MMM-euro2024 by 0m4r](https://github.com/0m4r/MMM-euro2024)
 
@@ -174,51 +177,54 @@ Last update: 2026-12-20T13:14:06.270Z
 
 ### [MMM-Rijks by 73cirdan](https://github.com/73cirdan/MMM-Rijks)
 
-1. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-2. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-3. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-4. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-5. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-6. Recommendation: In `node_helper.js:9:23`: axios: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-7. ESLint: MMM-Rijks.js: Line 63, Column 9: 'wrapper' is assigned a value but never used. (rule: no-unused-vars)
-8. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-9. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
-10. ESLint: package.json: Line 22, Column 5: "axios" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/fetch.md (rule: depend/ban-dependencies)
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+3. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+4. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+5. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+6. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+7. Recommendation: In `node_helper.js:9:23`: axios: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+8. ESLint: MMM-Rijks.js: Line 63, Column 9: 'wrapper' is assigned a value but never used. (rule: no-unused-vars)
+9. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+10. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+11. ESLint: package.json: Line 22, Column 5: "axios" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/fetch.md (rule: depend/ban-dependencies)
 
 ### [MMM-bustimes by cirdan](https://github.com/73cirdan/MMM-bustimes)
 
-1. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-2. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
-3. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-4. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-5. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-6. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-7. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-8. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-bustimes.js`. Please declare and import your own dependency.
-9. Recommendation: In `node_helper.js:12:23`: axios: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-10. ESLint: MMM-bustimes.js: Line 146, Column 13: The value assigned to 'time' is not used in subsequent statements. (rule: no-useless-assignment)
-11. ESLint: MMM-bustimes.js: Line 324, Column 23: 'spacer' is assigned a value but never used. (rule: no-unused-vars)
-12. ESLint: MMM-bustimes.js: Line 400, Column 23: 'dest' is assigned a value but never used. (rule: no-unused-vars)
-13. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-14. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
-15. ESLint: package.json: Line 23, Column 5: "axios" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/fetch.md (rule: depend/ban-dependencies)
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+3. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
+4. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+5. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+6. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+7. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+8. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+9. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-bustimes.js`. Please declare and import your own dependency.
+10. Recommendation: In `node_helper.js:12:23`: axios: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+11. ESLint: MMM-bustimes.js: Line 146, Column 13: The value assigned to 'time' is not used in subsequent statements. (rule: no-useless-assignment)
+12. ESLint: MMM-bustimes.js: Line 324, Column 23: 'spacer' is assigned a value but never used. (rule: no-unused-vars)
+13. ESLint: MMM-bustimes.js: Line 400, Column 23: 'dest' is assigned a value but never used. (rule: no-unused-vars)
+14. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+15. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+16. ESLint: package.json: Line 23, Column 5: "axios" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/fetch.md (rule: depend/ban-dependencies)
 
 ### [MMM-rainfc by cirdan](https://github.com/73cirdan/MMM-rainfc)
 
-1. Typo: Found `Magic Mirror` in file `MMM-rainfc.js`: Replace it with `MagicMirror²`.
-2. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
-3. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-4. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
-5. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-6. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
-7. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-8. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-9. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-10. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-11. Recommendation: In `node_helper.js:11:23`: axios: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-12. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-13. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
-14. ESLint: package.json: Line 22, Column 5: "axios" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/fetch.md (rule: depend/ban-dependencies)
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Typo: Found `Magic Mirror` in file `MMM-rainfc.js`: Replace it with `MagicMirror²`.
+3. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
+4. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+5. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
+6. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+7. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
+8. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+9. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+10. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+11. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+12. Recommendation: In `node_helper.js:11:23`: axios: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+13. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+14. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+15. ESLint: package.json: Line 22, Column 5: "axios" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/fetch.md (rule: depend/ban-dependencies)
 
 ### [MMM-AIWallpaper by ajocham](https://github.com/AJOCHAM/MMM-AIWallpaper)
 
@@ -275,36 +281,38 @@ Last update: 2026-12-20T13:14:06.270Z
 2. `package.json` issue: No repository field.
 3. `package.json` issue: No license field.
 4. There are no keywords in 'package.json'. We would use them as tags on the module list page.
-5. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-6. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
-7. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-8. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-9. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-10. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-11. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-12. Recommendation: In `node_helper.js:2:23`: node-fetch: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-13. ESLint: MMM-HusqvarnaAutomower.js: Line 149, Column 11: 'mode' is assigned a value but never used. (rule: no-unused-vars)
-14. ESLint: MMM-HusqvarnaAutomower.js: Line 192, Column 11: 'mode_ger' is assigned a value but never used. (rule: no-unused-vars)
-15. ESLint: package.json: Line 1, Column 1: Property 'description' is required. (rule: package-json/require-description)
-16. ESLint: package.json: Line 1, Column 1: Property 'license' is required. (rule: package-json/require-license)
-17. ESLint: package.json: Line 1, Column 1: Property 'repository' is required. (rule: package-json/require-repository)
-18. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-19. ESLint: package.json: Line 1, Column 1: Property attribution is required. Either `author` or `contributors` should be defined. (rule: package-json/require-attribution)
-20. ESLint: package.json: Line 5, Column 5: "node-fetch" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/fetch.md (rule: depend/ban-dependencies)
+5. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+6. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+7. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
+8. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+9. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+10. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+11. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+12. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+13. Recommendation: In `node_helper.js:2:23`: node-fetch: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+14. ESLint: MMM-HusqvarnaAutomower.js: Line 149, Column 11: 'mode' is assigned a value but never used. (rule: no-unused-vars)
+15. ESLint: MMM-HusqvarnaAutomower.js: Line 192, Column 11: 'mode_ger' is assigned a value but never used. (rule: no-unused-vars)
+16. ESLint: package.json: Line 1, Column 1: Property 'description' is required. (rule: package-json/require-description)
+17. ESLint: package.json: Line 1, Column 1: Property 'license' is required. (rule: package-json/require-license)
+18. ESLint: package.json: Line 1, Column 1: Property 'repository' is required. (rule: package-json/require-repository)
+19. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+20. ESLint: package.json: Line 1, Column 1: Property attribution is required. Either `author` or `contributors` should be defined. (rule: package-json/require-attribution)
+21. ESLint: package.json: Line 5, Column 5: "node-fetch" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/fetch.md (rule: depend/ban-dependencies)
 
 ### [MMM-Phototvoltaik by ASteinsdoerfer](https://github.com/ASteinsdoerfer/MMM-Photovoltaik)
 
-1. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-2. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
-3. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-4. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-5. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-6. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-7. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-8. Recommendation: In `MMM-Photovoltaik.js:28:23`: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-9. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-10. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
-11. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+3. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
+4. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+5. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+6. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+7. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+8. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+9. Recommendation: In `MMM-Photovoltaik.js:28:23`: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+10. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+11. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+12. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-WootDeals by AdamKogut](https://github.com/AdamKogut/MMM-WootDeals)
 
@@ -327,114 +335,96 @@ Last update: 2026-12-20T13:14:06.270Z
 ### [MMM-CollegeFootballTop25 by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-CollegeFootballTop25)
 
 1. There is no `package.json`. We need this file to gather information about the module for the module list page.
-2. Typo: Found `Magic Mirror` in file `MMM-CollegeFootballTop25.js`: Replace it with `MagicMirror²`.
-3. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
-4. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-5. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
-6. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-7. Recommendation: The README seems not to have clone instructions.
-8. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
-9. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-10. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-11. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-12. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-13. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
+2. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+3. Typo: Found `Magic Mirror` in file `MMM-CollegeFootballTop25.js`: Replace it with `MagicMirror²`.
+4. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
+5. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+6. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
+7. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+8. Recommendation: The README seems not to have clone instructions.
+9. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
+10. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+11. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+12. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+13. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+14. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-DCMetroTrainTimes by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes)
 
 1. There is no `package.json`. We need this file to gather information about the module for the module list page.
-2. Typo: Found `Magic Mirror` in file `MMM-DCMetroTrainTimes.js`: Replace it with `MagicMirror²`.
-3. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
-4. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-5. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
-6. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-7. Recommendation: The README seems not to have clone instructions.
-8. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
-9. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-10. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-11. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-12. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-13. ESLint: MMM-DCMetroTrainTimes.js: Line 160, Column 57: Unnecessary escape character: \'. (rule: no-useless-escape)
-14. ESLint: MMM-DCMetroTrainTimes.js: Line 162, Column 32: Unnecessary escape character: \'. (rule: no-useless-escape)
-15. ESLint: MMM-DCMetroTrainTimes.js: Line 164, Column 57: Unnecessary escape character: \'. (rule: no-useless-escape)
-16. ESLint: MMM-DCMetroTrainTimes.js: Line 164, Column 74: Unnecessary escape character: \'. (rule: no-useless-escape)
-17. ESLint: MMM-DCMetroTrainTimes.js: Line 185, Column 57: Unnecessary escape character: \'. (rule: no-useless-escape)
-18. ESLint: MMM-DCMetroTrainTimes.js: Line 187, Column 32: Unnecessary escape character: \'. (rule: no-useless-escape)
-19. ESLint: MMM-DCMetroTrainTimes.js: Line 189, Column 57: Unnecessary escape character: \'. (rule: no-useless-escape)
-20. ESLint: MMM-DCMetroTrainTimes.js: Line 189, Column 74: Unnecessary escape character: \'. (rule: no-useless-escape)
-21. ESLint: node_helper.js: Line 14, Column 23: https: Replace `https` with the scoped import `node:https`. (rule: eslintN/prefer-node-protocol)
-22. ESLint: node_helper.js: Line 15, Column 7: 'querystring' is assigned a value but never used. (rule: no-unused-vars)
-23. ESLint: node_helper.js: Line 141, Column 20: 'e' is defined but never used. (rule: no-unused-vars)
-24. ESLint: node_helper.js: Line 215, Column 18: 'tLocationName' is assigned a value but never used. (rule: no-unused-vars)
-25. ESLint: node_helper.js: Line 284, Column 20: 'e' is defined but never used. (rule: no-unused-vars)
-26. ESLint: stationcodes/getStationCodes.js: Line 10, Column 23: https: Replace `https` with the scoped import `node:https`. (rule: eslintN/prefer-node-protocol)
+2. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+3. Typo: Found `Magic Mirror` in file `MMM-DCMetroTrainTimes.js`: Replace it with `MagicMirror²`.
+4. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
+5. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+6. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
+7. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+8. Recommendation: The README seems not to have clone instructions.
+9. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
+10. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+11. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+12. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+13. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+14. ESLint: MMM-DCMetroTrainTimes.js: Line 160, Column 57: Unnecessary escape character: \'. (rule: no-useless-escape)
+15. ESLint: MMM-DCMetroTrainTimes.js: Line 162, Column 32: Unnecessary escape character: \'. (rule: no-useless-escape)
+16. ESLint: MMM-DCMetroTrainTimes.js: Line 164, Column 57: Unnecessary escape character: \'. (rule: no-useless-escape)
+17. ESLint: MMM-DCMetroTrainTimes.js: Line 164, Column 74: Unnecessary escape character: \'. (rule: no-useless-escape)
+18. ESLint: MMM-DCMetroTrainTimes.js: Line 185, Column 57: Unnecessary escape character: \'. (rule: no-useless-escape)
+19. ESLint: MMM-DCMetroTrainTimes.js: Line 187, Column 32: Unnecessary escape character: \'. (rule: no-useless-escape)
+20. ESLint: MMM-DCMetroTrainTimes.js: Line 189, Column 57: Unnecessary escape character: \'. (rule: no-useless-escape)
+21. ESLint: MMM-DCMetroTrainTimes.js: Line 189, Column 74: Unnecessary escape character: \'. (rule: no-useless-escape)
+22. ESLint: node_helper.js: Line 14, Column 23: https: Replace `https` with the scoped import `node:https`. (rule: eslintN/prefer-node-protocol)
+23. ESLint: node_helper.js: Line 15, Column 7: 'querystring' is assigned a value but never used. (rule: no-unused-vars)
+24. ESLint: node_helper.js: Line 141, Column 20: 'e' is defined but never used. (rule: no-unused-vars)
+25. ESLint: node_helper.js: Line 215, Column 18: 'tLocationName' is assigned a value but never used. (rule: no-unused-vars)
+26. ESLint: node_helper.js: Line 284, Column 20: 'e' is defined but never used. (rule: no-unused-vars)
+27. ESLint: stationcodes/getStationCodes.js: Line 10, Column 23: https: Replace `https` with the scoped import `node:https`. (rule: eslintN/prefer-node-protocol)
 
 ### [MMM-RottenTomatoes by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes)
 
 1. There is no `package.json`. We need this file to gather information about the module for the module list page.
-2. Typo: Found `Magic Mirror` in file `MMM-RottenTomatoes.js`: Replace it with `MagicMirror²`.
-3. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
-4. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-5. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
-6. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-7. Recommendation: The README seems not to have clone instructions.
-8. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
-9. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-10. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-11. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-12. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-13. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
+2. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+3. Typo: Found `Magic Mirror` in file `MMM-RottenTomatoes.js`: Replace it with `MagicMirror²`.
+4. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
+5. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+6. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
+7. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+8. Recommendation: The README seems not to have clone instructions.
+9. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
+10. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+11. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+12. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+13. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+14. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-TweetsByTimelineOrList by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList)
 
 1. There is no `package.json`. We need this file to gather information about the module for the module list page.
-2. Typo: Found `Magic Mirror` in file `MMM-TweetsByTimelineOrList.js`: Replace it with `MagicMirror²`.
-3. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
-4. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-5. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
-6. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-7. Recommendation: The README seems not to have clone instructions.
-8. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
-9. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-10. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-11. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-12. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-13. ESLint: MMM-TweetsByTimelineOrList.js: Line 107, Column 13: The value assigned to 'returnTweets' is not used in subsequent statements. (rule: no-useless-assignment)
-14. ESLint: node_helper.js: Line 61, Column 36: Unexpected control character(s) in regular expression: \x00. (rule: no-control-regex)
-15. ESLint: node_helper.js: Line 67, Column 13: Redundant double negation. (rule: no-extra-boolean-cast)
-16. ESLint: node_helper.js: Line 168, Column 13: The value assigned to 'query' is not used in subsequent statements. (rule: no-useless-assignment)
-17. ESLint: node_helper.js: Line 169, Column 13: The value assigned to 'params' is not used in subsequent statements. (rule: no-useless-assignment)
-18. ESLint: node_helper.js: Line 185, Column 59: 'response' is defined but never used. (rule: no-unused-vars)
-19. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
+2. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+3. Typo: Found `Magic Mirror` in file `MMM-TweetsByTimelineOrList.js`: Replace it with `MagicMirror²`.
+4. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
+5. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+6. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
+7. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+8. Recommendation: The README seems not to have clone instructions.
+9. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
+10. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+11. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+12. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+13. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+14. ESLint: MMM-TweetsByTimelineOrList.js: Line 107, Column 13: The value assigned to 'returnTweets' is not used in subsequent statements. (rule: no-useless-assignment)
+15. ESLint: node_helper.js: Line 61, Column 36: Unexpected control character(s) in regular expression: \x00. (rule: no-control-regex)
+16. ESLint: node_helper.js: Line 67, Column 13: Redundant double negation. (rule: no-extra-boolean-cast)
+17. ESLint: node_helper.js: Line 168, Column 13: The value assigned to 'query' is not used in subsequent statements. (rule: no-useless-assignment)
+18. ESLint: node_helper.js: Line 169, Column 13: The value assigned to 'params' is not used in subsequent statements. (rule: no-useless-assignment)
+19. ESLint: node_helper.js: Line 185, Column 59: 'response' is defined but never used. (rule: no-unused-vars)
+20. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-TwitterTrendsByPlace by AdamMoses-GitHub](https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace)
 
-1. Typo: Found `Magic Mirror` in file `MMM-TwitterTrendsByPlace.js`: Replace it with `MagicMirror²`.
-2. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-3. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
-4. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-5. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
-6. Deprecated: Found `"lockfileVersion": 1` in file `package-lock.json`: Run `npm update` to update to lockfileVersion 3.
-7. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-8. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-9. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-10. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-11. ESLint: MMM-TwitterTrendsByPlace.js: Line 64, Column 7: 'self' is assigned a value but never used. (rule: no-unused-vars)
-12. ESLint: MMM-TwitterTrendsByPlace.js: Line 114, Column 9: 'trendName' is assigned a value but never used. (rule: no-unused-vars)
-13. ESLint: MMM-TwitterTrendsByPlace.js: Line 116, Column 9: The value assigned to 'trendCountDisplay' is not used in subsequent statements. (rule: no-useless-assignment)
-14. ESLint: node_helper.js: Line 44, Column 7: 'self' is assigned a value but never used. (rule: no-unused-vars)
-15. ESLint: node_helper.js: Line 61, Column 63: 'response' is defined but never used. (rule: no-unused-vars)
-16. ESLint: node_helper.js: Line 73, Column 10: The value assigned to 'curTrendName' is not used in subsequent statements. (rule: no-useless-assignment)
-17. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-18. ESLint: package.json: Line 1, Column 1: Property attribution is required. Either `author` or `contributors` should be defined. (rule: package-json/require-attribution)
-19. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
-
-### [MMM-imhdsk by Adman](https://github.com/Adman/MMM-imhdsk)
-
-1. Typo: Found `Magic Mirror` in file `MMM-imhdsk.css`: Replace it with `MagicMirror²`.
-2. Typo: Found `Magic Mirror` in file `MMM-imhdsk.js`: Replace it with `MagicMirror²`.
-3. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
-4. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Typo: Found `Magic Mirror` in file `MMM-TwitterTrendsByPlace.js`: Replace it with `MagicMirror²`.
+3. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+4. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
 5. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
 6. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
 7. Deprecated: Found `"lockfileVersion": 1` in file `package-lock.json`: Run `npm update` to update to lockfileVersion 3.
@@ -442,63 +432,89 @@ Last update: 2026-12-20T13:14:06.270Z
 9. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
 10. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
 11. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-12. ESLint: MMM-imhdsk.js: Line 45, Column 13: 'payload' is assigned a value but never used. (rule: no-unused-vars)
-13. ESLint: node_helper.js: Line 31, Column 27: 'err' is defined but never used. (rule: no-unused-vars)
-14. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-15. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+12. ESLint: MMM-TwitterTrendsByPlace.js: Line 64, Column 7: 'self' is assigned a value but never used. (rule: no-unused-vars)
+13. ESLint: MMM-TwitterTrendsByPlace.js: Line 114, Column 9: 'trendName' is assigned a value but never used. (rule: no-unused-vars)
+14. ESLint: MMM-TwitterTrendsByPlace.js: Line 116, Column 9: The value assigned to 'trendCountDisplay' is not used in subsequent statements. (rule: no-useless-assignment)
+15. ESLint: node_helper.js: Line 44, Column 7: 'self' is assigned a value but never used. (rule: no-unused-vars)
+16. ESLint: node_helper.js: Line 61, Column 63: 'response' is defined but never used. (rule: no-unused-vars)
+17. ESLint: node_helper.js: Line 73, Column 10: The value assigned to 'curTrendName' is not used in subsequent statements. (rule: no-useless-assignment)
+18. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+19. ESLint: package.json: Line 1, Column 1: Property attribution is required. Either `author` or `contributors` should be defined. (rule: package-json/require-attribution)
+20. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
+
+### [MMM-imhdsk by Adman](https://github.com/Adman/MMM-imhdsk)
+
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Typo: Found `Magic Mirror` in file `MMM-imhdsk.css`: Replace it with `MagicMirror²`.
+3. Typo: Found `Magic Mirror` in file `MMM-imhdsk.js`: Replace it with `MagicMirror²`.
+4. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
+5. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+6. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+7. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
+8. Deprecated: Found `"lockfileVersion": 1` in file `package-lock.json`: Run `npm update` to update to lockfileVersion 3.
+9. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+10. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+11. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+12. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+13. ESLint: MMM-imhdsk.js: Line 45, Column 13: 'payload' is assigned a value but never used. (rule: no-unused-vars)
+14. ESLint: node_helper.js: Line 31, Column 27: 'err' is defined but never used. (rule: no-unused-vars)
+15. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+16. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
 
 ### [MMM-Netatmo-Presence by AgP42](https://github.com/AgP42/MMM-Netatmo-Presence)
 
-1. Typo: Found `Magic Mirror` in file `MMM-Netatmo-Presence.js`: Replace it with `MagicMirror²`.
-2. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
-3. Typo: Found `[MagicMirror]` in file `README.md`: Replace it with `[MagicMirror²]`.
-4. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
-5. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-6. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
-7. Typo: Found `Magic Mirror` in file `package.json`: Replace it with `MagicMirror²`.
-8. Warning: No LICENSE file ([example LICENSE file](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS/blob/main/LICENSE.md)).
-9. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-10. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-11. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-12. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-13. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-Netatmo-Presence.js`. Please declare and import your own dependency.
-14. Deprecated: In `node_helper.js:10:23`: request: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-15. ESLint: node_helper.js: Line 10, Column 5: 'request' is assigned a value but never used. (rule: no-unused-vars)
-16. ESLint: node_helper.js: Line 44, Column 23: https: Replace `https` with the scoped import `node:https`. (rule: eslintN/prefer-node-protocol)
-17. ESLint: node_helper.js: Line 77, Column 10: 'refresh_token' is assigned a value but never used. (rule: no-unused-vars)
-18. ESLint: node_helper.js: Line 78, Column 10: 'scope' is assigned a value but never used. (rule: no-unused-vars)
-19. ESLint: node_helper.js: Line 122, Column 23: https: Replace `https` with the scoped import `node:https`. (rule: eslintN/prefer-node-protocol)
-20. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-21. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
-22. ESLint: package.json: Line 18, Column 3: At least one contributor should be defined. (rule: package-json/require-attribution)
-23. ESLint: package.json: Line 18, Column 19: Invalid contributors: the type should be an `Array` of objects with at least a `name` property, and optionally `email` and `url` (rule: package-json/valid-contributors)
-24. ESLint: package.json: Line 24, Column 19: Entries in 'dependencies' are not in lexicographical order (rule: package-json/sort-collections)
-25. ESLint: package.json: Line 27, Column 5: "body-parser" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/body-parser.md (rule: depend/ban-dependencies)
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Typo: Found `Magic Mirror` in file `MMM-Netatmo-Presence.js`: Replace it with `MagicMirror²`.
+3. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
+4. Typo: Found `[MagicMirror]` in file `README.md`: Replace it with `[MagicMirror²]`.
+5. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
+6. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+7. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
+8. Typo: Found `Magic Mirror` in file `package.json`: Replace it with `MagicMirror²`.
+9. Warning: No LICENSE file ([example LICENSE file](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS/blob/main/LICENSE.md)).
+10. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+11. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+12. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+13. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+14. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-Netatmo-Presence.js`. Please declare and import your own dependency.
+15. Deprecated: In `node_helper.js:10:23`: request: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+16. ESLint: node_helper.js: Line 10, Column 5: 'request' is assigned a value but never used. (rule: no-unused-vars)
+17. ESLint: node_helper.js: Line 44, Column 23: https: Replace `https` with the scoped import `node:https`. (rule: eslintN/prefer-node-protocol)
+18. ESLint: node_helper.js: Line 77, Column 10: 'refresh_token' is assigned a value but never used. (rule: no-unused-vars)
+19. ESLint: node_helper.js: Line 78, Column 10: 'scope' is assigned a value but never used. (rule: no-unused-vars)
+20. ESLint: node_helper.js: Line 122, Column 23: https: Replace `https` with the scoped import `node:https`. (rule: eslintN/prefer-node-protocol)
+21. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+22. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+23. ESLint: package.json: Line 18, Column 3: At least one contributor should be defined. (rule: package-json/require-attribution)
+24. ESLint: package.json: Line 18, Column 19: Invalid contributors: the type should be an `Array` of objects with at least a `name` property, and optionally `email` and `url` (rule: package-json/valid-contributors)
+25. ESLint: package.json: Line 24, Column 19: Entries in 'dependencies' are not in lexicographical order (rule: package-json/sort-collections)
+26. ESLint: package.json: Line 27, Column 5: "body-parser" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/body-parser.md (rule: depend/ban-dependencies)
 
 ### [MMM-iFrame-Ping by AgP42](https://github.com/AgP42/MMM-iFrame-Ping)
 
-1. Typo: Found `Magic Mirror` in file `MMM-iFrame-Ping.js`: Replace it with `MagicMirror²`.
-2. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
-3. Typo: Found `[MagicMirror]` in file `README.md`: Replace it with `[MagicMirror²]`.
-4. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
-5. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-6. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
-7. Typo: Found `Magic Mirror` in file `package.json`: Replace it with `MagicMirror²`.
-8. Warning: No LICENSE file ([example LICENSE file](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS/blob/main/LICENSE.md)).
-9. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-10. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-11. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-12. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-13. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-iFrame-Ping.js`. Please declare and import your own dependency.
-14. Deprecated: In `node_helper.js:11:23`: request: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-15. ESLint: MMM-iFrame-Ping.js: Line 32, Column 3: Read-only global 'self' should not be modified. (rule: no-global-assign)
-16. ESLint: node_helper.js: Line 27, Column 38: 'body' is defined but never used. (rule: no-unused-vars)
-17. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-18. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
-19. ESLint: package.json: Line 17, Column 3: At least one contributor should be defined. (rule: package-json/require-attribution)
-20. ESLint: package.json: Line 17, Column 19: Invalid contributors: the type should be an `Array` of objects with at least a `name` property, and optionally `email` and `url` (rule: package-json/valid-contributors)
-21. ESLint: package.json: Line 23, Column 19: Entries in 'dependencies' are not in lexicographical order (rule: package-json/sort-collections)
-22. ESLint: package.json: Line 26, Column 5: "body-parser" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/body-parser.md (rule: depend/ban-dependencies)
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Typo: Found `Magic Mirror` in file `MMM-iFrame-Ping.js`: Replace it with `MagicMirror²`.
+3. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
+4. Typo: Found `[MagicMirror]` in file `README.md`: Replace it with `[MagicMirror²]`.
+5. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
+6. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+7. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
+8. Typo: Found `Magic Mirror` in file `package.json`: Replace it with `MagicMirror²`.
+9. Warning: No LICENSE file ([example LICENSE file](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS/blob/main/LICENSE.md)).
+10. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+11. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+12. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+13. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+14. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-iFrame-Ping.js`. Please declare and import your own dependency.
+15. Deprecated: In `node_helper.js:11:23`: request: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+16. ESLint: MMM-iFrame-Ping.js: Line 32, Column 3: Read-only global 'self' should not be modified. (rule: no-global-assign)
+17. ESLint: node_helper.js: Line 27, Column 38: 'body' is defined but never used. (rule: no-unused-vars)
+18. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+19. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+20. ESLint: package.json: Line 17, Column 3: At least one contributor should be defined. (rule: package-json/require-attribution)
+21. ESLint: package.json: Line 17, Column 19: Invalid contributors: the type should be an `Array` of objects with at least a `name` property, and optionally `email` and `url` (rule: package-json/valid-contributors)
+22. ESLint: package.json: Line 23, Column 19: Entries in 'dependencies' are not in lexicographical order (rule: package-json/sort-collections)
+23. ESLint: package.json: Line 26, Column 5: "body-parser" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/body-parser.md (rule: depend/ban-dependencies)
 
 ### [MMM-TheSpaceDevs by AlexMNet](https://github.com/AlexMNet/MMM-TheSpaceDevs)
 
@@ -517,27 +533,28 @@ Last update: 2026-12-20T13:14:06.270Z
 
 ### [MMM-Instagram2020 by AlexanderSalter](https://github.com/AlexanderSalter/MMM-Instagram2020)
 
-1. Typo: Found `Magic Mirror` in file `MMM-Instagram2020.js`: Replace it with `MagicMirror²`.
-2. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
-3. Typo: Found `MagicMirror2` in file `README.md`: Replace it with `MagicMirror²`.
-4. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
-5. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-6. Recommendation: The README seems to have a config example without a trailing comma. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-7. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
-8. Typo: Found `Magic Mirror` in file `package.json`: Replace it with `MagicMirror²`.
-9. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-10. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-11. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-12. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-13. Deprecated: In `node_helper.js:10:23`: request: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-14. Deprecated: In `node_helper.js:188:16`: 'url.parse' was deprecated since v11.0.0. Use 'url.URL' constructor instead.
-15. ESLint: node_helper.js: Line 55, Column 10: 'id' is assigned a value but never used. (rule: no-unused-vars)
-16. ESLint: node_helper.js: Line 178, Column 7: 'self' is assigned a value but never used. (rule: no-unused-vars)
-17. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-18. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
-19. ESLint: package.json: Line 17, Column 3: At least one contributor should be defined. (rule: package-json/require-attribution)
-20. ESLint: package.json: Line 17, Column 19: Invalid contributors: the type should be an `Array` of objects with at least a `name` property, and optionally `email` and `url` (rule: package-json/valid-contributors)
-21. ESLint: package.json: Line 23, Column 19: Entries in 'dependencies' are not in lexicographical order (rule: package-json/sort-collections)
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Typo: Found `Magic Mirror` in file `MMM-Instagram2020.js`: Replace it with `MagicMirror²`.
+3. Typo: Found `Magic Mirror` in file `README.md`: Replace it with `MagicMirror²`.
+4. Typo: Found `MagicMirror2` in file `README.md`: Replace it with `MagicMirror²`.
+5. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
+6. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+7. Recommendation: The README seems to have a config example without a trailing comma. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+8. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
+9. Typo: Found `Magic Mirror` in file `package.json`: Replace it with `MagicMirror²`.
+10. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+11. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+12. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+13. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+14. Deprecated: In `node_helper.js:10:23`: request: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+15. Deprecated: In `node_helper.js:188:16`: 'url.parse' was deprecated since v11.0.0. Use 'url.URL' constructor instead.
+16. ESLint: node_helper.js: Line 55, Column 10: 'id' is assigned a value but never used. (rule: no-unused-vars)
+17. ESLint: node_helper.js: Line 178, Column 7: 'self' is assigned a value but never used. (rule: no-unused-vars)
+18. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+19. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+20. ESLint: package.json: Line 17, Column 3: At least one contributor should be defined. (rule: package-json/require-attribution)
+21. ESLint: package.json: Line 17, Column 19: Invalid contributors: the type should be an `Array` of objects with at least a `name` property, and optionally `email` and `url` (rule: package-json/valid-contributors)
+22. ESLint: package.json: Line 23, Column 19: Entries in 'dependencies' are not in lexicographical order (rule: package-json/sort-collections)
 
 ### [MMM-DaysOff by AliceNewsum](https://github.com/AliceNewsum/MMM-DaysOff)
 
@@ -553,6 +570,7 @@ Last update: 2026-12-20T13:14:06.270Z
 10. ESLint: node_helper.js: Line 3, Column 22: http: Replace `http` with the scoped import `node:http`. (rule: eslintN/prefer-node-protocol)
 11. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
 12. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+13. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-Packages by AliceNewsum](https://github.com/AliceNewsum/MMM-Packages)
 
@@ -566,6 +584,7 @@ Last update: 2026-12-20T13:14:06.270Z
 8. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
 9. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
 10. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+11. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-Tasks by AliceNewsum](https://github.com/AliceNewsum/MMM-Tasks)
 
@@ -2808,11 +2827,12 @@ Last update: 2026-12-20T13:14:06.270Z
 ### [MMM-metlinkBus by BlueberryEggTart](https://github.com/BlueberryEggTart88/MMM-metlinkBus)
 
 1. An error occurred while getting information from 'package.json': Expected ',' or '}' after property value in JSON at position 344 (line 17 column 3)
-2. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-3. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-4. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-5. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-6. ESLint: package.json: Line 17, Column 3: Parsing error: Unexpected token '"repository"'. (rule: null)
+2. Error: The file `package.json` is not valid JSON: Expected ',' or '}' after property value in JSON at position 344 (line 17 column 3)
+3. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+4. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+5. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+6. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+7. ESLint: package.json: Line 17, Column 3: Parsing error: Unexpected token '"repository"'. (rule: null)
 
 ### [MMM-BirdNET by Brian Hepler](https://github.com/BrianHepler/MMM-BirdNET)
 
@@ -5811,7 +5831,8 @@ Last update: 2026-12-20T13:14:06.270Z
 ### [MMM-ConfigEditor by Justin-Shultz](https://github.com/Justin-Shultz/MMM-ConfigEditor)
 
 1. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-2. Information: There are updates for 3 dependencie(s):
+2. Error: The file `package-lock.json` is not valid JSON: Bad control character in string literal in JSON at position 325 (line 15 column 31)
+3. Information: There are updates for 3 dependencie(s):
    - acorn -> ^8.19.2
    - eslint -> ^10.17.0
    - globals -> ^17.15.0
@@ -6475,53 +6496,6 @@ Last update: 2026-12-20T13:14:06.270Z
 1. Information: There are updates for 1 dependencie(s):
    - eslint -> ^10.17.0
 
-### [MMM-TelegramBot by MMRIZE](https://github.com/MMRIZE/MMM-TelegramBot)
-
-1. Typo: Found `Magic Mirror` in file `MMM-TelegramBot.js`: Replace it with `MagicMirror²`.
-2. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-3. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
-4. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-5. Recommendation: The README seems not to have clone instructions.
-6. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-7. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-8. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-9. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-10. ESLint: MMM-TelegramBot.js: Line 106, Column 9: 'moduleName' is assigned a value but never used. (rule: no-unused-vars)
-11. ESLint: MMM-TelegramBot.js: Line 113, Column 14: 'j' is assigned a value but never used. (rule: no-unused-vars)
-12. ESLint: MMM-TelegramBot.js: Line 122, Column 9: 'isNameUsed' is assigned a value but never used. (rule: no-unused-vars)
-13. ESLint: MMM-TelegramBot.js: Line 295, Column 9: The value assigned to 'text' is not used in subsequent statements. (rule: no-useless-assignment)
-14. ESLint: MMM-TelegramBot.js: Line 308, Column 9: 'error' is assigned a value but never used. (rule: no-unused-vars)
-15. ESLint: MMM-TelegramBot.js: Line 320, Column 16: 'e' is defined but never used. (rule: no-unused-vars)
-16. ESLint: MMM-TelegramBot.js: Line 345, Column 9: The value assigned to 'text' is not used in subsequent statements. (rule: no-useless-assignment)
-17. ESLint: MMM-TelegramBot.js: Line 410, Column 9: 'lockString' is assigned a value but never used. (rule: no-unused-vars)
-18. ESLint: MMM-TelegramBot.js: Line 419, Column 9: 'lockString' is assigned a value but never used. (rule: no-unused-vars)
-19. ESLint: MMM-TelegramBot.js: Line 499, Column 9: The value assigned to 'text' is not used in subsequent statements. (rule: no-useless-assignment)
-20. ESLint: MMM-TelegramBot.js: Line 515, Column 9: The value assigned to 'text' is not used in subsequent statements. (rule: no-useless-assignment)
-21. ESLint: MMM-TelegramBot.js: Line 527, Column 9: The value assigned to 'text' is not used in subsequent statements. (rule: no-useless-assignment)
-22. ESLint: MMM-TelegramBot.js: Line 568, Column 38: Unnecessary escape character: \.. (rule: no-useless-escape)
-23. ESLint: MMM-TelegramBot.js: Line 569, Column 31: Unnecessary escape character: \-. (rule: no-useless-escape)
-24. ESLint: MMM-TelegramBot.js: Line 599, Column 9: 'result' is assigned a value but never used. (rule: no-unused-vars)
-25. ESLint: MMM-TelegramBot.js: Line 611, Column 9: The value assigned to 'args' is not used in subsequent statements. (rule: no-useless-assignment)
-26. ESLint: MMM-TelegramBot.js: Line 612, Column 9: 'response' is assigned a value but never used. (rule: no-unused-vars)
-27. ESLint: MMM-TelegramBot.js: Line 613, Column 9: 'chatId' is assigned a value but never used. (rule: no-unused-vars)
-28. ESLint: MMM-TelegramBot.js: Line 617, Column 46: Unnecessary escape character: \/. (rule: no-useless-escape)
-29. ESLint: MMM-TelegramBot.js: Line 617, Column 64: Unnecessary escape character: \s. (rule: no-useless-escape)
-30. ESLint: MMM-TelegramBot.js: Line 763, Column 9: The value assigned to 'dom' is not used in subsequent statements. (rule: no-useless-assignment)
-31. ESLint: MMM-TelegramBot.js: Line 845, Column 40: 'e' is defined but never used. (rule: no-unused-vars)
-32. ESLint: MMM-TelegramBot.js: Line 952, Column 13: 'commands' is assigned a value but never used. (rule: no-unused-vars)
-33. ESLint: TELBOT_lib.js: Line 12, Column 10: 'TelegramBotExtraChars' is defined but never used. (rule: no-unused-vars)
-34. ESLint: node_helper.js: Line 8, Column 23: https: Replace `https` with the scoped import `node:https`. (rule: eslintN/prefer-node-protocol)
-35. ESLint: node_helper.js: Line 42, Column 7: 'dateFormat' is constant. (rule: no-const-assign)
-36. ESLint: node_helper.js: Line 70, Column 15: 'me' is assigned a value but never used. (rule: no-unused-vars)
-37. ESLint: node_helper.js: Line 236, Column 43: 'retmsg' is defined but never used. (rule: no-unused-vars)
-38. ESLint: node_helper.js: Line 267, Column 15: 'request' is assigned a value but never used. (rule: no-unused-vars)
-39. ESLint: node_helper.js: Line 393, Column 9: The value assigned to 'data' is not used in subsequent statements. (rule: no-useless-assignment)
-40. ESLint: node_helper.js: Line 555, Column 44: 'stderr' is defined but never used. (rule: no-unused-vars)
-41. ESLint: node_helper.js: Line 576, Column 24: 'session' is defined but never used. (rule: no-unused-vars)
-42. ESLint: node_helper.js: Line 585, Column 43: 'stderr' is defined but never used. (rule: no-unused-vars)
-43. ESLint: package.json: Line 1, Column 1: Property attribution is required. Either `author` or `contributors` should be defined. (rule: package-json/require-attribution)
-44. ESLint: package.json: Line 34, Column 5: "dotenv" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/dotenv.md (rule: depend/ban-dependencies)
-
 ### [MMM-anotherNewsFeed by MMRIZE](https://github.com/MMRIZE/MMM-anotherNewsFeed)
 
 1. Information: There are updates for 1 dependencie(s):
@@ -6568,14 +6542,6 @@ Last update: 2026-12-20T13:14:06.270Z
 ### [MMM-CalendarExtMiniMonth by klaernie](https://github.com/MagicMirrorModules/MMM-CalendarExtMiniMonth)
 
 1. Information: There are updates for 1 dependencie(s):
-   - eslint -> ^10.17.0
-
-### [MMM-CalendarExtPlan by klaernie](https://github.com/MagicMirrorModules/MMM-CalendarExtPlan)
-
-1. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-2. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-3. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-CalendarExtPlan.js`. Please declare and import your own dependency.
-4. Information: There are updates for 1 dependencie(s):
    - eslint -> ^10.17.0
 
 ### [MMM-CalendarExtTimeline by klaernie](https://github.com/MagicMirrorModules/MMM-CalendarExtTimeline)
@@ -8918,7 +8884,6 @@ system error: No such file or directory
 2. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
 3. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
 4. Recommendation: Add a `config.schema.json` to provide configuration validation and editor support.
-5. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-SpaceLaunch by TouaregWarrior](https://github.com/TouaregWarrior/MMM-SpaceLaunch)
 
@@ -8935,7 +8900,6 @@ system error: No such file or directory
 2. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
 3. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
 4. Recommendation: Add a `config.schema.json` to provide configuration validation and editor support.
-5. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-SpacePopulation by TouaregWarrior](https://github.com/TouaregWarrior/MMM-SpacePopulation)
 
@@ -8943,7 +8907,6 @@ system error: No such file or directory
 2. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
 3. ESLint: MMM-SpacePopulation.js: Line 59, Column 42: Unnecessary escape character: \-. (rule: no-useless-escape)
 4. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-5. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-Sunsynk by TouaregWarrior](https://github.com/TouaregWarrior/MMM-Sunsynk)
 
@@ -8951,7 +8914,6 @@ system error: No such file or directory
 2. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
 3. ESLint: node_helper.js: Line 69, Column 77: Empty block statement. (rule: no-empty)
 4. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-5. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-UKPowerGrid by TouaregWarrior](https://github.com/TouaregWarrior/MMM-UKPowerGrid)
 
@@ -8959,7 +8921,6 @@ system error: No such file or directory
 2. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
 3. ESLint: grid.js: Line 2, Column 21: https: Replace `https` with the scoped import `node:https`. (rule: eslintN/prefer-node-protocol)
 4. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-5. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-UKReservoirs by TouaregWarrior](https://github.com/TouaregWarrior/MMM-UKReservoirs)
 
@@ -8967,7 +8928,6 @@ system error: No such file or directory
 2. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
 3. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
 4. Recommendation: Add a `config.schema.json` to provide configuration validation and editor support.
-5. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-UKSafetyAlerts by TouaregWarrior](https://github.com/TouaregWarrior/MMM-UKSafetyAlerts)
 
@@ -8975,7 +8935,6 @@ system error: No such file or directory
 2. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
 3. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
 4. Recommendation: Add a `config.schema.json` to provide configuration validation and editor support.
-5. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-VolcanoWatch by TouaregWarrior](https://github.com/TouaregWarrior/MMM-VolcanoWatch)
 
@@ -8983,18 +8942,17 @@ system error: No such file or directory
 2. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
 3. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
 4. Recommendation: Add a `config.schema.json` to provide configuration validation and editor support.
-5. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-WeatherClock by TouaregWarrior](https://github.com/TouaregWarrior/MMM-WeatherClock)
 
 1. An error occurred while getting information from 'package.json': Expected double-quoted property name in JSON at position 648 (line 25 column 1)
 2. No compatible or wrong license field in 'package.json' or LICENSE file. Without that, we can't use an image.
 3. Deprecated: Found `api.openweathermap.org/data/2.5` in file `MMM-WeatherClock.js`: OpenWeather API 2.5 is deprecated - upgrade integrations to v3.
-4. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-5. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-6. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-WeatherClock.js`. Please declare and import your own dependency.
-7. ESLint: package.json: Line 24, Column 4: Parsing error: Unexpected token ','. (rule: null)
-8. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
+4. Error: The file `package.json` is not valid JSON: Expected double-quoted property name in JSON at position 648 (line 25 column 1)
+5. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+6. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+7. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-WeatherClock.js`. Please declare and import your own dependency.
+8. ESLint: package.json: Line 24, Column 4: Parsing error: Unexpected token ','. (rule: null)
 
 ### [MMM-TomTomTrafficIncidents by travelbacon](https://github.com/Travelbacon/MMM-TomTomTrafficIncidents)
 
@@ -9101,7 +9059,6 @@ system error: No such file or directory
 8. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
 9. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
 10. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-11. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-CustomTable by Uncle Roger](https://github.com/Unclearogre/MMM-CustomTable)
 
@@ -9117,7 +9074,6 @@ system error: No such file or directory
 10. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
 11. ESLint: MMM-CustomTable.js: Line 72, Column 50: 'payload' is defined but never used. (rule: no-unused-vars)
 12. ESLint: MMM-CustomTable.js: Line 72, Column 59: 'sender' is defined but never used. (rule: no-unused-vars)
-13. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-MailMessage by Uncle Roger](https://github.com/Unclearogre/MMM-MailMessage)
 
@@ -10712,6 +10668,14 @@ system error: No such file or directory
 8. ESLint: package.json: Line 1, Column 1: Property attribution is required. Either `author` or `contributors` should be defined. (rule: package-json/require-attribution)
 9. ESLint: package.json: Line 27, Column 3: The field 'dependencies' does nothing and can be removed. (rule: package-json/no-empty-fields)
 
+### [MMM-DadJoke by bderickson](https://github.com/bderickson/MMM-DadJoke)
+
+1. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+2. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+3. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+4. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+5. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+
 ### [MMM-TomTomTraffic by bendardenne](https://github.com/bendardenne/MMM-TomTomTraffic)
 
 1. There are no keywords in 'package.json'. We would use them as tags on the module list page.
@@ -11618,7 +11582,7 @@ system error: No such file or directory
 2. ESLint: package.json: Line 46, Column 16: Entries in 'overrides' are not in lexicographical order (rule: package-json/sort-collections)
 3. Recommendation: Add a `config.schema.json` to provide configuration validation and editor support.
 4. Information: There are updates for 5 dependencie(s):
-   - nodemailer -> ^10.6.6
+   - nodemailer -> ^10.6.7
    - @eslint/markdown -> ^9.0.0
    - @stylistic/eslint-plugin -> ^6.1.0
    - eslint -> ^10.17.0
@@ -13827,7 +13791,7 @@ system error: No such file or directory
    - @stylistic/eslint-plugin -> ^6.1.0
    - commit-and-tag-version -> ^13.6.0
    - eslint -> ^10.17.0
-   - eslint-plugin-jsdoc -> ^65.8.0
+   - eslint-plugin-jsdoc -> ^65.8.1
    - globals -> ^17.15.0
    - lint-staged -> ^17.7.0
 
@@ -14144,12 +14108,13 @@ system error: No such file or directory
 1. An error occurred while getting information from 'package.json': Expected double-quoted property name in JSON at position 567 (line 23 column 1)
 2. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
 3. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-4. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-5. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-6. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-7. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-8. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-TodayBlock.js`. Please declare and import your own dependency.
-9. ESLint: package.json: Line 22, Column 63: Parsing error: Unexpected token ','. (rule: null)
+4. Error: The file `package.json` is not valid JSON: Expected double-quoted property name in JSON at position 567 (line 23 column 1)
+5. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+6. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+7. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+8. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+9. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-TodayBlock.js`. Please declare and import your own dependency.
+10. ESLint: package.json: Line 22, Column 63: Parsing error: Unexpected token ','. (rule: null)
 
 ### [MMM-BartTimes by Alex Goldstein](https://github.com/falafel2222/MMM-BartTimes)
 
@@ -16525,21 +16490,22 @@ system error: No such file or directory
 
 1. Recommendation: Found `prettier/prettier` in file `.stylelintrc.json`: Config would be cleaner using 'stylelint-prettier/recommended'. [See here](https://github.com/prettier/stylelint-prettier).
 2. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-3. Recommendation: Found `npm run` in file `package.json`: Prefer `node --run` over invoking npm run directly.
-4. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-5. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-6. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-7. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-8. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-Formula1.js`. Please declare and import your own dependency.
-9. Recommendation: In `MMM-Formula1.js:371:22`: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-10. Recommendation: In `node_helper.js:11:23`: axios: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-11. ESLint: node_helper.js: Line 62, Column 13: The value assigned to 'data' is not used in subsequent statements. (rule: no-useless-assignment)
-12. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-13. ESLint: package.json: Line 26, Column 3: At least one contributor should be defined. (rule: package-json/require-attribution)
-14. ESLint: package.json: Line 26, Column 19: Invalid contributors: the type should be an `Array` of objects with at least a `name` property, and optionally `email` and `url` (rule: package-json/valid-contributors)
-15. ESLint: package.json: Line 33, Column 5: "axios" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/fetch.md (rule: depend/ban-dependencies)
-16. ESLint: package.json: Line 35, Column 22: Entries in 'devDependencies' are not in lexicographical order (rule: package-json/sort-collections)
-17. ESLint: tests/node_helper.test.js: Line 1, Column 7: 'expect' is assigned a value but never used. (rule: no-unused-vars)
+3. Error: The file `package-lock.json` is not valid JSON: Expected property name or '}' in JSON at position 21906 (line 589 column 1)
+4. Recommendation: Found `npm run` in file `package.json`: Prefer `node --run` over invoking npm run directly.
+5. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+6. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+7. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+8. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+9. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-Formula1.js`. Please declare and import your own dependency.
+10. Recommendation: In `MMM-Formula1.js:371:22`: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+11. Recommendation: In `node_helper.js:11:23`: axios: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+12. ESLint: node_helper.js: Line 62, Column 13: The value assigned to 'data' is not used in subsequent statements. (rule: no-useless-assignment)
+13. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+14. ESLint: package.json: Line 26, Column 3: At least one contributor should be defined. (rule: package-json/require-attribution)
+15. ESLint: package.json: Line 26, Column 19: Invalid contributors: the type should be an `Array` of objects with at least a `name` property, and optionally `email` and `url` (rule: package-json/valid-contributors)
+16. ESLint: package.json: Line 33, Column 5: "axios" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/fetch.md (rule: depend/ban-dependencies)
+17. ESLint: package.json: Line 35, Column 22: Entries in 'devDependencies' are not in lexicographical order (rule: package-json/sort-collections)
+18. ESLint: tests/node_helper.test.js: Line 1, Column 7: 'expect' is assigned a value but never used. (rule: no-unused-vars)
 
 ### [MMM-ModuleScheduler by ianperrin](https://github.com/ianperrin/MMM-ModuleScheduler)
 
@@ -17495,7 +17461,6 @@ system error: No such file or directory
 3. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
 4. ESLint: package.json: Line 1, Column 1: Property attribution is required. Either `author` or `contributors` should be defined. (rule: package-json/require-attribution)
 5. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
-6. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-NowPlaying by johnster000](https://github.com/johnster000/MMM-NowPlaying)
 
@@ -17517,7 +17482,6 @@ system error: No such file or directory
 16. ESLint: package.json: Line 1, Column 1: Property attribution is required. Either `author` or `contributors` should be defined. (rule: package-json/require-attribution)
 17. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
 18. ESLint: package.json: Line 12, Column 19: Entries in 'dependencies' are not in lexicographical order (rule: package-json/sort-collections)
-19. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-Tasklist by johnster000](https://github.com/johnster000/MMM-Tasklist)
 
@@ -17525,7 +17489,6 @@ system error: No such file or directory
 2. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
 3. ESLint: package.json: Line 1, Column 1: Property attribution is required. Either `author` or `contributors` should be defined. (rule: package-json/require-attribution)
 4. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
-5. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-FamilyChores by jonyo](https://github.com/jonyo/MMM-FamilyChores)
 
@@ -17691,7 +17654,6 @@ system error: No such file or directory
 11. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
 12. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
 13. ESLint: package.json: Line 17, Column 5: "node-fetch" should be replaced with an alternative package. Read more here: https://github.com/es-tooling/module-replacements/blob/main/docs/modules/fetch.md (rule: depend/ban-dependencies)
-14. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-OneBusAway by Jesus Silva](https://github.com/jugler/MMM-OneBusAway)
 
@@ -17926,7 +17888,6 @@ system error: No such file or directory
 8. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
 9. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
 10. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-BornBeforeDate.js`. Please declare and import your own dependency.
-11. GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.
 
 ### [MMM-DigClock by justjim1220](https://github.com/justjim1220/MMM-DigClock)
 
@@ -18924,8 +18885,9 @@ system error: No such file or directory
 5. ESLint: node_helper.js: Line 15, Column 14: 'e' is defined but never used. (rule: no-unused-vars)
 6. ESLint: node_helper.js: Line 58, Column 55: 'payload' is defined but never used. (rule: no-unused-vars)
 7. ESLint: node_helper.js: Line 101, Column 20: 'e' is defined but never used. (rule: no-unused-vars)
-8. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-9. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+8. ESLint: node_helper.js: Line 204, Column 16: 'e' is defined but never used. (rule: no-unused-vars)
+9. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+10. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
 
 ### [MMM-GPollen by martijndoes](https://github.com/martijndoes/MMM-GPollen)
 
@@ -23835,7 +23797,7 @@ system error: No such file or directory
    - cspell -> ^10.7.0
    - eslint -> ^10.17.0
    - eslint-plugin-import-x -> ^4.20.1
-   - eslint-plugin-jsdoc -> ^65.8.0
+   - eslint-plugin-jsdoc -> ^65.8.1
    - globals -> ^17.15.0
    - lint-staged -> ^17.7.0
    - playwright -> ^1.66.0
@@ -27561,159 +27523,170 @@ system error: No such file or directory
 ### [MMM-bergfex by MajorChris1983](https://gitlab.com/MajorChris1983/MMM-bergfex)
 
 1. There are duplicates in the keywords in your package.json: forecast
-2. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-3. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
-4. Recommendation: The README seems to have incorrect clone instructions. Please check the URL.
-5. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-6. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-7. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-8. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-9. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-bergfex.js`. Please declare and import your own dependency.
-10. Deprecated: In `node_helper.js:4:25`: request: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-11. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+2. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+3. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+4. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
+5. Recommendation: The README seems to have incorrect clone instructions. Please check the URL.
+6. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+7. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+8. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+9. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+10. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `MMM-bergfex.js`. Please declare and import your own dependency.
+11. Deprecated: In `node_helper.js:4:25`: request: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+12. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
 
 ### [MMM-RATP by closingin](https://gitlab.com/closingin/mmm-ratp)
 
 1. `package.json` issue: No repository field.
 2. `package.json` issue: license should be a valid SPDX license expression
 3. There are no keywords in 'package.json'. We would use them as tags on the module list page.
-4. No compatible or wrong license field in 'package.json' or LICENSE file. Without that, we can't use an image.
-5. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-6. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-7. Deprecated: Found `"lockfileVersion": 1` in file `package-lock.json`: Run `npm update` to update to lockfileVersion 3.
-8. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-9. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-10. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-11. ESLint: MMM-RATP.js: Line 195, Column 9: Unexpected lexical declaration in case block. (rule: no-case-declarations)
-12. ESLint: js/dom_builder.js: Line 22, Column 7: 'DOMBuilder' is defined but never used. (rule: no-unused-vars)
-13. ESLint: js/utils.js: Line 43, Column 10: 'notificationTypeToLower' is defined but never used. (rule: no-unused-vars)
-14. ESLint: js/utils.js: Line 54, Column 10: 'notificationTypeToSentence' is defined but never used. (rule: no-unused-vars)
-15. ESLint: js/utils.js: Line 67, Column 10: 'isConfigurationEmpty' is defined but never used. (rule: no-unused-vars)
-16. ESLint: package.json: Line 1, Column 1: Property 'repository' is required. (rule: package-json/require-repository)
-17. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-18. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
-19. ESLint: package.json: Line 9, Column 3: The field 'keywords' does nothing and can be removed. (rule: package-json/no-empty-fields)
-20. ESLint: package.json: Line 11, Column 14: Invalid license: license should be a valid SPDX license expression (without "LicenseRef"), "UNLICENSED", or "SEE LICENSE IN <filename>" (rule: package-json/valid-license)
-21. ESLint: package.json: Line 11, Column 14: Invalid license: license is similar to the valid expression "GPL-3.0-or-later" (rule: package-json/valid-license)
-
-### [MMM-InstagramView by doctorfree](https://gitlab.com/doctorfree/MMM-InstagramView)
-
-1. Typo: Found `Magic Mirror` in file `MMM-InstagramView.js`: Replace it with `MagicMirror²`.
-2. Typo: Found `[MagicMirror]` in file `README.md`: Replace it with `[MagicMirror²]`.
-3. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
-4. Recommendation: The README seems to have a config example without a trailing comma. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-5. Recommendation: The README seems to have incorrect clone instructions. Please check the URL.
-6. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
-7. Typo: Found `Magic Mirror` in file `package.json`: Replace it with `MagicMirror²`.
-8. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+4. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+5. No compatible or wrong license field in 'package.json' or LICENSE file. Without that, we can't use an image.
+6. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+7. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+8. Deprecated: Found `"lockfileVersion": 1` in file `package-lock.json`: Run `npm update` to update to lockfileVersion 3.
 9. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
 10. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
 11. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-12. Deprecated: In `node_helper.js:11:23`: request: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
-13. ESLint: node_helper.js: Line 67, Column 25: 'id' is assigned a value but never used. (rule: no-unused-vars)
-14. ESLint: node_helper.js: Line 213, Column 13: 'self' is assigned a value but never used. (rule: no-unused-vars)
-15. ESLint: node_helper.js: Line 241, Column 13: 'self' is assigned a value but never used. (rule: no-unused-vars)
-16. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-17. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
-18. ESLint: package.json: Line 17, Column 3: At least one contributor should be defined. (rule: package-json/require-attribution)
-19. ESLint: package.json: Line 17, Column 19: Invalid contributors: the type should be an `Array` of objects with at least a `name` property, and optionally `email` and `url` (rule: package-json/valid-contributors)
-20. ESLint: package.json: Line 23, Column 19: Entries in 'dependencies' are not in lexicographical order (rule: package-json/sort-collections)
+12. ESLint: MMM-RATP.js: Line 195, Column 9: Unexpected lexical declaration in case block. (rule: no-case-declarations)
+13. ESLint: js/dom_builder.js: Line 22, Column 7: 'DOMBuilder' is defined but never used. (rule: no-unused-vars)
+14. ESLint: js/utils.js: Line 43, Column 10: 'notificationTypeToLower' is defined but never used. (rule: no-unused-vars)
+15. ESLint: js/utils.js: Line 54, Column 10: 'notificationTypeToSentence' is defined but never used. (rule: no-unused-vars)
+16. ESLint: js/utils.js: Line 67, Column 10: 'isConfigurationEmpty' is defined but never used. (rule: no-unused-vars)
+17. ESLint: package.json: Line 1, Column 1: Property 'repository' is required. (rule: package-json/require-repository)
+18. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+19. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+20. ESLint: package.json: Line 9, Column 3: The field 'keywords' does nothing and can be removed. (rule: package-json/no-empty-fields)
+21. ESLint: package.json: Line 11, Column 14: Invalid license: license should be a valid SPDX license expression (without "LicenseRef"), "UNLICENSED", or "SEE LICENSE IN <filename>" (rule: package-json/valid-license)
+22. ESLint: package.json: Line 11, Column 14: Invalid license: license is similar to the valid expression "GPL-3.0-or-later" (rule: package-json/valid-license)
+
+### [MMM-InstagramView by doctorfree](https://gitlab.com/doctorfree/MMM-InstagramView)
+
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Typo: Found `Magic Mirror` in file `MMM-InstagramView.js`: Replace it with `MagicMirror²`.
+3. Typo: Found `[MagicMirror]` in file `README.md`: Replace it with `[MagicMirror²]`.
+4. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
+5. Recommendation: The README seems to have a config example without a trailing comma. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+6. Recommendation: The README seems to have incorrect clone instructions. Please check the URL.
+7. Typo: Found `Magic Mirror` in file `node_helper.js`: Replace it with `MagicMirror²`.
+8. Typo: Found `Magic Mirror` in file `package.json`: Replace it with `MagicMirror²`.
+9. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+10. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+11. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+12. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+13. Deprecated: In `node_helper.js:11:23`: request: Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js)).
+14. ESLint: node_helper.js: Line 67, Column 25: 'id' is assigned a value but never used. (rule: no-unused-vars)
+15. ESLint: node_helper.js: Line 213, Column 13: 'self' is assigned a value but never used. (rule: no-unused-vars)
+16. ESLint: node_helper.js: Line 241, Column 13: 'self' is assigned a value but never used. (rule: no-unused-vars)
+17. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+18. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+19. ESLint: package.json: Line 17, Column 3: At least one contributor should be defined. (rule: package-json/require-attribution)
+20. ESLint: package.json: Line 17, Column 19: Invalid contributors: the type should be an `Array` of objects with at least a `name` property, and optionally `email` and `url` (rule: package-json/valid-contributors)
+21. ESLint: package.json: Line 23, Column 19: Entries in 'dependencies' are not in lexicographical order (rule: package-json/sort-collections)
 
 ### [MMM-YouTubeWebView by doctorfree](https://gitlab.com/doctorfree/MMM-YouTubeWebView)
 
-1. Typo: Found `Magic Mirror` in file `MMM-YouTubeWebView.js`: Replace it with `MagicMirror²`.
-2. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
-3. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-4. Deprecated: Found `"lockfileVersion": 1` in file `package-lock.json`: Run `npm update` to update to lockfileVersion 3.
-5. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-6. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-7. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-8. ESLint: MMM-YouTubeWebView.js: Line 67, Column 51: 'payload' is defined but never used. (rule: no-unused-vars)
-9. ESLint: MMM-YouTubeWebView.js: Line 67, Column 60: 'sender' is defined but never used. (rule: no-unused-vars)
-10. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-11. ESLint: package.json: Line 2, Column 10: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
-12. ESLint: package.json: Line 19, Column 2: The field 'dependencies' does nothing and can be removed. (rule: package-json/no-empty-fields)
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Typo: Found `Magic Mirror` in file `MMM-YouTubeWebView.js`: Replace it with `MagicMirror²`.
+3. Outdated: Found `MichMich/MagicMirror` in file `README.md`: Replace it by `MagicMirrorOrg/MagicMirror`.
+4. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+5. Deprecated: Found `"lockfileVersion": 1` in file `package-lock.json`: Run `npm update` to update to lockfileVersion 3.
+6. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+7. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+8. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+9. ESLint: MMM-YouTubeWebView.js: Line 67, Column 51: 'payload' is defined but never used. (rule: no-unused-vars)
+10. ESLint: MMM-YouTubeWebView.js: Line 67, Column 60: 'sender' is defined but never used. (rule: no-unused-vars)
+11. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+12. ESLint: package.json: Line 2, Column 10: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+13. ESLint: package.json: Line 19, Column 2: The field 'dependencies' does nothing and can be removed. (rule: package-json/no-empty-fields)
 
 ### [MMM-Flights by karsten13](https://gitlab.com/khassel/MMM-Flights)
 
-1. Recommendation: Found `https://cdn.jsdelivr.net` in file `MMM-Flights.js`: Prefer bundling dependencies via npm instead of CDN references.
-2. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-3. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-4. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-5. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-6. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-7. ESLint: MMM-Flights.js: Line 457, Column 16: 'reviveFunction' is defined but never used. (rule: no-unused-vars)
-8. ESLint: debug/config.js: Line 136, Column 23: 'flight' is defined but never used. (rule: no-unused-vars)
-9. ESLint: layout/tableDefault.js: Line 1, Column 7: 'getFlightData' is assigned a value but never used. (rule: no-unused-vars)
-10. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-11. ESLint: package.json: Line 21, Column 19: Entries in 'dependencies' are not in lexicographical order (rule: package-json/sort-collections)
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Recommendation: Found `https://cdn.jsdelivr.net` in file `MMM-Flights.js`: Prefer bundling dependencies via npm instead of CDN references.
+3. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+4. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+5. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+6. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+7. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+8. ESLint: MMM-Flights.js: Line 457, Column 16: 'reviveFunction' is defined but never used. (rule: no-unused-vars)
+9. ESLint: debug/config.js: Line 136, Column 23: 'flight' is defined but never used. (rule: no-unused-vars)
+10. ESLint: layout/tableDefault.js: Line 1, Column 7: 'getFlightData' is assigned a value but never used. (rule: no-unused-vars)
+11. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+12. ESLint: package.json: Line 21, Column 19: Entries in 'dependencies' are not in lexicographical order (rule: package-json/sort-collections)
 
 ### [MMM-ISS-Map by karsten13](https://gitlab.com/khassel/MMM-ISS-Map)
 
-1. Recommendation: Found `https://cdn.jsdelivr.net` in file `MMM-ISS-Map.js`: Prefer bundling dependencies via npm instead of CDN references.
-2. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-3. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-4. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-5. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-6. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-7. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+2. Recommendation: Found `https://cdn.jsdelivr.net` in file `MMM-ISS-Map.js`: Prefer bundling dependencies via npm instead of CDN references.
+3. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+4. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+5. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+6. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+7. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+8. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
 
 ### [MMM-ModInstall by karsten13](https://gitlab.com/khassel/MMM-ModInstall)
 
 1. There is no `package.json`. We need this file to gather information about the module for the module list page.
-2. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-3. Recommendation: The README seems to have a config example without a trailing comma. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-4. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-5. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-6. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-7. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-8. ESLint: node_helper.js: Line 147, Column 14: 'e' is defined but never used. (rule: no-unused-vars)
+2. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+3. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+4. Recommendation: The README seems to have a config example without a trailing comma. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+5. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+6. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+7. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+8. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+9. ESLint: node_helper.js: Line 147, Column 14: 'e' is defined but never used. (rule: no-unused-vars)
 
 ### [MMM-RepoStats by karsten13](https://gitlab.com/khassel/MMM-RepoStats)
 
-1. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-2. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-3. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-4. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-5. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-6. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
-7. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
-8. ESLint: package.json: Line 25, Column 19: Entries in 'dependencies' are not in lexicographical order (rule: package-json/sort-collections)
-
-### [MMM-Shell-Output by karsten13](https://gitlab.com/khassel/MMM-Shell-Output)
-
-1. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
 2. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
 3. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
 4. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
 5. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
 6. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
 7. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+8. ESLint: package.json: Line 2, Column 11: Invalid name: name can no longer contain capital letters (rule: package-json/valid-name)
+9. ESLint: package.json: Line 25, Column 19: Entries in 'dependencies' are not in lexicographical order (rule: package-json/sort-collections)
 
-### [MMM-Universal-Pir by karsten13](https://gitlab.com/khassel/MMM-Universal-Pir)
+### [MMM-Shell-Output by karsten13](https://gitlab.com/khassel/MMM-Shell-Output)
 
-1. There is no `package.json`. We need this file to gather information about the module for the module list page.
-2. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
-3. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
-4. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
-5. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
-6. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-7. ESLint: MMM-Universal-Pir.js: Line 71, Column 44: 'payload' is defined but never used. (rule: no-unused-vars)
-8. ESLint: node_helper.js: Line 32, Column 28: 'data' is defined but never used. (rule: no-unused-vars)
-
-### [MMT-WeatherSkycons by karsten13](https://gitlab.com/khassel/MMT-WeatherSkycons)
-
-1. There is no `package.json`. We need this file to gather information about the module for the module list page.
+1. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
 2. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
-3. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
+3. Recommendation: The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
 4. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
 5. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
 6. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
 7. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
-8. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `weathertheme.js`. Please declare and import your own dependency.
-9. ESLint: skycons.js: Line 15, Column 36: 'delay' is defined but never used. (rule: no-unused-vars)
-10. ESLint: skycons.js: Line 260, Column 4: 'b' is assigned a value but never used. (rule: no-unused-vars)
-11. ESLint: skycons.js: Line 261, Column 4: 'c' is assigned a value but never used. (rule: no-unused-vars)
-12. ESLint: skycons.js: Line 502, Column 9: The value assigned to 'x' is not used in subsequent statements. (rule: no-useless-assignment)
-13. ESLint: skycons.js: Line 845, Column 41: 'canvas.width' is assigned to itself. (rule: no-self-assign)
-14. ESLint: skycons.js: Line 862, Column 8: 'i' is defined but never used. (rule: no-unused-vars)
+8. ESLint: package.json: Line 1, Column 1: Property 'type' is required. (rule: package-json/require-type)
+
+### [MMM-Universal-Pir by karsten13](https://gitlab.com/khassel/MMM-Universal-Pir)
+
+1. There is no `package.json`. We need this file to gather information about the module for the module list page.
+2. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+3. Recommendation: The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions)).
+4. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+5. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+6. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+7. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+8. ESLint: MMM-Universal-Pir.js: Line 71, Column 44: 'payload' is defined but never used. (rule: no-unused-vars)
+9. ESLint: node_helper.js: Line 32, Column 28: 'data' is defined but never used. (rule: no-unused-vars)
+
+### [MMT-WeatherSkycons by karsten13](https://gitlab.com/khassel/MMT-WeatherSkycons)
+
+1. There is no `package.json`. We need this file to gather information about the module for the module list page.
+2. Recommendation: The repository's default branch is still named `master`. Consider renaming it to `main`.
+3. Recommendation: The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions)).
+4. Recommendation: The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions)).
+5. Recommendation: There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md)).
+6. Recommendation: There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md)).
+7. Recommendation: There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml)).
+8. Recommendation: No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md)).
+9. Recommendation: Moment usage was detected, but no module-owned `moment`/`moment-timezone` dependency or import was found. This likely relies on core-provided Moment. Detected in: `weathertheme.js`. Please declare and import your own dependency.
+10. ESLint: skycons.js: Line 15, Column 36: 'delay' is defined but never used. (rule: no-unused-vars)
+11. ESLint: skycons.js: Line 260, Column 4: 'b' is assigned a value but never used. (rule: no-unused-vars)
+12. ESLint: skycons.js: Line 261, Column 4: 'c' is assigned a value but never used. (rule: no-unused-vars)
+13. ESLint: skycons.js: Line 502, Column 9: The value assigned to 'x' is not used in subsequent statements. (rule: no-useless-assignment)
+14. ESLint: skycons.js: Line 845, Column 41: 'canvas.width' is assigned to itself. (rule: no-self-assign)
+15. ESLint: skycons.js: Line 862, Column 8: 'i' is defined but never used. (rule: no-unused-vars)
