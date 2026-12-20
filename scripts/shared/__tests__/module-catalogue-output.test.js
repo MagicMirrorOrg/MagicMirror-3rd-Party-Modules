@@ -6,13 +6,13 @@ import { test } from "node:test";
 import { tmpdir } from "node:os";
 import { writePublishedCatalogueOutputs } from "../module-catalogue-output.ts";
 
-async function createProjectRoot(prefix = "module-catalogue-output-test-") {
+async function createProjectRoot (prefix = "module-catalogue-output-test-") {
   const root = await mkdtemp(join(tmpdir(), prefix));
   await mkdir(join(root, "website", "data"), { recursive: true });
   return root;
 }
 
-function createProcessedModule(overrides = {}) {
+function createProcessedModule (overrides = {}) {
   return {
     category: "Test",
     id: "owner/module-a",
@@ -74,9 +74,13 @@ test("restored catalogue files preserve previous modules and unchanged outputs i
   const processedModules = [createProcessedModule({ stars: 5 })];
 
   await writePublishedCatalogueOutputs(processedModules, firstRoot);
-  for (const filename of ["modules.json", "modules.min.json", "issues.json", "stats.json"]) {
-    await copyFile(join(firstRoot, "website", "data", filename), join(secondRoot, "website", "data", filename));
-  }
+  await Promise.all(
+    ["modules.json", "modules.min.json", "issues.json", "stats.json"]
+      .map((filename) => copyFile(
+        join(firstRoot, "website", "data", filename),
+        join(secondRoot, "website", "data", filename)
+      ))
+  );
 
   const previousModules = loadPreviousModules(join(secondRoot, "website", "data", "modules.json"));
   equal(previousModules.get(processedModules[0].url).stars, 5);

@@ -10,9 +10,7 @@ const dependencies = [
 ];
 
 await mkdir(vendorDirectory, { recursive: true });
-for (const [source, destination] of dependencies) {
-  await copyFile(
-    join(projectRoot, "node_modules", source),
-    join(vendorDirectory, destination)
-  );
-}
+await Promise.all(dependencies.map(([source, destination]) => copyFile(
+  join(projectRoot, "node_modules", source),
+  join(vendorDirectory, destination)
+)));

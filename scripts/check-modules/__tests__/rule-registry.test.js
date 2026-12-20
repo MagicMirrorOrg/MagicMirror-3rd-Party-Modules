@@ -39,7 +39,7 @@ test("stage subsets expose rules by stage id", () => {
   const defaultRules = getRulesForStage(DEFAULT_STAGE);
 
   assert.ok(Array.isArray(defaultRules));
-  assert.ok(defaultRules.every(rule => rule.stages.includes(DEFAULT_STAGE)), "Default stage rules should reference modern stage id");
+  assert.ok(defaultRules.every((rule) => rule.stages.includes(DEFAULT_STAGE)), "Default stage rules should reference modern stage id");
 });
 
 test("stage map includes exported subsets", () => {

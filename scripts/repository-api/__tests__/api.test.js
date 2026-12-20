@@ -4,6 +4,14 @@ import assert from "node:assert";
 import { enrichModules } from "../enrich.ts";
 import process from "node:process";
 
+function restoreGitHubToken (previousToken) {
+  if (typeof previousToken === "string") {
+    process.env.GITHUB_TOKEN = previousToken;
+  } else {
+    delete process.env.GITHUB_TOKEN;
+  }
+}
+
 describe("repository-api/api", () => {
   it("fetches the latest Codeberg commit through the commits list endpoint", async () => {
     const repositoryUrl = "https://codeberg.org/drdisgust/MMM-NCTtimes";
@@ -110,7 +118,7 @@ describe("repository-api batch retries", () => {
           client: {
             getJson: (url, options) => {
               if (url.endsWith("/graphql")) {
-                const aliases = [...JSON.parse(options.body).query.matchAll(/(repo\d+): repository\(/gu)];
+                const aliases = [...JSON.parse(options.body).query.matchAll(/(?<alias>repo\d+): repository\(/gu)];
                 sizes.push(aliases.length);
                 if (scenario.alwaysFail || aliases.length === 40) {
                   if (scenario.failure) {
@@ -118,7 +126,7 @@ describe("repository-api batch retries", () => {
                   }
                   return { ok: true, status: 200, data: null };
                 }
-                return { ok: true, status: 200, data: { data: Object.fromEntries(aliases.map(match => [match[1], { stargazerCount: 7 }])) } };
+                return { ok: true, status: 200, data: { data: Object.fromEntries(aliases.map((match) => [match.groups.alias, { stargazerCount: 7 }])) } };
               }
               restCalls += 1;
               return { ok: true, status: 200, data: { default_branch: "main", stargazers_count: 7 } };
@@ -131,21 +139,15 @@ describe("repository-api batch retries", () => {
 
         assert.deepStrictEqual(sizes, scenario.sizes);
         assert.strictEqual(result.length, 40);
-        assert.ok(result.every(module => module.stars === 7));
+        assert.ok(result.every((module) => module.stars === 7));
         assert.strictEqual(restCalls, scenario.fallbackCount * 2);
-        const diagnostics = logger.info.mock.calls.find(call => call.arguments[0] === "GitHub batch diagnostics").arguments[1];
+        const [, diagnostics] = logger.info.mock.calls.find((call) => call.arguments[0] === "GitHub batch diagnostics").arguments;
         assert.strictEqual(diagnostics.individualFallbackAttempts, scenario.fallbackCount);
         assert.strictEqual(diagnostics.individualFallbackSuccesses, scenario.fallbackCount);
         assert.strictEqual(diagnostics.splitRetries, (scenario.sizes.length - 1) / 2);
-        assert.strictEqual(logger.info.mock.calls.filter(call => call.arguments[0].startsWith("Recovered ")).length, 0);
-      }
-      finally {
-        if (typeof previousToken === "string") {
-          process.env.GITHUB_TOKEN = previousToken;
-        }
-        else {
-          delete process.env.GITHUB_TOKEN;
-        }
+        assert.strictEqual(logger.info.mock.calls.filter((call) => call.arguments[0].startsWith("Recovered ")).length, 0);
+      } finally {
+        restoreGitHubToken(previousToken);
       }
     });
   }
@@ -163,38 +165,43 @@ describe("repository-api fallback", () => {
       const options = {
         client: {
           getJson: () => ({ ok: false, status: 403, data: {} }),
-          getText: url => url.endsWith("commits.atom")
-            ? { ok: true, data: "<updated>2026-01-01</updated>" }
-            : { ok: false, data: "" }
+          getText: (url) => {
+            if (url.endsWith("commits.atom")) {
+              return { ok: true, data: "<updated>2026-01-01</updated>" };
+            }
+            return { ok: false, data: "" };
+          }
         },
         forceRefresh: false,
         logger: { debug: mock.fn(), error: mock.fn(), info: mock.fn(), warn: mock.fn() },
         repositoryCache: {
-          get: key => cache.has(key) ? { value: cache.get(key) } : null,
+          get: (key) => {
+            if (cache.has(key)) {
+              return { value: cache.get(key) };
+            }
+            return null;
+          },
           set: (key, value) => cache.set(key, value)
         }
       };
 
-      for (let run = 0; run < 2; run += 1) {
+      const assertEnrichment = async () => {
         const [result] = await enrichModules([module], previousModules, options);
         assert.strictEqual(result.stars, 42);
         assert.strictEqual(result.license, "MIT");
         assert.strictEqual(result.hasGithubIssues, true);
         assert.strictEqual(result.isArchived, true);
         assert.strictEqual(result.lastCommit, "2026-01-01");
-      }
+      };
+      // First call performs the fallback; the second must reuse its partial cache entry.
+      await assertEnrichment();
+      await assertEnrichment();
 
       cache.set("example/MMM-Test", { stars: 0 });
       const [result] = await enrichModules([module], previousModules, options);
       assert.strictEqual(result.stars, 0);
-    }
-    finally {
-      if (typeof previousToken === "string") {
-        process.env.GITHUB_TOKEN = previousToken;
-      }
-      else {
-        delete process.env.GITHUB_TOKEN;
-      }
+    } finally {
+      restoreGitHubToken(previousToken);
     }
   });
 });

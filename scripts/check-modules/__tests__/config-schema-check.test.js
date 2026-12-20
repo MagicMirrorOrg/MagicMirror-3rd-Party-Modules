@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { test } from "node:test";
 import { tmpdir } from "node:os";
 
-async function createModule(context) {
+async function createModule (context) {
   const moduleDir = await mkdtemp(join(tmpdir(), "config-schema-test-"));
   context.after(() => rm(moduleDir, { recursive: true, force: true }));
   return moduleDir;

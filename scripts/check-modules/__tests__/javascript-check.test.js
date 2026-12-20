@@ -13,7 +13,7 @@ import { tmpdir } from "node:os";
 
 const linter = new Linter();
 
-function checkJavaScript(content, relativePath) {
+function checkJavaScript (content, relativePath) {
   return linter.verify(content, eslintConfig, { filename: relativePath }).flatMap((message) => {
     if (message.ruleId === "eslintN/no-deprecated-api") {
       const rule = getRuleById("text-deprecated-node-api");
@@ -70,8 +70,8 @@ test("workflow YAML rules inspect action references and Node versions structural
   const nodeMajor = WORKFLOW_VERSION_POLICY.node.currentMajor;
   const nodeVersions = [nodeMajor - 2, nodeMajor - 1, `${nodeMajor}.x`, nodeMajor, nodeMajor + 2];
   const expectedNodeFindings = nodeVersions.filter((version) => {
-    const match = String(version).match(/^v?(\d+)(?:$|[.-])/u);
-    return match && Number(match[1]) < nodeMajor;
+    const match = String(version).match(/^v?(?<major>\d+)(?:$|[.-])/u);
+    return match && Number(match.groups.major) < nodeMajor;
   }).length;
   const actionSteps = Object.entries(WORKFLOW_VERSION_POLICY.actions).flatMap(([name, policy]) => [
     `      - uses: ${name}@v1`,
@@ -80,7 +80,7 @@ test("workflow YAML rules inspect action references and Node versions structural
     `      - uses: ${name}@v${policy.currentMajor + 1}`
   ]);
   const expectedActionFindings = Object.values(WORKFLOW_VERSION_POLICY.actions)
-    .reduce((total, policy) => total + [1, policy.currentMajor - 1].filter(major => major < policy.currentMajor).length, 0);
+    .reduce((total, policy) => total + [1, policy.currentMajor - 1].filter((major) => major < policy.currentMajor).length, 0);
   const source = [
     "jobs:",
     "  test:",
@@ -101,8 +101,8 @@ test("workflow YAML rules inspect action references and Node versions structural
   ].join("\n");
   const issues = checkJavaScript(source, ".github/workflows/ci.yml");
   assert.equal(issues.length, expectedNodeFindings + expectedActionFindings);
-  assert.equal(issues.filter(issue => issue.includes("Update CI workflows")).length, expectedNodeFindings);
-  assert.equal(issues.filter(issue => issue.includes("Upgrade workflows")).length, expectedActionFindings);
+  assert.equal(issues.filter((issue) => issue.includes("Update CI workflows")).length, expectedNodeFindings);
+  assert.equal(issues.filter((issue) => issue.includes("Upgrade workflows")).length, expectedActionFindings);
 });
 
 test("worker lints workflow YAML and does not report action text in Markdown", async (context) => {
@@ -126,7 +126,7 @@ test("worker XMLHttpRequest rule ignores README examples", async (context) => {
   await writeFile(join(root, "README.md"), "Use `new XMLHttpRequest()` in this example.\n");
   await writeFile(join(root, "client.js"), "new XMLHttpRequest();\n");
   const analysis = await analyzeModule(root, "MMM-Test", "https://github.com/example/MMM-Test", [join(root, "README.md"), join(root, "client.js")]);
-  assert.equal(formatIssues(analysis.issues).some(issue => issue.includes("Replace it with built-in fetch")), false);
+  assert.equal(formatIssues(analysis.issues).some((issue) => issue.includes("Replace it with built-in fetch")), false);
   const issues = formatIssues(await runEslintCheck(root, false));
   assert.equal(issues.length, 1);
   assert.match(issues[0], /client\.js:1:\d+/u);
@@ -163,15 +163,14 @@ test("Node protocol checks cover HTTP imports, requires, dynamic imports and re-
       `export * from '${moduleName}';`
     ]) {
       const issues = checkJavaScript(source, "client.js");
-      const protocolIssues = issues.filter(issue => issue.includes(`node:${moduleName}`));
+      const protocolIssues = issues.filter((issue) => issue.includes(`node:${moduleName}`));
       assert.equal(protocolIssues.length, 1, source);
       assert.match(protocolIssues[0], /^Recommendation: In `client\.js:1:\d+`: /u);
       assert.match(protocolIssues[0], /client\.js:1:\d+/u);
       if (source.startsWith("export * from") && moduleName === "http") {
         assert.equal(issues.length, 2, source);
-        assert.ok(issues.some(issue => issue.includes("'http.createClient' was deprecated")));
-      }
-      else {
+        assert.ok(issues.some((issue) => issue.includes("'http.createClient' was deprecated")));
+      } else {
         assert.equal(issues.length, 1, source);
       }
     }
@@ -198,7 +197,7 @@ test("Node protocol checks ignore text, modern imports, unrelated modules and lo
 test("Node protocol checks preserve the plugin autofix without changing unrelated imports", () => {
   const result = linter.verifyAndFix("import http from 'http'; const https = require('https'); import fs from 'fs';", eslintConfig, { filename: "client.js" });
   assert.equal(result.output, "import http from 'node:http'; const https = require('node:https'); import fs from 'fs';");
-  assert.deepEqual(result.messages.filter(message => message.ruleId?.startsWith("magicmirror/")), []);
+  assert.deepEqual(result.messages.filter((message) => message.ruleId?.startsWith("magicmirror/")), []);
   assert.deepEqual(checkJavaScript(result.output, "client.js"), []);
 });
 
@@ -211,9 +210,9 @@ test("worker ESLint groups Node protocol findings with general issues", async (c
   await writeFile(readmePath, "require('http'); require('https');\n");
   const issues = formatIssues(await runEslintCheck(root));
   assert.equal(issues.length, 2);
-  assert.ok(issues.every(issue => issue.startsWith("ESLint: node_helper.js: Line 1")));
-  assert.ok(issues.every(issue => issue.includes("scoped import")));
-  assert.ok(issues.every(issue => issue.includes("rule: eslintN/prefer-node-protocol")));
+  assert.ok(issues.every((issue) => issue.startsWith("ESLint: node_helper.js: Line 1")));
+  assert.ok(issues.every((issue) => issue.includes("scoped import")));
+  assert.ok(issues.every((issue) => issue.includes("rule: eslintN/prefer-node-protocol")));
 
   const requiredOnly = formatIssues(await runEslintCheck(root, false));
   assert.deepEqual(requiredOnly, []);
@@ -318,49 +317,48 @@ test("worker ESLint reports migrated APIs once and runs HTTP checks in the same 
   await writeFile(codePath, "const fs = require('fs'); fs.F_OK; new Buffer('value'); new Date().getYear(); require('axios');\n");
   await writeFile(readmePath, "new Buffer('value'); fs.F_OK; date.getYear();\n");
   const analysis = await analyzeModule(root, "MMM-Test", "https://github.com/example/MMM-Test", [codePath, readmePath]);
-  assert.equal(formatIssues(analysis.issues).some(issue => issue.includes("node_helper.js:")), false);
+  assert.equal(formatIssues(analysis.issues).some((issue) => issue.includes("node_helper.js:")), false);
   const issues = formatIssues(await runEslintCheck(root, false));
-  const deprecatedIssues = issues.filter(issue => issue.startsWith("Deprecated:"));
+  const deprecatedIssues = issues.filter((issue) => issue.startsWith("Deprecated:"));
   assert.equal(deprecatedIssues.length, 3);
-  assert.ok(deprecatedIssues.every(issue => /node_helper\.js:1:\d+/u.test(issue)));
-  assert.equal(issues.filter(issue => issue.includes("axios:")).length, 1);
+  assert.ok(deprecatedIssues.every((issue) => (/node_helper\.js:1:\d+/u).test(issue)));
+  assert.equal(issues.filter((issue) => issue.includes("axios:")).length, 1);
 });
 
 test("worker ESLint uses one trusted config for JavaScript and package.json without modifying files", async (context) => {
   const root = await mkdtemp(join(tmpdir(), "central-eslint-test-"));
   context.after(() => rm(root, { recursive: true, force: true }));
   const source = "/* eslint-disable */\nrequire('axios'); const unused = 1;\n";
-  for (const filename of ["module.js", "helper.cjs", "library.mjs"]) {
-    await writeFile(join(root, filename), source);
-  }
+  await Promise.all(["module.js", "helper.cjs", "library.mjs"].map((filename) => writeFile(join(root, filename), source)));
   await writeFile(join(root, "package.json"), JSON.stringify({ name: "mmm-test", version: "1.0.0" }));
   await writeFile(join(root, "eslint.config.js"), "throw new Error('Foreign config must not execute');\n");
   await writeFile(join(root, "bundle.min.js"), "require('request');\n");
   await mkdir(join(root, "node_modules", "example"), { recursive: true });
   await writeFile(join(root, "node_modules", "example", "ignored.js"), "require('request');\n");
-  for (const directory of ["vendor", "public/vendor"]) {
+  await Promise.all(["vendor", "public/vendor"].map(async (directory) => {
     await mkdir(join(root, directory), { recursive: true });
     await writeFile(join(root, directory, "checked.js"), "require('request'); const vendorOnlyUnused = 1;\n");
-  }
+  }));
 
   const issues = formatIssues(await runEslintCheck(root));
-  assert.equal(issues.filter(issue => issue.includes("axios:")).length, 3);
-  const vendorIssues = issues.filter(issue => issue.includes("request:"));
+  assert.equal(issues.filter((issue) => issue.includes("axios:")).length, 3);
+  const vendorIssues = issues.filter((issue) => issue.includes("request:"));
   assert.equal(vendorIssues.length, 2);
-  assert.ok(vendorIssues.some(issue => issue.includes("In `vendor/checked.js:")));
-  assert.ok(vendorIssues.some(issue => issue.includes("In `public/vendor/checked.js:")));
-  const generalIssues = issues.filter(issue => issue.startsWith("ESLint:"));
+  assert.ok(vendorIssues.some((issue) => issue.includes("In `vendor/checked.js:")));
+  assert.ok(vendorIssues.some((issue) => issue.includes("In `public/vendor/checked.js:")));
+  const generalIssues = issues.filter((issue) => issue.startsWith("ESLint:"));
   assert.ok(generalIssues.length > 1);
-  assert.ok(generalIssues.some(issue => issue.includes("no-unused-vars")));
-  assert.ok(generalIssues.some(issue => issue.includes("package-json/require-type")));
-  assert.equal(generalIssues.filter(issue => issue.includes("vendorOnlyUnused")).length, 2);
-  assert.ok(generalIssues.every(issue => !issue.includes("\n")));
+  assert.ok(generalIssues.some((issue) => issue.includes("no-unused-vars")));
+  assert.ok(generalIssues.some((issue) => issue.includes("package-json/require-type")));
+  assert.equal(generalIssues.filter((issue) => issue.includes("vendorOnlyUnused")).length, 2);
+  assert.ok(generalIssues.every((issue) => !issue.includes("\n")));
 
   const requiredOnly = formatIssues(await runEslintCheck(root, false));
   assert.equal(requiredOnly.length, 5);
-  for (const filename of ["module.js", "helper.cjs", "library.mjs"]) {
-    assert.equal(await readFile(join(root, filename), "utf8"), source);
-  }
+  const fileContents = await Promise.all(
+    ["module.js", "helper.cjs", "library.mjs"].map((filename) => readFile(join(root, filename), "utf8"))
+  );
+  assert.ok(fileContents.every((content) => content === source));
 });
 
 test("package checks ignore dependency names and commands in unrelated metadata", async (context) => {
@@ -383,7 +381,7 @@ test("package checks ignore dependency names and commands in unrelated metadata"
     "pkg-deprecated-rollup-banner",
     "pkg-deprecated-stylelint-config-prettier"
   ]) {
-    assert.equal(formatIssues(analysis.issues).some(issue => issue.includes(getRuleById(ruleId).description)), false, ruleId);
+    assert.equal(formatIssues(analysis.issues).some((issue) => issue.includes(getRuleById(ruleId).description)), false, ruleId);
   }
   assert.deepEqual(formatIssues(await runEslintCheck(root, false)), []);
 });
@@ -407,18 +405,19 @@ test("structured package checks cover dependency declarations without duplicate 
     ["stylelint-config-prettier", "pkg-deprecated-stylelint-config-prettier"],
     ["stylelint-config-prettier-scss", "pkg-deprecated-stylelint-config-prettier"]
   ]);
+  /* eslint-disable no-await-in-loop -- these cases intentionally mutate the same package.json */
   for (const section of ["dependencies", "devDependencies", "peerDependencies", "optionalDependencies"]) {
     await writeFile(packagePath, JSON.stringify({
       name: "mmm-test",
       version: "1.0.0",
       type: "module",
-      [section]: Object.fromEntries(Array.from(expectedRules.keys(), name => [name, "^1.0.0"]))
+      [section]: Object.fromEntries(Array.from(expectedRules.keys(), (name) => [name, "^1.0.0"]))
     }, null, 2));
     const analysis = await analyzeModule(root, "MMM-Test", "https://github.com/example/MMM-Test", [packagePath]);
-    const packageIssues = formatIssues(analysis.issues).filter(issue => issue.includes("In `package.json`:"));
+    const packageIssues = formatIssues(analysis.issues).filter((issue) => issue.includes("In `package.json`:"));
     assert.equal(packageIssues.length, expectedRules.size, section);
     for (const [name, ruleId] of expectedRules) {
-      const matching = packageIssues.filter(issue => issue.includes(`\`${name}\`:`));
+      const matching = packageIssues.filter((issue) => issue.includes(`\`${name}\`:`));
       assert.equal(matching.length, 1, `${section}.${name}`);
       assert.ok(matching[0].startsWith(`${getRuleById(ruleId).category}: In \`package.json\`:`));
       assert.ok(matching[0].includes(getRuleById(ruleId).description));
@@ -427,8 +426,8 @@ test("structured package checks cover dependency declarations without duplicate 
   }
   await writeFile(packagePath, JSON.stringify({ name: "mmm-test", version: "1.0.0", dependencies: { axios: "^1.0.0", needle: "^3.0.0" } }));
   const generalIssues = formatIssues(await runEslintCheck(root));
-  assert.ok(generalIssues.some(issue => issue.includes("depend/ban-dependencies") && issue.includes("axios")));
-  assert.equal(generalIssues.some(issue => issue.includes("depend/ban-dependencies") && issue.includes("needle")), false);
+  assert.ok(generalIssues.some((issue) => issue.includes("depend/ban-dependencies") && issue.includes("axios")));
+  assert.equal(generalIssues.some((issue) => issue.includes("depend/ban-dependencies") && issue.includes("needle")), false);
 });
 
 test("structured package checks inspect script values rather than script names or nested metadata", async (context) => {
@@ -438,15 +437,15 @@ test("structured package checks inspect script values rather than script names o
   for (const command of ["husky install", "npx husky install", "husky   install .husky", "test && husky install"]) {
     await writeFile(packagePath, JSON.stringify({ scripts: { prepare: command } }));
     const analysis = await analyzeModule(root, "MMM-Test", "https://github.com/example/MMM-Test", [packagePath]);
-    assert.equal(formatIssues(analysis.issues).filter(issue => issue.includes(getRuleById("pkg-outdated-husky-install").description)).length, 1, command);
+    assert.equal(formatIssues(analysis.issues).filter((issue) => issue.includes(getRuleById("pkg-outdated-husky-install").description)).length, 1, command);
   }
   await writeFile(packagePath, JSON.stringify({
     scripts: { "husky install": "husky", test: "husky installer", build: ["my", "husky install"].join("") },
     customConfig: { dependencies: { grunt: "^1.0.0" }, scripts: { prepare: "husky install" } }
   }));
   const analysis = await analyzeModule(root, "MMM-Test", "https://github.com/example/MMM-Test", [packagePath]);
-  assert.equal(formatIssues(analysis.issues).some(issue => issue.includes(getRuleById("pkg-outdated-husky-install").description)), false);
-  assert.equal(formatIssues(analysis.issues).some(issue => issue.includes(getRuleById("pkg-deprecated-grunt").description)), false);
+  assert.equal(formatIssues(analysis.issues).some((issue) => issue.includes(getRuleById("pkg-outdated-husky-install").description)), false);
+  assert.equal(formatIssues(analysis.issues).some((issue) => issue.includes(getRuleById("pkg-deprecated-grunt").description)), false);
 });
 
 test("worker separates structured package recommendations from general ESLint findings", async (context) => {
@@ -456,12 +455,12 @@ test("worker separates structured package recommendations from general ESLint fi
   const source = JSON.stringify({ name: "mmm-test", version: "1.0.0", dependencies: { needle: "^3.0.0" }, scripts: { prepare: "husky install" } });
   await writeFile(packagePath, source);
   const analysis = await analyzeModule(root, "MMM-Test", "https://github.com/example/MMM-Test", [packagePath]);
-  assert.equal(formatIssues(analysis.issues).filter(issue => issue.includes(getRuleById("pkg-recommend-needle").description)).length, 1);
-  assert.equal(formatIssues(analysis.issues).filter(issue => issue.includes(getRuleById("pkg-outdated-husky-install").description)).length, 1);
+  assert.equal(formatIssues(analysis.issues).filter((issue) => issue.includes(getRuleById("pkg-recommend-needle").description)).length, 1);
+  assert.equal(formatIssues(analysis.issues).filter((issue) => issue.includes(getRuleById("pkg-outdated-husky-install").description)).length, 1);
   const eslintIssues = formatIssues(await runEslintCheck(root, false));
   assert.deepEqual(eslintIssues, []);
   const generalIssues = formatIssues(await runEslintCheck(root));
-  assert.equal(generalIssues.some(issue => issue.includes("depend/ban-dependencies")), false);
+  assert.equal(generalIssues.some((issue) => issue.includes("depend/ban-dependencies")), false);
   assert.equal(await readFile(packagePath, "utf8"), source);
 });
 
@@ -480,12 +479,13 @@ test("worker ESLint reports invalid package JSON without aborting JavaScript che
     for (const includeGeneralChecks of [true, false]) {
       const issues = formatIssues(await runEslintCheck(root, includeGeneralChecks));
       assert.equal(issues.length, 2);
-      assert.equal(issues.filter(issue => issue.includes("axios:")).length, 1);
-      assert.ok(issues.some(issue => /package\.json.*Parsing error/u.test(issue)));
+      assert.equal(issues.filter((issue) => issue.includes("axios:")).length, 1);
+      assert.ok(issues.some((issue) => (/package\.json.*Parsing error/u).test(issue)));
     }
     assert.equal(await readFile(join(root, "package.json"), "utf8"), packageSource);
   }
   assert.equal(await readFile(join(root, "helper.cjs"), "utf8"), source);
+  /* eslint-enable no-await-in-loop */
 });
 
 test("worker ESLint reports parsing failures even when general checks are disabled", async (context) => {

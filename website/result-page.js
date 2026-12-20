@@ -3,30 +3,30 @@ import { marked } from "./vendor/marked.js?v=__ASSET_VERSION__";
 
 const DOMPurify = createDOMPurify(window);
 
-function sanitizeMarkdownHtml(markdown) {
+function sanitizeMarkdownHtml (markdown) {
   return DOMPurify.sanitize(marked.parse(markdown));
 }
 
-function normalizeModuleSlug(text) {
+function normalizeModuleSlug (text) {
   return text
     .replaceAll(" ", "-")
     .replaceAll("&", "")
     .replaceAll("/", "");
 }
 
-function parseModuleHeadingText(line) {
+function parseModuleHeadingText (line) {
   const linkedHeadingMatch = line.match(
-    /^###\s+\[([^\]]+)\]\([^)]*\)\s*$/u
+    /^###\s+\[(?<heading>[^\]]+)\]\([^)]*\)\s*$/u
   );
   if (linkedHeadingMatch) {
-    return linkedHeadingMatch[1];
+    return linkedHeadingMatch.groups.heading;
   }
 
-  const plainHeadingMatch = line.match(/^###\s+(.+)$/u);
-  return plainHeadingMatch ? plainHeadingMatch[1].trim() : "";
+  const plainHeadingMatch = line.match(/^###\s+(?<heading>.+)$/u);
+  return plainHeadingMatch ? plainHeadingMatch.groups.heading.trim() : "";
 }
 
-function collectLinesUntil(lines, startIndex, isEndLine) {
+function collectLinesUntil (lines, startIndex, isEndLine) {
   const collected = [];
 
   for (let lineIndex = startIndex; lineIndex < lines.length; lineIndex += 1) {
@@ -40,9 +40,9 @@ function collectLinesUntil(lines, startIndex, isEndLine) {
   return collected;
 }
 
-function extractGeneralNotesMarkdown(lines) {
+function extractGeneralNotesMarkdown (lines) {
   const startIndex = lines.findIndex(
-    line => line.trim() === "## General notes"
+    (line) => line.trim() === "## General notes"
   );
   if (startIndex === -1) {
     return [];
@@ -51,11 +51,11 @@ function extractGeneralNotesMarkdown(lines) {
   return collectLinesUntil(
     lines,
     startIndex + 1,
-    line => /^##\s+/u.test(line)
+    (line) => (/^##\s+/u).test(line)
   );
 }
 
-function extractModuleSectionMarkdown(lines, moduleSlug) {
+function extractModuleSectionMarkdown (lines, moduleSlug) {
   const startIndex = lines.findIndex((line) => {
     if (!line.startsWith("### ")) {
       return false;
@@ -71,7 +71,7 @@ function extractModuleSectionMarkdown(lines, moduleSlug) {
 
   const relativeEndIndex = lines
     .slice(startIndex + 1)
-    .findIndex(line => line.startsWith("### "));
+    .findIndex((line) => line.startsWith("### "));
   let endIndex = lines.length;
   if (relativeEndIndex !== -1) {
     endIndex = startIndex + 1 + relativeEndIndex;
@@ -84,7 +84,7 @@ function extractModuleSectionMarkdown(lines, moduleSlug) {
   };
 }
 
-function buildFilteredModuleMarkdown(markdownText, moduleSlug) {
+function buildFilteredModuleMarkdown (markdownText, moduleSlug) {
   const lines = markdownText.split("\n");
   const moduleSection = extractModuleSectionMarkdown(lines, moduleSlug);
   if (!moduleSection) {
@@ -108,16 +108,42 @@ function buildFilteredModuleMarkdown(markdownText, moduleSlug) {
   };
 }
 
-function setPageTitle(title) {
+function addHeadingAnchors () {
+  const markdownContainer = document.getElementById("markdown-container");
+  const headings = markdownContainer.querySelectorAll("h1, h2, h3, h4");
+  headings.forEach((heading) => {
+    const anchorId = normalizeModuleSlug(heading.textContent);
+    const anchor = document.createElement("a");
+    anchor.id = anchorId;
+    anchor.href = `#${anchorId}`;
+    anchor.classList.add("heading-anchor");
+    anchor.textContent = "#";
+    heading.appendChild(anchor);
+  });
+
+  const { hash } = window.location;
+  if (hash) {
+    const decodedHash = decodeURIComponent(hash);
+    const targetId = decodedHash.startsWith("#")
+      ? decodedHash.slice(1)
+      : decodedHash;
+    const target = document.getElementById(targetId);
+    if (target) {
+      target.scrollIntoView();
+    }
+  }
+}
+
+function setPageTitle (title) {
   document.title = `${title} · Module hints`;
 }
 
-function setFullHintsListLink(fullResultsLink) {
+function setFullHintsListLink (fullResultsLink) {
   fullResultsLink.href = "result.html";
   fullResultsLink.textContent = "Full hints list";
 }
 
-async function loadAndDisplayMarkdown() {
+async function loadAndDisplayMarkdown () {
   const markdownContainer = document.getElementById("markdown-container");
   const markdownFile = "result.md";
   const moduleSlug = new URLSearchParams(window.location.search).get(
@@ -147,50 +173,21 @@ async function loadAndDisplayMarkdown() {
         markdownContainer.innerHTML = sanitizeMarkdownHtml(filtered.markdown);
         setPageTitle(filtered.title);
         setFullHintsListLink(fullResultsLink);
-      }
-      else {
-        markdownContainer.innerHTML
-          = "<p>No hints found for this module.</p>";
+      } else {
+        markdownContainer.innerHTML =
+          "<p>No hints found for this module.</p>";
         setPageTitle("Module hints");
         setFullHintsListLink(fullResultsLink);
       }
-    }
-    else {
+    } else {
       markdownContainer.innerHTML = sanitizeMarkdownHtml(markdownText);
     }
 
     addHeadingAnchors();
-  }
-  catch (error) {
+  } catch (error) {
     console.error("Error loading markdown:", error);
-    markdownContainer.innerHTML
-      = "<p>Error loading markdown content.</p>";
-  }
-}
-
-function addHeadingAnchors() {
-  const markdownContainer = document.getElementById("markdown-container");
-  const headings = markdownContainer.querySelectorAll("h1, h2, h3, h4");
-  headings.forEach((heading) => {
-    const anchorId = normalizeModuleSlug(heading.textContent);
-    const anchor = document.createElement("a");
-    anchor.id = anchorId;
-    anchor.href = `#${anchorId}`;
-    anchor.classList.add("heading-anchor");
-    anchor.textContent = "#";
-    heading.appendChild(anchor);
-  });
-
-  const hash = window.location.hash;
-  if (hash) {
-    const decodedHash = decodeURIComponent(hash);
-    const targetId = decodedHash.startsWith("#")
-      ? decodedHash.slice(1)
-      : decodedHash;
-    const target = document.getElementById(targetId);
-    if (target) {
-      target.scrollIntoView();
-    }
+    markdownContainer.innerHTML =
+      "<p>Error loading markdown content.</p>";
   }
 }
 

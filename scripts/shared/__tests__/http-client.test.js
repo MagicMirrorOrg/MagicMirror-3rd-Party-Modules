@@ -3,7 +3,7 @@ import assert from "node:assert";
 import { createHttpClient } from "../http-client.ts";
 
 describe("HttpClient", () => {
-  let originalFetch;
+  let originalFetch = null;
 
   beforeEach(() => {
     originalFetch = globalThis.fetch;

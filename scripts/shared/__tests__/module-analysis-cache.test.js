@@ -12,29 +12,29 @@ import process from "node:process";
 import { test } from "node:test";
 import { tmpdir } from "node:os";
 
-async function createTempFilePath(prefix = "module-analysis-cache-test-") {
+async function createTempFilePath (prefix = "module-analysis-cache-test-") {
   const dir = await mkdtemp(join(tmpdir(), prefix));
   return join(dir, "moduleCache.json");
 }
 
-test("getProjectRevision uses a valid supplied revision when Git is unavailable", async () => {
-  const projectRoot = await mkdtemp(join(tmpdir(), "module-analysis-no-git-"));
-  const previousRevision = process.env.PIPELINE_CATALOGUE_REVISION;
-  try {
-    process.env.PIPELINE_CATALOGUE_REVISION = "a".repeat(40);
-    equal(await getProjectRevision(projectRoot), "a".repeat(40));
-    process.env.PIPELINE_CATALOGUE_REVISION = "dev";
-    equal(await getProjectRevision(projectRoot), null);
-  }
-  finally {
-    if (typeof previousRevision === "string") {
-      process.env.PIPELINE_CATALOGUE_REVISION = previousRevision;
-    }
-    else {
-      delete process.env.PIPELINE_CATALOGUE_REVISION;
-    }
-  }
-});
+for (const { name, revision, expected } of [
+  { name: "uses a valid supplied revision", revision: "a".repeat(40), expected: "a".repeat(40) },
+  { name: "rejects an invalid supplied revision", revision: "dev", expected: null }
+]) {
+  test(`getProjectRevision ${name} when Git is unavailable`, async (context) => {
+    const projectRoot = await mkdtemp(join(tmpdir(), "module-analysis-no-git-"));
+    const previousRevision = process.env.PIPELINE_CATALOGUE_REVISION;
+    context.after(() => {
+      if (typeof previousRevision === "string") {
+        process.env.PIPELINE_CATALOGUE_REVISION = previousRevision;
+      } else {
+        delete process.env.PIPELINE_CATALOGUE_REVISION;
+      }
+    });
+    process.env.PIPELINE_CATALOGUE_REVISION = revision;
+    equal(await getProjectRevision(projectRoot), expected);
+  });
+}
 
 test("buildModuleAnalysisCacheKey returns a deterministic contract key", () => {
   const module = {

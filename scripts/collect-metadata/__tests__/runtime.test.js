@@ -71,23 +71,26 @@ test("forced metadata refresh picks up a new commit despite a valid API cache en
 
   try {
     const moduleUrl = pathToFileURL(join(projectRoot, "scripts", "collect-metadata", "index.ts")).href;
-    for (const [forceRefresh, expectedCommit, expectedCalls] of [["false", oldCommit, 0], ["true", newCommit, 1]]) {
-      process.env.FORCE_REFRESH = forceRefresh;
-      const { runCollectMetadata } = await import(`${moduleUrl}?forceRefresh=${forceRefresh}`);
-      const { modules: [module] } = await runCollectMetadata({ markdown, previousModulesMap: new Map() });
-      equal(module.lastCommit, expectedCommit);
-      equal(fetch.mock.callCount(), expectedCalls);
-    }
+    process.env.FORCE_REFRESH = "false";
+    const { runCollectMetadata: runWithoutRefresh } = await import(`${moduleUrl}?forceRefresh=false`);
+    const { modules: [cachedModule] } = await runWithoutRefresh({ markdown, previousModulesMap: new Map() });
+    equal(cachedModule.lastCommit, oldCommit);
+    equal(fetch.mock.callCount(), 0);
+
+    Reflect.set(process.env, "FORCE_REFRESH", "true");
+    const { runCollectMetadata: runWithRefresh } = await import(`${moduleUrl}?forceRefresh=true`);
+    const { modules: [refreshedModule] } = await runWithRefresh({ markdown, previousModulesMap: new Map() });
+    equal(refreshedModule.lastCommit, newCommit);
+    equal(fetch.mock.callCount(), 1);
+
     const persistedCache = JSON.parse(await readFile(cachePath, "utf8"));
     equal(persistedCache.entries[repoId].value.lastCommit, newCommit);
-  }
-  finally {
+  } finally {
     process.chdir(previousCwd);
     for (const [key, value] of [["FORCE_REFRESH", previousRefresh], ["GITHUB_TOKEN", previousToken]]) {
       if (typeof value === "string") {
         process.env[key] = value;
-      }
-      else {
+      } else {
         delete process.env[key];
       }
     }
@@ -139,8 +142,7 @@ test("runCollectMetadata retries repositories even when a stale negative cache e
 
     const persistedCache = JSON.parse(await (await import("node:fs/promises")).readFile(cachePath, "utf8"));
     deepEqual("isFailed" in persistedCache.entries[repoId].value, false);
-  }
-  finally {
+  } finally {
     process.chdir(previousCwd);
     if (typeof previousToken === "string") {
       process.env.GITHUB_TOKEN = previousToken;

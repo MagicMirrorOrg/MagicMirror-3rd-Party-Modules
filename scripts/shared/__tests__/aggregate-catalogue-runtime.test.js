@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { runAggregateCatalogue } from "../../aggregate-catalogue.ts";
 import { test } from "node:test";
 
-function createSilentLogger() {
+function createSilentLogger () {
   return {
     error: () => null,
     info: () => null,

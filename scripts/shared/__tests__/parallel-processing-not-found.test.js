@@ -16,12 +16,12 @@ const DEFAULT_ANALYSIS_CONFIG = normalizeModuleAnalysisConfig({
   npmDeprecatedCheck: true
 });
 
-async function createTempCachePath(prefix = "parallel-not-found-test-") {
+async function createTempCachePath (prefix = "parallel-not-found-test-") {
   const directoryPath = await mkdtemp(join(tmpdir(), prefix));
   return join(directoryPath, "moduleCache.json");
 }
 
-function createSilentLogger() {
+function createSilentLogger () {
   return {
     error: () => null,
     info: () => null,
@@ -60,7 +60,7 @@ test("partitionModulesByCache treats confirmed notFound modules as failed instea
 
 test("runParallelProcessing counts confirmed notFound modules as failures without invoking workers", async () => {
   const workerPool = {
-    processModules() {
+    processModules () {
       throw new Error("worker should not be called for confirmed notFound modules");
     }
   };

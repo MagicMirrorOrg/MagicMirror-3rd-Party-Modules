@@ -5,18 +5,18 @@ import { join } from "node:path";
 import { test } from "node:test";
 import { tmpdir } from "node:os";
 
-async function createTempFilePath(prefix = "cache-test-") {
+async function createTempFilePath (prefix = "cache-test-") {
   const dir = await mkdtemp(join(tmpdir(), prefix));
   return join(dir, "cache.json");
 }
 
-function createClock() {
+function createClock () {
   let now = Date.now();
   return {
-    now() {
+    now () {
       return now;
     },
-    advance(ms) {
+    advance (ms) {
       now += ms;
       return now;
     }

@@ -9,21 +9,7 @@ import { spawnSync } from "node:child_process";
 import { test } from "node:test";
 import { tmpdir } from "node:os";
 
-test("worker ESLint reports HTTP imports once and ignores README mentions", async (context) => {
-  const moduleRoot = await createTempModule();
-  context.after(() => fsPromises.rm(moduleRoot, { recursive: true, force: true }));
-  const codePath = join(moduleRoot, "node_helper.js");
-  const readmePath = join(moduleRoot, "README.md");
-  await fsPromises.writeFile(codePath, "const client = require('axios');\n");
-  await fsPromises.appendFile(readmePath, "\nUse axios or 'node-fetch' or require('request').\n");
-
-  const issues = formatIssues(await runEslintCheck(moduleRoot, false));
-  const httpIssues = issues.filter(issue => issue.includes("built-in fetch"));
-  assert.equal(httpIssues.length, 1);
-  assert.match(httpIssues[0], /node_helper\.js:1:\d+/u);
-});
-
-async function createTempModule() {
+async function createTempModule () {
   const root = await fsPromises.mkdtemp(join(tmpdir(), "module-analyzer-test-"));
   await fsPromises.mkdir(join(root, ".github"), { recursive: true });
 
@@ -90,6 +76,20 @@ async function createTempModule() {
   return root;
 }
 
+test("worker ESLint reports HTTP imports once and ignores README mentions", async (context) => {
+  const moduleRoot = await createTempModule();
+  context.after(() => fsPromises.rm(moduleRoot, { recursive: true, force: true }));
+  const codePath = join(moduleRoot, "node_helper.js");
+  const readmePath = join(moduleRoot, "README.md");
+  await fsPromises.writeFile(codePath, "const client = require('axios');\n");
+  await fsPromises.appendFile(readmePath, "\nUse axios or 'node-fetch' or require('request').\n");
+
+  const issues = formatIssues(await runEslintCheck(moduleRoot, false));
+  const httpIssues = issues.filter((issue) => issue.includes("built-in fetch"));
+  assert.equal(httpIssues.length, 1);
+  assert.match(httpIssues[0], /node_helper\.js:1:\d+/u);
+});
+
 test("dependency checks run only when package.json exists", async (context) => {
   const moduleRoot = await fsPromises.mkdtemp(join(tmpdir(), "dependency-integrations-test-"));
   context.after(() => fsPromises.rm(moduleRoot, { recursive: true, force: true }));
@@ -119,14 +119,14 @@ test("analyzer recommends migrating a root .eslintignore", async (context) => {
   const rootIgnore = join(moduleRoot, ".eslintignore");
   await fsPromises.mkdir(join(moduleRoot, "nested"));
   await fsPromises.mkdir(join(moduleRoot, "node_modules"));
-  await Promise.all([nestedIgnore, dependencyIgnore, rootIgnore].map(file => fsPromises.writeFile(file, "dist/\n")));
+  await Promise.all([nestedIgnore, dependencyIgnore, rootIgnore].map((file) => fsPromises.writeFile(file, "dist/\n")));
 
   const files = [join(moduleRoot, "eslint.config.mjs"), nestedIgnore, dependencyIgnore];
   const withoutRoot = await analyzeModule(moduleRoot, "MMM-Test", "https://github.com/example/MMM-Test", files);
-  assert.equal(withoutRoot.issues.some(issue => issue.message.includes(".eslintignore")), false);
+  assert.equal(withoutRoot.issues.some((issue) => issue.message.includes(".eslintignore")), false);
 
   const withRoot = await analyzeModule(moduleRoot, "MMM-Test", "https://github.com/example/MMM-Test", [...files, rootIgnore]);
-  const recommendations = withRoot.issues.filter(issue => issue.message.includes(".eslintignore"));
+  const recommendations = withRoot.issues.filter((issue) => issue.message.includes(".eslintignore"));
   assert.deepEqual(recommendations, [{
     category: "Recommendation",
     message: "Migrate the `.eslintignore` patterns to the `ignores` property in an ESLint flat configuration.",
@@ -156,22 +156,22 @@ test("analyzer keeps .github files and applies only lockfile-specific package-lo
 
   const issues = formatIssues(result.issues);
   assert.equal(
-    issues.some(issue => issue.includes("There is no dependabot configuration file")),
+    issues.some((issue) => issue.includes("There is no dependabot configuration file")),
     false
   );
   assert.equal(
-    issues.some(issue => issue.includes("in file `CHANGELOG.md`")),
+    issues.some((issue) => issue.includes("in file `CHANGELOG.md`")),
     false
   );
   assert.equal(
     issues.some(
-      issue => issue.includes("Found `jshint`") && issue.includes("in file `package-lock.json`")
+      (issue) => issue.includes("Found `jshint`") && issue.includes("in file `package-lock.json`")
     ),
     false
   );
   assert.equal(
     issues.some(
-      issue => issue.includes("Found `\"lockfileVersion\": 2`") && issue.includes("in file `package-lock.json`")
+      (issue) => issue.includes("Found `\"lockfileVersion\": 2`") && issue.includes("in file `package-lock.json`")
     ),
     true
   );
@@ -229,7 +229,7 @@ test("analyzer accepts valid git clone commands with flags", async () => {
     files
   );
 
-  assert.equal(formatIssues(result.issues).some(issue => issue.includes("incorrect clone instructions")), false);
+  assert.equal(formatIssues(result.issues).some((issue) => issue.includes("incorrect clone instructions")), false);
 });
 
 test("analyzer applies classic-module exceptions for mmpm", async () => {
@@ -259,10 +259,10 @@ test("analyzer applies classic-module exceptions for mmpm", async () => {
   );
 
   const issues = formatIssues(result.issues);
-  assert.equal(issues.some(issue => issue.includes("README seems not to have an update section")), false);
-  assert.equal(issues.some(issue => issue.includes("There is no CODE_OF_CONDUCT file")), true);
-  assert.equal(issues.some(issue => issue.includes("There is no dependabot configuration file")), false);
-  assert.equal(issues.some(issue => issue.includes("No linter configuration was found")), false);
+  assert.equal(issues.some((issue) => issue.includes("README seems not to have an update section")), false);
+  assert.equal(issues.some((issue) => issue.includes("There is no CODE_OF_CONDUCT file")), true);
+  assert.equal(issues.some((issue) => issue.includes("There is no dependabot configuration file")), false);
+  assert.equal(issues.some((issue) => issue.includes("No linter configuration was found")), false);
 });
 
 test("analyzer accepts biome config as linting setup", async () => {
@@ -298,9 +298,9 @@ test("analyzer accepts biome config as linting setup", async () => {
   );
 
   const issues = formatIssues(result.issues);
-  assert.equal(issues.some(issue => issue.includes("No linter configuration was found")), false);
-  assert.equal(issues.some(issue => issue.includes("ESLint is not in the dependencies or devDependencies")), false);
-  assert.equal(issues.some(issue => issue.includes("lint script in package.json does not contain `eslint`")), false);
+  assert.equal(issues.some((issue) => issue.includes("No linter configuration was found")), false);
+  assert.equal(issues.some((issue) => issue.includes("ESLint is not in the dependencies or devDependencies")), false);
+  assert.equal(issues.some((issue) => issue.includes("lint script in package.json does not contain `eslint`")), false);
 });
 
 test("analyzer accepts XO configuration", async (context) => {
@@ -332,7 +332,7 @@ test("analyzer accepts XO configuration", async (context) => {
   );
 
   const issues = formatIssues(result.issues);
-  assert.equal(issues.some(issue => issue.includes("No linter configuration was found")), false);
+  assert.equal(issues.some((issue) => issue.includes("No linter configuration was found")), false);
 });
 
 test("analyzer preserves ESLint setup findings for multiple and unreadable manifests", async (context) => {
@@ -349,18 +349,18 @@ test("analyzer preserves ESLint setup findings for multiple and unreadable manif
 
   const result = await analyzeModule(moduleRoot, "MMM-Test", "https://github.com/example/MMM-Test", files);
   const lintMessages = ["ESLint is not in", "lint script in package.json", "does not contain `defineConfig`"];
-  const lintIssues = formatIssues(result.issues).filter(issue => lintMessages.some(message => issue.includes(message)));
+  const lintIssues = formatIssues(result.issues).filter((issue) => lintMessages.some((message) => issue.includes(message)));
   assert.equal(lintIssues.length, 4);
-  assert.equal(lintIssues.filter(issue => issue.includes(lintMessages[0])).length, 2);
-  assert.equal(lintIssues.filter(issue => issue.includes(lintMessages[1])).length, 1);
-  assert.equal(lintIssues.filter(issue => issue.includes(lintMessages[2])).length, 1);
+  assert.equal(lintIssues.filter((issue) => issue.includes(lintMessages[0])).length, 2);
+  assert.equal(lintIssues.filter((issue) => issue.includes(lintMessages[1])).length, 1);
+  assert.equal(lintIssues.filter((issue) => issue.includes(lintMessages[2])).length, 1);
 
   const oldConfig = join(moduleRoot, "eslintrc.json");
   await fsPromises.writeFile(oldConfig, "{}");
   const oldResult = await analyzeModule(moduleRoot, "MMM-Test", "https://github.com/example/MMM-Test", [...files, oldConfig]);
   const oldIssues = formatIssues(oldResult.issues);
-  assert.equal(oldIssues.some(issue => issue.includes("Replace eslintrc")), true);
-  assert.equal(oldIssues.some(issue => issue.includes("ESLint is not in") || issue.includes("does not contain `defineConfig`")), false);
+  assert.equal(oldIssues.some((issue) => issue.includes("Replace eslintrc")), true);
+  assert.equal(oldIssues.some((issue) => issue.includes("ESLint is not in") || issue.includes("does not contain `defineConfig`")), false);
 });
 
 test("analyzer flags likely core-provided moment usage per module", async () => {
@@ -379,7 +379,7 @@ test("analyzer flags likely core-provided moment usage per module", async () => 
     [frontendPath]
   );
 
-  const momentIssue = formatIssues(result.issues).find(issue => issue.includes("likely relies on core-provided Moment"));
+  const momentIssue = formatIssues(result.issues).find((issue) => issue.includes("likely relies on core-provided Moment"));
 
   assert.equal(
     Boolean(momentIssue),
@@ -405,7 +405,7 @@ test("analyzer does not flag moment core reliance when module imports moment", a
   );
 
   assert.equal(
-    formatIssues(result.issues).some(issue => issue.includes("likely relies on core-provided Moment")),
+    formatIssues(result.issues).some((issue) => issue.includes("likely relies on core-provided Moment")),
     false
   );
 });
@@ -427,7 +427,7 @@ test("analyzer ignores plain-text moment mentions in comments", async () => {
   );
 
   assert.equal(
-    formatIssues(result.issues).some(issue => issue.includes("likely relies on core-provided Moment")),
+    formatIssues(result.issues).some((issue) => issue.includes("likely relies on core-provided Moment")),
     false
   );
 });
@@ -440,15 +440,15 @@ test("analyzer skips binary files in text checks while retaining SVG and size ch
   const archivePath = join(moduleRoot, "archive.zip");
   const svgPath = join(moduleRoot, "image.svg");
 
-  await Promise.all([imagePath, videoPath, archivePath, svgPath].map(file => fsPromises.writeFile(file, "Magic Mirror")));
+  await Promise.all([imagePath, videoPath, archivePath, svgPath].map((file) => fsPromises.writeFile(file, "Magic Mirror")));
   await fsPromises.truncate(archivePath, 11 * 1024 * 1024);
   const result = await analyzeModule(moduleRoot, "MMM-Test", "https://github.com/example/MMM-Test", [imagePath, videoPath, archivePath, svgPath]);
   const issues = formatIssues(result.issues);
-  assert.equal(issues.some(issue => issue.includes("in file `image.svg`") && issue.includes("Magic Mirror")), true);
+  assert.equal(issues.some((issue) => issue.includes("in file `image.svg`") && issue.includes("Magic Mirror")), true);
   for (const filename of ["image.JPG", "video.mp4", "archive.zip"]) {
-    assert.equal(issues.some(issue => issue.includes(`in file \`${filename}\``) && issue.includes("Magic Mirror")), false);
+    assert.equal(issues.some((issue) => issue.includes(`in file \`${filename}\``) && issue.includes("Magic Mirror")), false);
   }
-  assert.equal(issues.some(issue => issue.includes("archive.zip") && issue.includes("unusually large")), true);
+  assert.equal(issues.some((issue) => issue.includes("archive.zip") && issue.includes("unusually large")), true);
 });
 
 test("analyzer reports large non-media repositories but excludes images", async () => {
@@ -469,19 +469,19 @@ test("analyzer reports large non-media repositories but excludes images", async 
   );
 
   assert.equal(
-    formatIssues(result.issues).some(issue => issue.includes("large-source.js") && issue.includes("unusually large")),
+    formatIssues(result.issues).some((issue) => issue.includes("large-source.js") && issue.includes("unusually large")),
     true
   );
   assert.equal(
-    formatIssues(result.issues).some(issue => issue.includes("large-image.png")),
+    formatIssues(result.issues).some((issue) => issue.includes("large-image.png")),
     false
   );
   assert.equal(
-    formatIssues(result.issues).some(issue => issue.includes("large-video.mp4")),
+    formatIssues(result.issues).some((issue) => issue.includes("large-video.mp4")),
     false
   );
   assert.equal(
-    formatIssues(result.issues).some(issue => issue.includes("repository contains") && issue.includes("Warning")),
+    formatIssues(result.issues).some((issue) => issue.includes("repository contains") && issue.includes("Warning")),
     false
   );
 });

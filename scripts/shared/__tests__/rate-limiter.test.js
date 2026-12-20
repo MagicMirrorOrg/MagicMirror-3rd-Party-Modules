@@ -65,7 +65,7 @@ describe("RateLimiter", () => {
           throw error;
         });
       },
-      err => err === error
+      (err) => err === error
     );
 
     // Should still work after error

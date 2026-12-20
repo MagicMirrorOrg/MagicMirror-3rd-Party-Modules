@@ -4,20 +4,20 @@ import { marked } from "./vendor/marked.js?v=__ASSET_VERSION__";
 const cardTemplate = document.getElementById("card-template");
 const DOMPurify = createDOMPurify(window);
 
-function renderDescription(description) {
+function renderDescription (description) {
   const rendered = marked.parseInline(description || "");
   return DOMPurify.sanitize(rendered);
 }
 
-export function createCard(moduleData, { filterByMaintainer, filterByTag }) {
+export function createCard (moduleData, { filterByMaintainer, filterByTag }) {
   const card = document.importNode(cardTemplate.content, true);
 
   if (moduleData.skipped) {
     card.querySelector(".card").classList.add("skipped");
     card.querySelector(".name").textContent = moduleData.name || "Unknown Module";
     card.querySelector(".name").href = moduleData.url || "#";
-    card.querySelector(".description").textContent
-      = `Error: Module could not be loaded. ${moduleData.error || "Unknown Error"}`;
+    card.querySelector(".description").textContent =
+      `Error: Module could not be loaded. ${moduleData.error || "Unknown Error"}`;
     card.querySelector(".maintainer").textContent = moduleData.maintainer || "?";
     [".stars", ".tags", ".img-container", ".info", ".outdated-note"].forEach((selector) => {
       const element = card.querySelector(selector);
@@ -39,8 +39,7 @@ export function createCard(moduleData, { filterByMaintainer, filterByTag }) {
 
   if (typeof moduleData.stars === "undefined") {
     card.querySelector(".stars").remove();
-  }
-  else {
+  } else {
     card.querySelector(".stars").textContent = `${moduleData.stars} stars`;
   }
 
@@ -56,8 +55,7 @@ export function createCard(moduleData, { filterByMaintainer, filterByTag }) {
 
       card.querySelector(".tags").appendChild(tagElement);
     });
-  }
-  else {
+  } else {
     card.querySelector(".tags").remove();
   }
 
@@ -87,8 +85,7 @@ export function createCard(moduleData, { filterByMaintainer, filterByTag }) {
       // Move overlay back to its original position
       image.parentElement.appendChild(overlay);
     };
-  }
-  else {
+  } else {
     card.querySelector(".img-container").remove();
   }
 
@@ -96,8 +93,7 @@ export function createCard(moduleData, { filterByMaintainer, filterByTag }) {
   license.href = `${moduleData.url}`;
   if (moduleData.license) {
     license.textContent = `©${moduleData.license}`;
-  }
-  else {
+  } else {
     license.style.color = "red";
     license.textContent = moduleData.licenseStatus === "mismatch" ? "mismatch" : "unknown";
   }
@@ -106,26 +102,24 @@ export function createCard(moduleData, { filterByMaintainer, filterByTag }) {
     const commit = card.querySelector(".info .container.commit .text");
     commit.href = `${moduleData.url}/commits/`;
     commit.textContent = `${moduleData.lastCommit.split("T")[0]}`;
-  }
-  else {
+  } else {
     card.querySelector(".info .container.commit").remove();
   }
 
   if (moduleData.issues && !moduleData.outdated) {
-    const moduleSlug = `${moduleData.name}-by-${moduleData.maintainer.replaceAll(" ", "-").replaceAll("&", "").replaceAll("/", "")}`;
+    const moduleSlug = `${moduleData.name}-by-${moduleData.maintainer.replaceAll(" ", "-").replaceAll("&", "")
+      .replaceAll("/", "")}`;
     const url = `result.html?module=${encodeURIComponent(moduleSlug)}#${moduleSlug}`;
     const issuesLink = card.querySelector(".info .container.issues .text");
     issuesLink.href = url;
-  }
-  else {
+  } else {
     card.querySelector(".info .container.issues").remove();
   }
 
   if (moduleData.outdated) {
     card.querySelector(".card").classList.add("outdated");
     card.querySelector(".outdated-note").textContent = moduleData.outdated;
-  }
-  else {
+  } else {
     card.querySelector(".outdated-note").remove();
   }
 

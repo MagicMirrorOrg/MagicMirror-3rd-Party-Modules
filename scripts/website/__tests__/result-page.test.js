@@ -26,7 +26,7 @@ Two modules.
 `;
 
 let reportInstance = 0;
-async function loadReport(context, { search = "", hash = "", content = markdown, failure = "" } = {}) {
+async function loadReport (context, { search = "", hash = "", content = markdown, failure = "" } = {}) {
   const { window } = new JSDOM(pageHtml, { url: `https://example.com/result.html${search}${hash}` });
   globalThis.window = window;
   globalThis.document = window.document;
@@ -48,7 +48,7 @@ async function loadReport(context, { search = "", hash = "", content = markdown,
   await new Promise((resolve) => {
     setTimeout(resolve, 0);
   });
-  assert.deepEqual(fetchMock.mock.calls.map(call => call.arguments), [["result.md"]]);
+  assert.deepEqual(fetchMock.mock.calls.map((call) => call.arguments), [["result.md"]]);
   return { document: window.document, errors, scrollIntoView };
 }
 

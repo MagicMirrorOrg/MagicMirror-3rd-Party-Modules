@@ -25,12 +25,12 @@ const DEFAULT_ANALYSIS_CONFIG = normalizeModuleAnalysisConfig({
   npmDeprecatedCheck: true
 });
 
-async function createTempCachePath(prefix = "parallel-cache-runtime-test-") {
+async function createTempCachePath (prefix = "parallel-cache-runtime-test-") {
   const directoryPath = await mkdtemp(join(tmpdir(), prefix));
   return join(directoryPath, "moduleCache.json");
 }
 
-function createModule({ id, url, lastCommit }) {
+function createModule ({ id, url, lastCommit }) {
   return {
     id,
     url,
@@ -41,7 +41,7 @@ function createModule({ id, url, lastCommit }) {
   };
 }
 
-function createSilentLogger() {
+function createSilentLogger () {
   return {
     error: () => null,
     info: () => null,
@@ -220,8 +220,7 @@ test("pipeline reuses persisted results with current metadata and available imag
   context.after(async () => {
     if (typeof previousRevision === "string") {
       process.env.PIPELINE_CATALOGUE_REVISION = previousRevision;
-    }
-    else {
+    } else {
       delete process.env.PIPELINE_CATALOGUE_REVISION;
     }
     await rm(projectRoot, { recursive: true, force: true });
@@ -232,9 +231,9 @@ test("pipeline reuses persisted results with current metadata and available imag
   const module = { ...createModule({ id: "owner/module-a", url: "https://github.com/owner/module-a", lastCommit: "sha-a" }), stars: 1 };
   let processedCount = 0;
   const workerPool = {
-    processModules(modules, config) {
+    processModules (modules, config) {
       processedCount += modules.length;
-      return modules.map(entry => ({
+      return modules.map((entry) => ({
         ...entry,
         status: "success",
         image: "module.webp",
@@ -266,14 +265,16 @@ test("pipeline reports periodic progress and individual failures", async (contex
   }));
   modules[0].notFound = true;
   const messages = { info: [], warn: [] };
-  let onProgress;
+  let onProgress = null;
   const workerPool = {
-    onProgress(handler) { onProgress = handler; },
-    processModules(entries) {
+    onProgress (handler) {
+      onProgress = handler;
+    },
+    processModules (entries) {
       return entries.map((module, index) => {
         const status = { 10: "failed", 20: "skipped" }[index] ?? "success";
         onProgress({ type: "module", status: "started", moduleId: module.id });
-        onProgress({ type: "module", status, moduleId: module.id, ...(status === "failed" ? { error: "Worker 2 timed out" } : {}) });
+        onProgress({ type: "module", status, moduleId: module.id, ...status === "failed" ? { error: "Worker 2 timed out" } : {} });
         return { ...module, status };
       });
     }
@@ -283,14 +284,14 @@ test("pipeline reports periodic progress and individual failures", async (contex
     projectRoot,
     catalogueRevision: "catalogue-revision",
     workerPool,
-    runLogger: { info: message => messages.info.push(message), warn: message => messages.warn.push(message), error: () => null }
+    runLogger: { info: (message) => messages.info.push(message), warn: (message) => messages.warn.push(message), error: () => null }
   });
 
-  deepEqual(messages.info.filter(message => message.startsWith("Processed ")), ["Processed 50/53 modules", "Processed 53/53 modules"]);
+  deepEqual(messages.info.filter((message) => message.startsWith("Processed ")), ["Processed 50/53 modules", "Processed 53/53 modules"]);
   ok(messages.info.includes("Cache: 0 hit(s), 52 to process"));
-  ok(messages.warn.some(message => message.includes("failed: owner/module-0: Repository not found")));
-  ok(messages.warn.some(message => message.includes("failed: owner/module-11: Worker 2 timed out")));
-  ok(messages.warn.some(message => message.includes("skipped: owner/module-21")));
+  ok(messages.warn.some((message) => message.includes("failed: owner/module-0: Repository not found")));
+  ok(messages.warn.some((message) => message.includes("failed: owner/module-11: Worker 2 timed out")));
+  ok(messages.warn.some((message) => message.includes("skipped: owner/module-21")));
 });
 
 test("runParallelProcessing processes local modules without enabling the analysis cache", async () => {
@@ -304,10 +305,10 @@ test("runParallelProcessing processes local modules without enabling the analysi
   let progressHandler = null;
 
   const workerPool = {
-    onProgress(handler) {
+    onProgress (handler) {
       progressHandler = handler;
     },
-    processModules(uncachedModules, moduleConfig) {
+    processModules (uncachedModules, moduleConfig) {
       capturedModules = uncachedModules;
       capturedModuleConfig = moduleConfig;
 
@@ -320,7 +321,7 @@ test("runParallelProcessing processes local modules without enabling the analysi
         });
       }
 
-      return uncachedModules.map(module => ({
+      return uncachedModules.map((module) => ({
         ...module,
         status: "success",
         fromCache: false,
@@ -362,7 +363,9 @@ test("local-only workers analyze existing files without Git and skip missing clo
     info: () => null,
     error: () => null,
     debug: () => null,
-    close: () => { closeCount += 1; }
+    close: () => {
+      closeCount += 1;
+    }
   };
   const module = {
     id: "example/MMM-Local",
@@ -404,8 +407,8 @@ test("local-only workers analyze existing files without Git and skip missing clo
   equal(result.fromCache, false);
   equal("cacheKey" in result, false);
   equal(closeCount, 0);
-  ok(result.issues.every(issue => typeof issue === "object"));
-  ok(formatIssues(result.issues).some(issue => issue.includes("axios:") && issue.includes("node_helper.js:1:")));
+  ok(result.issues.every((issue) => typeof issue === "object"));
+  ok(formatIssues(result.issues).some((issue) => issue.includes("axios:") && issue.includes("node_helper.js:1:")));
   equal(await readFile(sourcePath, "utf8"), source);
 
   const requiredOnly = await processModule({
@@ -416,8 +419,8 @@ test("local-only workers analyze existing files without Git and skip missing clo
     analysisConfig: { deep: false, eslint: false, ncu: false, npmDeprecatedCheck: false }
   });
   equal(requiredOnly.status, "success");
-  equal(formatIssues(requiredOnly.issues).filter(issue => issue.includes("axios:")).length, 1);
-  equal(formatIssues(requiredOnly.issues).some(issue => issue.startsWith("ESLint issues:")), false);
+  equal(formatIssues(requiredOnly.issues).filter((issue) => issue.includes("axios:")).length, 1);
+  equal(formatIssues(requiredOnly.issues).some((issue) => issue.startsWith("ESLint issues:")), false);
 
   const parallelResult = await runParallelProcessing({
     modules: [module, { ...module, id: "example/MMM-Missing", name: "MMM-Missing" }],
@@ -432,13 +435,13 @@ test("local-only workers analyze existing files without Git and skip missing clo
   equal(parallelResult.skippedCount, 1);
   equal(parallelResult.failedCount, 0);
   equal(parallelResult.cachedCount, 0);
-  ok(formatIssues(parallelResult.results.find(entry => entry.id === module.id).issues).some(issue => issue.includes("axios:")));
+  ok(formatIssues(parallelResult.results.find((entry) => entry.id === module.id).issues).some((issue) => issue.includes("axios:")));
   equal(await readFile(sourcePath, "utf8"), source);
   const logsRoot = join(projectRoot, "logs");
   const [runId] = await readdir(logsRoot);
   const logsDir = join(logsRoot, runId, "modules");
   const logFiles = await readdir(logsDir);
-  const logs = await Promise.all(logFiles.map(file => readFile(join(logsDir, file), "utf8")));
-  ok(logs.some(log => log.includes("Module processing completed successfully")));
-  ok(logs.some(log => log.includes("Skipped - no local clone available")));
+  const logs = await Promise.all(logFiles.map((file) => readFile(join(logsDir, file), "utf8")));
+  ok(logs.some((log) => log.includes("Module processing completed successfully")));
+  ok(logs.some((log) => log.includes("Skipped - no local clone available")));
 });

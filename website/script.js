@@ -5,6 +5,7 @@ let skippedModules = [];
 let filteredModuleList = [];
 let searchDebounceTimer = null;
 const moduleCardCache = new WeakMap();
+const cardFilters = {};
 const resetButton = document.getElementById("reset-button");
 const moduleCardContainer = document.getElementById("module-container");
 const searchInput = document.getElementById("search-input");
@@ -28,12 +29,12 @@ const tagsList = [
   "weather"
 ];
 
-function toggleMenu() {
+function toggleMenu () {
   const navMenu = document.getElementById("nav-menu");
   navMenu.classList.toggle("visible");
 }
 
-function updateModuleCardContainer() {
+function updateModuleCardContainer () {
   moduleCardContainer.innerHTML = "";
   const fragment = document.createDocumentFragment();
 
@@ -44,22 +45,20 @@ function updateModuleCardContainer() {
       try {
         let cardNode = moduleCardCache.get(moduleData);
         if (!cardNode) {
-          cardNode = createCard(moduleData, { filterByMaintainer, filterByTag }).firstElementChild;
+          cardNode = createCard(moduleData, cardFilters).firstElementChild;
           if (cardNode) {
             moduleCardCache.set(moduleData, cardNode);
           }
         }
         if (cardNode) {
           cardNode.classList.remove("selected");
-          cardNode.querySelectorAll("[data-tag].selected").forEach(element => element.classList.remove("selected"));
+          cardNode.querySelectorAll("[data-tag].selected").forEach((element) => element.classList.remove("selected"));
           fragment.appendChild(cardNode);
         }
-      }
-      catch (error) {
+      } catch (error) {
         console.error("Error creating module", moduleData, error);
       }
-    }
-    else {
+    } else {
       moduleCounter -= 1;
     }
   });
@@ -72,8 +71,7 @@ function updateModuleCardContainer() {
 
   if (moduleCounter === totalModules) {
     resetButton.style.display = "none";
-  }
-  else {
+  } else {
     resetButton.style.display = "block";
   }
 
@@ -83,70 +81,50 @@ function updateModuleCardContainer() {
   }
 }
 
-function sortData(sortOption) {
+function sortData (sortOption) {
   switch (sortOption) {
     case "lastcommit":
-      filteredModuleList.sort((a, b) =>
-        b.lastCommit.localeCompare(a.lastCommit));
+      filteredModuleList.sort((firstModule, secondModule) => secondModule.lastCommit.localeCompare(firstModule.lastCommit));
       break;
     case "stars":
-      filteredModuleList.sort((a, b) => {
-        const starsA = a.stars || 0;
-        const starsB = b.stars || 0;
+      filteredModuleList.sort((firstModule, secondModule) => {
+        const starsA = firstModule.stars || 0;
+        const starsB = secondModule.stars || 0;
         return starsB - starsA;
       });
       break;
     case "name":
-      filteredModuleList.sort((a, b) => {
-        const nameA = a.name.replace("MMM-", "");
-        const nameB = b.name.replace("MMM-", "");
+      filteredModuleList.sort((firstModule, secondModule) => {
+        const nameA = firstModule.name.replace("MMM-", "");
+        const nameB = secondModule.name.replace("MMM-", "");
         return nameA.localeCompare(nameB);
       });
       break;
     default:
-      filteredModuleList.sort((a, b) =>
-        // Sort by defaultSortWeight (outdated at the end, rest by issue count)
-        a.defaultSortWeight - b.defaultSortWeight
-        // Sort by last commit date
-        || b.lastCommit.localeCompare(a.lastCommit));
+      // Sort by defaultSortWeight (outdated at the end, rest by issue count), then by last commit date.
+      filteredModuleList.sort((firstModule, secondModule) => firstModule.defaultSortWeight - secondModule.defaultSortWeight ||
+        secondModule.lastCommit.localeCompare(firstModule.lastCommit));
   }
 }
 
-function displayTagButtonContainer() {
-  tagButtonContainer.innerHTML = "";
-
-  tagsList.forEach((tag) => {
-    const button = document.createElement("a");
-    button.className = "tag-button";
-    button.textContent = tag;
-    button.setAttribute("data-tag", tag);
-
-    button.addEventListener("click", () => {
-      filterByTag(tag);
-      resetCategoryFilter();
-    });
-    tagButtonContainer.appendChild(button);
-  });
-}
-
-function resetCategoryFilter() {
+function resetCategoryFilter () {
   const categoryFilter = document.getElementById("category-filter");
   categoryFilter.value = "all";
 }
 
-function removeSelectedMarkingFromTagsAndCards() {
+function removeSelectedMarkingFromTagsAndCards () {
   // Remove the "selected" class from all tag buttons and cards
   const allURLs = document.querySelectorAll(".tag-button, .card");
-  allURLs.forEach(url => url.classList.remove("selected"));
+  allURLs.forEach((url) => url.classList.remove("selected"));
 }
 
-function displayStatistics(data) {
+function displayStatistics (data) {
   const lastUpdateDate = new Date(data.lastUpdate).toLocaleString();
   const lastUpdateDiv = document.getElementById("last-update");
   lastUpdateDiv.textContent = `Last Update: ${lastUpdateDate}`;
 }
 
-function filterBySearchText(searchText) {
+function filterBySearchText (searchText) {
   const searchLower = searchText.toLowerCase();
   const allModulesList = allModules.concat(skippedModules);
   filteredModuleList = allModulesList.filter((card) => {
@@ -167,11 +145,11 @@ function filterBySearchText(searchText) {
       : [];
 
     return (
-      cardText.includes(searchLower)
-      || cardDescription.includes(searchLower)
-      || cardName.includes(searchLower)
-      || cardMaintainer.includes(searchLower)
-      || cardTags.some(tag => tag.toLowerCase().includes(searchLower))
+      cardText.includes(searchLower) ||
+      cardDescription.includes(searchLower) ||
+      cardName.includes(searchLower) ||
+      cardMaintainer.includes(searchLower) ||
+      cardTags.some((tag) => tag.toLowerCase().includes(searchLower))
     );
   });
 
@@ -181,14 +159,14 @@ function filterBySearchText(searchText) {
   updateModuleCardContainer();
 }
 
-function resetSearchInput() {
+function resetSearchInput () {
   clearTimeout(searchDebounceTimer);
   searchDebounceTimer = null;
   searchInput.value = "";
 }
 
-function filterByMaintainer(maintainer) {
-  filteredModuleList = allModules.filter(card => card.maintainer === maintainer);
+function filterByMaintainer (maintainer) {
+  filteredModuleList = allModules.filter((card) => card.maintainer === maintainer);
 
   resetSearchInput();
 
@@ -198,9 +176,9 @@ function filterByMaintainer(maintainer) {
   updateModuleCardContainer();
 }
 
-function filterByTag(tag) {
+function filterByTag (tag) {
   filteredModuleList = allModules.filter((card) => {
-    const tags = card.tags;
+    const { tags } = card;
     if (tags) {
       return tags.includes(tag);
     }
@@ -220,9 +198,28 @@ function filterByTag(tag) {
   });
 }
 
-function addCategoryFilter() {
+Object.assign(cardFilters, { filterByMaintainer, filterByTag });
+
+function displayTagButtonContainer () {
+  tagButtonContainer.innerHTML = "";
+
+  tagsList.forEach((tag) => {
+    const button = document.createElement("a");
+    button.className = "tag-button";
+    button.textContent = tag;
+    button.setAttribute("data-tag", tag);
+
+    button.addEventListener("click", () => {
+      filterByTag(tag);
+      resetCategoryFilter();
+    });
+    tagButtonContainer.appendChild(button);
+  });
+}
+
+function addCategoryFilter () {
   const categoryFilter = document.getElementById("category-filter");
-  const categories = [...new Set(allModules.map(module => module.category))];
+  const categories = [...new Set(allModules.map((module) => module.category))];
   categories.sort();
   categories.push("Problematic Modules");
 
@@ -237,12 +234,10 @@ function addCategoryFilter() {
     const selectedCategory = categoryFilter.value;
     if (selectedCategory === "all") {
       filteredModuleList = allModules.concat(skippedModules);
-    }
-    else if (selectedCategory === "Problematic Modules") {
+    } else if (selectedCategory === "Problematic Modules") {
       filteredModuleList = skippedModules;
-    }
-    else {
-      filteredModuleList = allModules.filter(module => module.category === selectedCategory);
+    } else {
+      filteredModuleList = allModules.filter((module) => module.category === selectedCategory);
     }
 
     resetSearchInput();
@@ -256,13 +251,13 @@ moduleCardContainer.addEventListener("click", (event) => {
   const clickedCard = event.target.closest(".card");
   if (clickedCard) {
     const allCards = document.querySelectorAll(".card");
-    allCards.forEach(card => card.classList.remove("selected"));
+    allCards.forEach((card) => card.classList.remove("selected"));
 
     clickedCard.classList.add("selected");
   }
 });
 
-function updateOutdatedFilterUrl() {
+function updateOutdatedFilterUrl () {
   const url = new URL(window.location.href);
   url.searchParams.set("showOutdated", showOutdated.checked);
   window.history.replaceState({}, "", url);
@@ -292,8 +287,7 @@ searchInput.addEventListener("input", () => {
     searchDebounceTimer = null;
     if (searchInput.value) {
       filterBySearchText(searchInput.value);
-    }
-    else {
+    } else {
       filteredModuleList = allModules.concat(skippedModules);
       sortData(sortDropdown.value);
       updateModuleCardContainer();
@@ -331,7 +325,7 @@ navLinks.forEach((link) => {
   });
 });
 
-async function fetchJson(path) {
+async function fetchJson (path) {
   const response = await fetch(path);
   if (!response.ok) {
     throw new Error(`Error fetching ${path}: HTTP ${response.status}`);
@@ -339,38 +333,35 @@ async function fetchJson(path) {
   return response.json();
 }
 
-async function loadModules() {
+async function loadModules () {
   try {
     const data = await fetchJson("data/modules.min.json");
     allModules = data.modules;
-  }
-  catch (error) {
+  } catch (error) {
     allModules = [];
     console.error("Error fetching modules:", error);
   }
 }
 
-async function loadSkippedModules() {
+async function loadSkippedModules () {
   try {
     const data = await fetchJson("data/skipped_modules.json");
-    skippedModules = data.map(moduleObj => ({ ...moduleObj, skipped: true, defaultSortWeight: 1000, lastCommit: "" }));
-  }
-  catch {
+    skippedModules = data.map((moduleObj) => ({ ...moduleObj, skipped: true, defaultSortWeight: 1000, lastCommit: "" }));
+  } catch {
     skippedModules = [];
   }
 }
 
-async function loadStatistics() {
+async function loadStatistics () {
   try {
     const data = await fetchJson("data/stats.json");
     displayStatistics(data);
-  }
-  catch (error) {
+  } catch (error) {
     console.error("Error fetching data:", error);
   }
 }
 
-async function initiate() {
+async function initiate () {
   const urlParams = new URLSearchParams(window.location.search);
   if (urlParams.has("showOutdated")) {
     const showOutdatedParam = urlParams.get("showOutdated");
@@ -388,9 +379,9 @@ async function initiate() {
   addCategoryFilter();
 }
 
-function switchDarkMode() {
-  const header = document.getElementsByTagName("header")[0];
-  const body = document.getElementsByTagName("body")[0];
+function switchDarkMode () {
+  const [header] = document.getElementsByTagName("header");
+  const [body] = document.getElementsByTagName("body");
   const root = document.querySelector(":root");
   const sortButton = document.getElementById("sort-dropdown");
   const isDark = darkMode.checked;

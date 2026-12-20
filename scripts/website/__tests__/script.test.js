@@ -101,13 +101,13 @@ await new Promise((resolve) => {
   setTimeout(resolve, 0);
 });
 
-function cardNames() {
+function cardNames () {
   return [...document.querySelectorAll("#module-container .name")]
-    .map(card => card.textContent);
+    .map((card) => card.textContent);
 }
 
 let catalogueInstance = 0;
-async function initializeCatalogue(context, fetchResponse, url = "/index.html") {
+async function initializeCatalogue (context, fetchResponse, url = "/index.html") {
   document.body.innerHTML = pageMarkup;
   window.history.replaceState({}, "", url);
   context.mock.method(globalThis, "fetch", fetchResponse);
@@ -272,14 +272,11 @@ describe("website search debounce", () => {
         const categoryFilter = document.getElementById("category-filter");
         categoryFilter.value = "weather";
         categoryFilter.dispatchEvent(new window.Event("change"));
-      }
-      else if (filter === "tag") {
+      } else if (filter === "tag") {
         document.querySelector("#tag-buttons [data-tag=weather]").click();
-      }
-      else if (filter === "maintainer") {
+      } else if (filter === "maintainer") {
         document.querySelector("#module-container .maintainer").click();
-      }
-      else {
+      } else {
         document.getElementById("reset-button").click();
       }
 
@@ -320,7 +317,7 @@ describe("website outdated modules", () => {
       "data/skipped_modules.json": skippedModules,
       "data/stats.json": { lastUpdate: "2026-03-01T00:00:00.000Z" }
     };
-    await initializeCatalogue(context, url => Promise.resolve(new Response(JSON.stringify(responses[url]))), "/index.html?showOutdated=false&keep=value#modules");
+    await initializeCatalogue(context, (url) => Promise.resolve(new Response(JSON.stringify(responses[url]))), "/index.html?showOutdated=false&keep=value#modules");
 
     const showOutdated = document.getElementById("show-outdated");
     assert.equal(showOutdated.checked, false);

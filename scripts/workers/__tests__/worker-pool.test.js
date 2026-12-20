@@ -25,22 +25,21 @@ const moduleConfig = {
   cacheEnabled: false
 };
 
-function installFakeWorker(pool, onTask) {
+function installFakeWorker (pool, onTask) {
   pool.spawnWorker = (id) => {
     const process = new EventEmitter();
     process.exitCode = null;
     process.signalCode = null;
     process.kill = () => null;
+    const worker = { id, process, task: null, timer: null };
     process.send = (message) => {
       if (message.type === "shutdown") {
         process.exitCode = 0;
         queueMicrotask(() => process.emit("exit", 0));
-      }
-      else if (message.type === "task") {
+      } else if (message.type === "task") {
         onTask({ pool, process, worker, message });
       }
     };
-    const worker = { id, process, task: null, timer: null };
     pool.workers.set(id, worker);
     return Promise.resolve(worker);
   };
@@ -74,7 +73,7 @@ test("WorkerPool returns one result per module task", async () => {
 test("WorkerPool turns a task timeout into a module failure", async () => {
   const pool = new WorkerPool({ workerCount: 1, taskTimeoutMs: 10 });
   const events = [];
-  pool.onProgress(event => events.push(event));
+  pool.onProgress((event) => events.push(event));
   installFakeWorker(pool, () => null);
 
   const results = await pool.processModules([moduleInput], moduleConfig);
@@ -92,7 +91,7 @@ test("WorkerPool turns a task timeout into a module failure", async () => {
 test("WorkerPool continues queued work after a timeout", async () => {
   const pool = new WorkerPool({ workerCount: 1, taskTimeoutMs: 20 });
   const events = [];
-  pool.onProgress(event => events.push(event));
+  pool.onProgress((event) => events.push(event));
   let taskCount = 0;
   installFakeWorker(pool, ({ pool: activePool, worker, message }) => {
     taskCount += 1;
@@ -105,8 +104,8 @@ test("WorkerPool continues queued work after a timeout", async () => {
   });
 
   const results = await pool.processModules([moduleInput, { ...moduleInput, name: "next" }], moduleConfig);
-  assert.deepEqual(results.map(result => result.status), ["failed", "success"]);
-  assert.deepEqual(events.map(event => event.status), ["failed", "success"]);
+  assert.deepEqual(results.map((result) => result.status), ["failed", "success"]);
+  assert.deepEqual(events.map((event) => event.status), ["failed", "success"]);
   assert.match(events[0].error, /timed out/u);
   assert.equal(pool.pending, 0);
 });
@@ -125,7 +124,7 @@ test("WorkerPool reports unexpected worker exits", { timeout: 5000 }, async (con
 
   const results = await pool.processModules([moduleInput], { ...moduleConfig, projectRoot });
   assert.equal(results[0].status, "failed");
-  const failure = events.find(event => event.status === "failed");
+  const failure = events.find((event) => event.status === "failed");
   assert.equal(failure.moduleId, "module-----owner");
   assert.match(failure.error, /exited with signal SIGKILL/u);
   assert.equal(pool.pending, 0);
@@ -149,8 +148,7 @@ test("workers suppress only the obsolete ESLint ignore warning", async () => {
     assert.equal(result.status, 0);
     assert.doesNotMatch(result.stderr, /ESLintIgnoreWarning/u);
     assert.match(result.stderr, /OtherWarning: keep this/u);
-  }
-  finally {
+  } finally {
     await pool.shutdown();
   }
 });
