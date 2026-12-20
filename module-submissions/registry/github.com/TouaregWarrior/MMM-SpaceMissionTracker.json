@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays selected spacecraft, elapsed mission time, Earth distance and mission milestones. Distance is calculated from NASA/JPL Horizons Earth-centred geometric position vectors.",
+  "maintainer": "TouaregWarrior",
+  "name": "MMM-SpaceMissionTracker",
+  "url": "https://github.com/TouaregWarrior/MMM-SpaceMissionTracker"
+}

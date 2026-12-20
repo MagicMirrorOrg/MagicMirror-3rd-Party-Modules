@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display the last Astronomy Picture Of the Day (APOD). This is an evolution of MMM-nasaastropic. Supports image and video and display title, description and copyright.",
+  "maintainer": "Grena",
+  "name": "MMM-APOD",
+  "url": "https://github.com/grenagit/MMM-APOD"
+}

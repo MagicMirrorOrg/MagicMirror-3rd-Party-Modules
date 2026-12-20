@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display commute travel time with current traffic conditions factored in. Can be used for driving, biking, walking, and public transit.",
+  "maintainer": "saml-dev",
+  "name": "MMM-Traffic",
+  "url": "https://github.com/saml-dev/MMM-Traffic"
+}

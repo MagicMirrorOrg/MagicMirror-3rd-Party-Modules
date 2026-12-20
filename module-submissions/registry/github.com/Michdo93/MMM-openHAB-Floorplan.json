@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Floor plan with live [openHAB](https://www.openhab.org/) 4/5 states via Server-Sent Events: lights glow, open windows and doors turn red, values appear per room; tap a light to switch it. Modernized successor of MMM-openhabfloorplan.",
+  "maintainer": "Michdo93",
+  "name": "MMM-openHAB-Floorplan",
+  "url": "https://github.com/Michdo93/MMM-openHAB-Floorplan"
+}

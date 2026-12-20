@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Subscribe topics from MQTT message queues, and displays the payload values in a table, with configurable labels.",
+  "maintainer": "ottopaulsen",
+  "name": "MMM-MQTT",
+  "url": "https://github.com/ottopaulsen/MMM-MQTT"
+}

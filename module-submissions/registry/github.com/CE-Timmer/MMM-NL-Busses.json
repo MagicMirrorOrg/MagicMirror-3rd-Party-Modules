@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display information about departures, trip duration and arrival times for Dutch pubic transport (excluding trains).",
+  "maintainer": "CE-Timmer",
+  "name": "MMM-NL-Busses",
+  "url": "https://github.com/CE-Timmer/MMM-NL-Busses"
+}

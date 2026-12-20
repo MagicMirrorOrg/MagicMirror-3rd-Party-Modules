@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display data from 1 Shelly PM sensor, forked and modified by [Shelly-HT](https://github.com/Medve01/Shelly-HT).",
+  "maintainer": "stefanjacobs",
+  "name": "MMM-Shelly-PM",
+  "url": "https://github.com/stefanjacobs/MMM-Shelly-PM"
+}

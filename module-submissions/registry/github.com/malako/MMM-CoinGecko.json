@@ -1,0 +1,7 @@
+{
+  "category": "Cryptocurrency",
+  "description": "Display cryptocurrency information from [CoinGecko](https://www.coingecko.com/). Ticker price, logos, 7d sparkline, holdings etc.",
+  "maintainer": "malako",
+  "name": "MMM-CoinGecko",
+  "url": "https://github.com/malako/MMM-CoinGecko"
+}

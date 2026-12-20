@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "MMM-NotificationTrigger is a simple notification relay which can convert notifications from TRIGGER_NOTIFICATION to FIRE_NOTIFICATION.",
+  "maintainer": "MMRIZE",
+  "name": "MMM-NotificationTrigger",
+  "url": "https://github.com/MMRIZE/MMM-NotificationTrigger"
+}

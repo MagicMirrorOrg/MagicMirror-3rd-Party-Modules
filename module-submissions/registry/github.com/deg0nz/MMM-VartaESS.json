@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays data from Varta Energy Storage Systems and can be used as data source for [MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor).",
+  "maintainer": "deg0nz",
+  "name": "MMM-VartaESS",
+  "url": "https://github.com/deg0nz/MMM-VartaESS"
+}

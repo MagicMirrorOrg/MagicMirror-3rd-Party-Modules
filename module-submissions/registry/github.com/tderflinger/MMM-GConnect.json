@@ -1,0 +1,7 @@
+{
+  "category": "Sports",
+  "description": "Display sports data from your Garmin Connect(tm) account.",
+  "maintainer": "td",
+  "name": "MMM-GConnect",
+  "url": "https://github.com/tderflinger/MMM-GConnect"
+}

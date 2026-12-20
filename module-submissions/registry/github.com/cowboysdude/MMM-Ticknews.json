@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "A news ticker. It shows one headline at a time from any news feeds you like, with how long ago it was posted and where it came from. On a touch mirror, tap a headline to read its summary.",
+  "maintainer": "Cowboysdude",
+  "name": "MMM-Ticknews",
+  "url": "https://github.com/cowboysdude/MMM-Ticknews"
+}

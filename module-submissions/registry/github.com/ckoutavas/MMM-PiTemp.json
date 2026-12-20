@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "MMM-PiTemp works in conjunction with MagicMirror² and tells you the temperature of your raspberry pi's CPU. If the temperature is ever greater than 85 degrees then the pi shuts down.",
+  "maintainer": "ckoutavas",
+  "name": "MMM-PiTemp",
+  "url": "https://github.com/ckoutavas/MMM-PiTemp"
+}

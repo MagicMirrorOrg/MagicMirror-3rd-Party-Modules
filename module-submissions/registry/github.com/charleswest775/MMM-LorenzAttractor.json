@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "The Lorenz attractor: three trajectories released 10⁻⁵ apart trace the butterfly as one, then split, while the view turns in 3D.",
+  "maintainer": "Charles West",
+  "name": "MMM-LorenzAttractor",
+  "url": "https://github.com/charleswest775/MMM-LorenzAttractor"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Weather aware background image generator using a free AI service, which is highly configureable",
+  "maintainer": "ajocham",
+  "name": "MMM-AIWallpaper",
+  "url": "https://github.com/AJOCHAM/MMM-AIWallpaper"
+}

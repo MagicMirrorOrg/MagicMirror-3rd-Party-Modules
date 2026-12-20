@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show school lunch menus from Mashie.com. (based on MMM-Skolmaten with different source for menus).",
+  "maintainer": "Alvinger",
+  "name": "MMM-Mashie-Skolmat",
+  "url": "https://github.com/Alvinger/MMM-Mashie-Skolmat"
+}

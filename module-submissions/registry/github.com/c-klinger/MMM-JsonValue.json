@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display data from any Web/REST API that return JSON.",
+  "maintainer": "c-klinger",
+  "name": "MMM-JsonValue",
+  "url": "https://github.com/c-klinger/MMM-JsonValue"
+}

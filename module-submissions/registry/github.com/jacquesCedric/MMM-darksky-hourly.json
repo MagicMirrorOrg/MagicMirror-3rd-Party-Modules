@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Hourly weather and precipitation pulled from DarkSky.",
+  "maintainer": "JacquesCedric",
+  "name": "MMM-darksky-hourly",
+  "url": "https://github.com/jacquesCedric/MMM-darksky-hourly",
+  "outdated": "Deprecated. DarkSky API no longer works since 2023-03-31."
+}

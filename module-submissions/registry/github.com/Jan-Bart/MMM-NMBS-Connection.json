@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display upcoming trains between 2 NMBS/SNCB stations (Belgium).",
+  "maintainer": "Jan-Bart",
+  "name": "MMM-NMBS-Connection",
+  "url": "https://github.com/Jan-Bart/MMM-NMBS-Connection"
+}

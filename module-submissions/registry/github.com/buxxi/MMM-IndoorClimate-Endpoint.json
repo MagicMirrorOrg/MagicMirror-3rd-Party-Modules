@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "This module exposes a HTTP-endpoint on the MagicMirror² that can receive the indoor temperature and/or humidity and then emits that value as notification \"INDOOR_TEMPERATURE\"/\"INDOOR_HUMIDITY\".",
+  "maintainer": "buxxi",
+  "name": "MMM-IndoorClimate-Endpoint",
+  "url": "https://github.com/buxxi/MMM-IndoorClimate-Endpoint"
+}

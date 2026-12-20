@@ -1,0 +1,7 @@
+{
+  "category": "Productivity",
+  "description": "Display non-completed ToDos from an iCal source like CalDAV or the Task App in ownCloud or Nextcloud.",
+  "maintainer": "nixnuex",
+  "name": "MMM-iCal-ToDo",
+  "url": "https://github.com/nixnuex/MMM-iCal-ToDo"
+}

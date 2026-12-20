@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Displays information from the MagicMirror² forum. Like latest posts, unread posts, etc. The module should also work for other NodeBB forums, but it is not tested.",
+  "maintainer": "KristjanESPERANTO",
+  "name": "MMM-Forum",
+  "url": "https://github.com/KristjanESPERANTO/MMM-Forum"
+}

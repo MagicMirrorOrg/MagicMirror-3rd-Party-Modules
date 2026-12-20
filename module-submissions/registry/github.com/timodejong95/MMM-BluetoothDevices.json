@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Connecting Bluetooth devices, currently only Oral-B toothbrushes.",
+  "maintainer": "timodejong95",
+  "name": "MMM-BluetoothDevices",
+  "url": "https://github.com/timodejong95/MMM-BluetoothDevices"
+}

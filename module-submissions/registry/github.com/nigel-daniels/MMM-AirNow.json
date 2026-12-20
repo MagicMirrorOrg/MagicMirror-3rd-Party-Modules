@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Simple display of air quality based on the US AirNow API.",
+  "maintainer": "nigel-daniels",
+  "name": "MMM-AirNow",
+  "url": "https://github.com/nigel-daniels/MMM-AirNow"
+}

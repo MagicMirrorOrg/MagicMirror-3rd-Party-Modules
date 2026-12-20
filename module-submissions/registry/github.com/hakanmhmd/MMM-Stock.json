@@ -1,0 +1,7 @@
+{
+  "category": "Finance",
+  "description": "Displays current stock prices of companies using YAHOO FINANCE API.",
+  "maintainer": "hakanmhmd",
+  "name": "MMM-Stock",
+  "url": "https://github.com/hakanmhmd/MMM-Stock"
+}

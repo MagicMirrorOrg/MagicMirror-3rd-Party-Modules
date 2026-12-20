@@ -1,0 +1,7 @@
+{
+  "category": "Productivity",
+  "description": "Displays Google Tasks split into active (due today or overdue) and backlog sections. Overdue tasks are highlighted in amber so nothing slips through the cracks.",
+  "maintainer": "AliceNewsum",
+  "name": "MMM-Tasks",
+  "url": "https://github.com/AliceNewsum/MMM-Tasks"
+}

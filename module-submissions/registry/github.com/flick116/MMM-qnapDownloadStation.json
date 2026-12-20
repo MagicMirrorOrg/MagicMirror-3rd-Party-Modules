@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays downloads from Download Station running on a QNAP NAS.",
+  "maintainer": "flick116",
+  "name": "MMM-qnapDownloadStation",
+  "url": "https://github.com/flick116/MMM-qnapDownloadStation"
+}

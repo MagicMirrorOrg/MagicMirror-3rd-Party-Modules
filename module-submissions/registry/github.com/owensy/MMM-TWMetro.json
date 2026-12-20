@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Live Tyne and Wear Metro departures for your station, for both platforms, with Nexus service alerts. Uses the public Nexus live map, no API key. Based on MMM-NexusMetroRTI.",
+  "maintainer": "Owensy",
+  "name": "MMM-TWMetro",
+  "url": "https://github.com/owensy/MMM-TWMetro"
+}

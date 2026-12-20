@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays active weather alerts provided by [OpenWeatherMap's onecall API](https://openweathermap.org/api/one-call-3#listsource).",
+  "maintainer": "gjonesme",
+  "name": "MMM-WeatherAlerts",
+  "url": "https://github.com/gjonesme/MMM-WeatherAlerts"
+}

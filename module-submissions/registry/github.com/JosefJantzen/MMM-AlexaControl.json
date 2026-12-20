@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "The MMM-AlexaControl module allows you to control your Mirror with Alexa (every device that support Wemos devices). You can turn it on and off, change the page and send notifications to other modules.",
+  "maintainer": "JosefJantzen",
+  "name": "MMM-AlexaControl",
+  "url": "https://github.com/JosefJantzen/MMM-AlexaControl",
+  "outdated": "Abandoned. No longer works. Repo has been archived at 2025-07-15."
+}

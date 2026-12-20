@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events.",
+  "maintainer": "qunu",
+  "name": "MMM-CalendarTodayTomorrow",
+  "url": "https://github.com/qunu/MMM-CalendarTodayTomorrow"
+}

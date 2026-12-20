@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Monitor and display the status and energy consumption of Shelly devices, specifically focusing on devices related to solar power (PV systems) and energy usage.",
+  "maintainer": "ChrisF1976",
+  "name": "MMM-ShellyPV",
+  "url": "https://github.com/ChrisF1976/MMM-ShellyPV"
+}

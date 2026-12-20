@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show only what needs attention in [openHAB](https://www.openhab.org/) 4/5 (open windows, oven still on, CO₂ too high) with conditions, groups and real-time updates; stays calm when all is fine. Modernized successor of MMM-openhabQuickWatch.",
+  "maintainer": "Michdo93",
+  "name": "MMM-openHAB-QuickWatch",
+  "url": "https://github.com/Michdo93/MMM-openHAB-QuickWatch"
+}

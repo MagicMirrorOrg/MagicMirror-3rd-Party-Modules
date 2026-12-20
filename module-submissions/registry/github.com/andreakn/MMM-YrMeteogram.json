@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays weather forecast from [Yr](https://www.yr.no). in image form (SVG) Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.",
+  "maintainer": "andreakn",
+  "name": "MMM-YrMeteogram",
+  "url": "https://github.com/andreakn/MMM-YrMeteogram"
+}

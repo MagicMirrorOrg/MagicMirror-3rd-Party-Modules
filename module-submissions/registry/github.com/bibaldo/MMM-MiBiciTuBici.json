@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays the number of available bikes on the selected stations of Rosario, Santa Fe, Argentina public bike system (aka MOVI).",
+  "maintainer": "bibaldo",
+  "name": "MMM-MiBiciTuBici",
+  "url": "https://github.com/bibaldo/MMM-MiBiciTuBici"
+}

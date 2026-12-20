@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity sensor values directly AND Nova SDS011 PM Air Quality sensor data.",
+  "maintainer": "rubinho101",
+  "name": "MMM-01ZM",
+  "url": "https://github.com/rubinho101/MMM-01ZM"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "See your docker swarm running in real time through docker-swarm-visualizer.",
+  "maintainer": "aaron64",
+  "name": "MMM-DockerVisualizer",
+  "url": "https://github.com/aaron64/MMM-DockerVisualizer"
+}

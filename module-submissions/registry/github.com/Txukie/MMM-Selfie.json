@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Takes a Selfie with an official Raspberry Pi Cam and can publish it to Facebook or Twitter. Needs API keys. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).",
+  "maintainer": "Txukie",
+  "name": "MMM-Selfie",
+  "url": "https://github.com/Txukie/MMM-Selfie"
+}

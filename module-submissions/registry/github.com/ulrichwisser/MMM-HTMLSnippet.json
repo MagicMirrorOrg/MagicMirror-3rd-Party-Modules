@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Include arbitrary HTML snippets in an iframe (script tags work).",
+  "maintainer": "ulrichwisser",
+  "name": "MMM-HTMLSnippet",
+  "url": "https://github.com/ulrichwisser/MMM-HTMLSnippet"
+}

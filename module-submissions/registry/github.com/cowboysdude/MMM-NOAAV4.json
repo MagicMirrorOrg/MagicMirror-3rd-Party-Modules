@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Dusted off and redone... this is V4 of one of the 1st weather modules on MagicMirror. Weather, UV, air quality, moon phase and NWS alerts. v4 of MMM-NOAA3, rebuilt for MagicMirror 2.3x / Node 22+.",
+  "maintainer": "Cowboysdude",
+  "name": "MMM-NOAAV4",
+  "url": "https://github.com/cowboysdude/MMM-NOAAV4"
+}

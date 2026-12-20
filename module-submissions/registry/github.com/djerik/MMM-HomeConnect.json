@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows status such as remaining program time of your Home Connect appliances.",
+  "maintainer": "djerik",
+  "name": "MMM-HomeConnect",
+  "url": "https://github.com/djerik/MMM-HomeConnect"
+}

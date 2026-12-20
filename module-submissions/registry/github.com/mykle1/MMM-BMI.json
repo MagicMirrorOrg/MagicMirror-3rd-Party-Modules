@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Body Mass Index Calculator. For those seeking separation or divorce.",
+  "maintainer": "Mykle1",
+  "name": "MMM-BMI",
+  "url": "https://github.com/mykle1/MMM-BMI",
+  "outdated": "Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'."
+}

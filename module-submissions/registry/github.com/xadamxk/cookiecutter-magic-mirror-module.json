@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "CookieCutter template for generating MagicMirror² modules.",
+  "maintainer": "xadamxk",
+  "name": "cookiecutter-magic-mirror-module",
+  "url": "https://github.com/xadamxk/cookiecutter-magic-mirror-module"
+}

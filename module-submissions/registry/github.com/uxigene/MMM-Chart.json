@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Chart module. This is a simple wrapper for [Chart.js](https://www.chartjs.org).",
+  "maintainer": "uxigene",
+  "name": "MMM-Chart",
+  "url": "https://github.com/uxigene/MMM-Chart"
+}

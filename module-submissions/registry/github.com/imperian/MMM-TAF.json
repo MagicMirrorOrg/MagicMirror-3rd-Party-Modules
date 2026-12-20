@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display METAR and TAF data for airports world-wide.",
+  "maintainer": "imperian",
+  "name": "MMM-TAF",
+  "url": "https://github.com/imperian/MMM-TAF"
+}

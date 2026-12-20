@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Allows you to control the mirror screen on/off state using MQTT messages, for example from a smart home motion sensor via Zigbee2MQTT or any other MQTT-compatible source.",
+  "maintainer": "olexs",
+  "name": "MMM-MQTTScreenOnOff",
+  "url": "https://github.com/olexs/MMM-MQTTScreenOnOff"
+}

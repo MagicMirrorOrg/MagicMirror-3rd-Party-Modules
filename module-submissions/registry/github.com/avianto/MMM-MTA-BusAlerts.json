@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays real-time service alerts for the New York City MTA Bus system. It includes the ability to filter alerts by specific bus route numbers.",
+  "maintainer": "avianto",
+  "name": "MMM-MTA-BusAlerts",
+  "url": "https://github.com/avianto/MMM-MTA-BusAlerts"
+}

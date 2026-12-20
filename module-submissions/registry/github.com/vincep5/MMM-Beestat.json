@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display Ecobee runtime data from beestat.io API.",
+  "maintainer": "vincep5",
+  "name": "MMM-Beestat",
+  "url": "https://github.com/vincep5/MMM-Beestat"
+}

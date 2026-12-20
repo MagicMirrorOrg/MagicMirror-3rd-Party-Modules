@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display the live arrival times at a stop on the VTA light rail system.",
+  "maintainer": "nigel-daniels",
+  "name": "MMM-VTA-Live",
+  "url": "https://github.com/nigel-daniels/MMM-VTA-Live"
+}

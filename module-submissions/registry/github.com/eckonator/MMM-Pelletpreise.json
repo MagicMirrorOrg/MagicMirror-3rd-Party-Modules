@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "The module displays pellet prices for the current year based on Chart.js and the API of heizpellets24.de.",
+  "maintainer": "Eckonator",
+  "name": "MMM-Pelletpreise",
+  "url": "https://github.com/eckonator/MMM-Pelletpreise"
+}

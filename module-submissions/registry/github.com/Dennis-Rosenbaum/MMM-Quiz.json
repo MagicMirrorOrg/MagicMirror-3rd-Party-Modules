@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Add a multiple choice quiz. Random questions are loaded using the [Trivia API](https://the-trivia-api.com).",
+  "maintainer": "Dennis-Rosenbaum",
+  "name": "MMM-Quiz",
+  "url": "https://github.com/Dennis-Rosenbaum/MMM-Quiz"
+}

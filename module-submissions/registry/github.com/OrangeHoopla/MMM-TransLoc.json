@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display TransLoc locations for a bus stop, used by the Rider App.",
+  "maintainer": "OrangleHoopla",
+  "name": "MMM-TransLoc",
+  "url": "https://github.com/OrangeHoopla/MMM-TransLoc"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays current weather and short forecast using [Yandex Weather API v3](https://yandex.ru/dev/weather/).",
+  "maintainer": "igor-semenov",
+  "name": "MMM-YandexWeather",
+  "url": "https://github.com/igor-semenov/MMM-YandexWeather"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays weather forecast from [Yr](https://www.yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.",
+  "maintainer": "fmandal",
+  "name": "MMM-YrThen",
+  "url": "https://github.com/fmandal/MMM-YrThen"
+}

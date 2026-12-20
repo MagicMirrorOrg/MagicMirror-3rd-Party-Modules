@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display French agricultural weather from lameteoagricole.net. No API key required — data is scraped directly. Shows current conditions, hourly and 10-day forecast, rain by the minute.",
+  "maintainer": "Kamasoutra",
+  "name": "MMM-LaMeteoAgricole",
+  "url": "https://github.com/Kamasoutra/MMM-LaMeteoAgricole"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Search Spotify for tracks and playlists, play them now or add them to the queue, and choose which Sonos speaker or speaker group they play on — controlled directly over your local network.",
+  "maintainer": "AndreasHagman",
+  "name": "MMM-Spotify-Sonos",
+  "url": "https://github.com/AndreasHagman/MMM-Spotify-Sonos"
+}

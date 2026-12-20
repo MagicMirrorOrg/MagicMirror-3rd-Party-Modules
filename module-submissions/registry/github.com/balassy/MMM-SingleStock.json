@@ -1,0 +1,7 @@
+{
+  "category": "Finance",
+  "description": "Displays the stock price of a single company without any fancy animation.",
+  "maintainer": "balassy",
+  "name": "MMM-SingleStock",
+  "url": "https://github.com/balassy/MMM-SingleStock"
+}

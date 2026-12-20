@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display information from Home Assistant using the home assistant REST API.",
+  "maintainer": "ledsi",
+  "name": "MMM-homeassistant-sensors",
+  "url": "https://github.com/ledsi/MMM-homeassistant-sensors"
+}

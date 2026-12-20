@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Shows internet connectivity, ping and download/upload speeds using text and icons only, no npm dependencies; successor of the unmaintained MMM-NetworkConnection.",
+  "maintainer": "Ryuto-dev",
+  "name": "MMM-NetworkStatus",
+  "url": "https://github.com/Ryuto-dev/MMM-NetworkStatus"
+}

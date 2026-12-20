@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "A very simple PIR motion sensor module",
+  "maintainer": "ryanjblajda",
+  "name": "MMM-SimplePIR",
+  "url": "https://github.com/ryanjblajda/MMM-SimplePIR"
+}

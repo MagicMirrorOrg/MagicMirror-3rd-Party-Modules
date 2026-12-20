@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Show radiation charts from [https://multigeiger.citysensor.de](https://multigeiger.citysensor.de).",
+  "maintainer": "shin10",
+  "name": "MMM-FF-multigeiger",
+  "url": "https://github.com/shin10/MMM-FF-multigeiger"
+}

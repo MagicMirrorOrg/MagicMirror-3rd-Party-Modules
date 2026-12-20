@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display the air quality index from [aqicn](https://aqicn.org) project.",
+  "maintainer": "gpailler",
+  "name": "MMM-aqicn",
+  "url": "https://github.com/gpailler/MMM-aqicn"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Drawing board for MagicMirror with touch interactive UI interface.",
+  "maintainer": "Ivica Lovric",
+  "name": "MMM-MagicDraw",
+  "url": "https://github.com/ivlovric/MMM-MagicDraw"
+}

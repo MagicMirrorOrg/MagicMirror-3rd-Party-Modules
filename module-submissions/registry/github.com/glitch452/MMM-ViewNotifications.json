@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Display a list of notifications that have been broadcast to all the modules.",
+  "maintainer": "glitch452",
+  "name": "MMM-ViewNotifications",
+  "url": "https://github.com/glitch452/MMM-ViewNotifications"
+}

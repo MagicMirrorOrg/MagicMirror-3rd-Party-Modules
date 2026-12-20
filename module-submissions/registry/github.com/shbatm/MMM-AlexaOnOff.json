@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io).",
+  "maintainer": "shbatm",
+  "name": "MMM-AlexaOnOff",
+  "url": "https://github.com/shbatm/MMM-AlexaOnOff",
+  "outdated": "Abandoned. Doesn't work anymore."
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "A rain radar map based on OpenStreetMap. Multiple location markers, option for alternating positions and zoom levels.",
+  "maintainer": "jalibu & KristjanESPERANTO",
+  "name": "MMM-RAIN-MAP",
+  "url": "https://github.com/jalibu/MMM-RAIN-MAP"
+}

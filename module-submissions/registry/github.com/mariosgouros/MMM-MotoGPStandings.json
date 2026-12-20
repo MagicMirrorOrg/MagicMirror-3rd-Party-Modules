@@ -1,0 +1,7 @@
+{
+  "category": "Sports",
+  "description": "Display the current world championship standings for MotoGP, Moto2, Moto3 or MotoE.",
+  "maintainer": "MSg",
+  "name": "MMM-MotoGPStandings",
+  "url": "https://github.com/mariosgouros/MMM-MotoGPStandings"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Customisable real-time stop data for Dublin Bus, Luas and IrishRail stops.",
+  "maintainer": "galaktor",
+  "name": "MMM-DublinRTPI",
+  "url": "https://github.com/galaktor/MMM-DublinRTPI",
+  "outdated": "Abandoned. Developer is no longer active. Doesn't work anymore."
+}

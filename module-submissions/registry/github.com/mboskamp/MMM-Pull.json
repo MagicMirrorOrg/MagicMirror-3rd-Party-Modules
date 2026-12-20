@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "This module enables the user to pull updates for modules and/or MagicMirror² itself via Telegram commands.",
+  "maintainer": "mboskamp",
+  "name": "MMM-Pull",
+  "url": "https://github.com/mboskamp/MMM-Pull",
+  "outdated": "Abandoned. Repo has been archived at 2022-08-26."
+}

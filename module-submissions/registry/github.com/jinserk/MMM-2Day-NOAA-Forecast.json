@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Show 4 consecutive 12-hr forecast, provided by [NOAA National Weather Service API](https://www.weather.gov/documentation/services-web-api). No user registration nor API-key required.",
+  "maintainer": "jinserk",
+  "name": "MMM-2Day-NOAA-Forecast",
+  "url": "https://github.com/jinserk/MMM-2Day-NOAA-Forecast"
+}

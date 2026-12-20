@@ -1,0 +1,7 @@
+{
+  "category": "Religion",
+  "description": "Display the Losung and the Lehrtext of the day from [Die Losungen](https://www.losungen.de), the German daily Bible texts of the Herrnhuter Brüdergemeine.",
+  "maintainer": "ms-zone-41",
+  "name": "MMM-Losung",
+  "url": "https://github.com/ms-zone-41/MMM-Losung"
+}

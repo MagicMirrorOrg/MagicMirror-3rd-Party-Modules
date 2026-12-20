@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display the solar yield prognosis using the [evcc](https://evcc.io/)-API.",
+  "maintainer": "Coernel82",
+  "name": "MMM-evcc-SolarYield",
+  "url": "https://github.com/Coernel82/MMM-evcc-SolarYield"
+}

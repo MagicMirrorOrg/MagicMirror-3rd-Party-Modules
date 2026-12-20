@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Shows weather information for the next 24 hours using the OpenWeather API. The idea of this module is to give you confidence on what to wear when you go outside / to work, or what transport mode you should take (in case you are a good weather-only biker). The hourly forecast gives you a good decision basis based on the weather condition at the times you go to work and return home.",
+  "maintainer": "thobach",
+  "name": "MMM-OpenWeather24Hours",
+  "url": "https://github.com/thobach/MMM-OpenWeather24Hours"
+}

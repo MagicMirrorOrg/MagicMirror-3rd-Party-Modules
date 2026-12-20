@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display snow-forecast.com or mountain-forecast.com forecasts.",
+  "maintainer": "howard3718",
+  "name": "MMM-SnowForecast",
+  "url": "https://github.com/howardctrichards/MMM-SnowForecast"
+}

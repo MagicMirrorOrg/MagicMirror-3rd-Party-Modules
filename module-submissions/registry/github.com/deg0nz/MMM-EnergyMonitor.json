@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Visualizes production and consumption of electrical energy in your home. Is meant to be used with solar energy converters and (optional) energy storage systems.",
+  "maintainer": "deg0nz",
+  "name": "MMM-EnergyMonitor",
+  "url": "https://github.com/deg0nz/MMM-EnergyMonitor"
+}

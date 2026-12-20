@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays images in the background one at a time, pulling the images from a PLEX Media Server.",
+  "maintainer": "PJTewkesbury-GitHub",
+  "name": "MMM-PlexSlideshow",
+  "url": "https://github.com/PjTewkesbury/MMM-PlexSlideshow"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Religion",
+  "description": "Display the bible verse of the day from [DailyPower](https://dailypower.oemel09.de).",
+  "maintainer": "oemel09",
+  "name": "MMM-DailyPower",
+  "url": "https://github.com/oemel09/MMM-DailyPower"
+}

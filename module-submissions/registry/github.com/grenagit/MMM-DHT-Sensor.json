@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display the current temperature and humidity from DHT11, DHT22 and AM2302 sensors.",
+  "maintainer": "Grena",
+  "name": "MMM-DHT-Sensor",
+  "url": "https://github.com/grenagit/MMM-DHT-Sensor"
+}

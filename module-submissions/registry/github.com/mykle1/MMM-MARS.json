@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Mars Exploration Rover missions.",
+  "maintainer": "Mykle1",
+  "name": "MMM-MARS",
+  "url": "https://github.com/mykle1/MMM-MARS",
+  "outdated": "Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'."
+}

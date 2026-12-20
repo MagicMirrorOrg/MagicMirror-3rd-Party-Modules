@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display the current level of vigilance of weather phenomena and associated risks for France.",
+  "maintainer": "Grena",
+  "name": "MMM-VigilanceMeteoFrance",
+  "url": "https://github.com/grenagit/MMM-VigilanceMeteoFrance"
+}

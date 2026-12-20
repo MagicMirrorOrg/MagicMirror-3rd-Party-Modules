@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Do I need an umbrella when i go out, or shall i take my chances? Shows rainintensity for a location in the Netherlands in the next hour.",
+  "maintainer": "theKampany",
+  "name": "MMM-NL-rain-intensity",
+  "url": "https://github.com/thekampany/MMM-NL-rain-intensity"
+}

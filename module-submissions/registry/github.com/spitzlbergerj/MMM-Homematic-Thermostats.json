@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Shows values from HomeMatic smart home radiator and wall thermostats.",
+  "maintainer": "spitzlbergerj",
+  "name": "MMM-Homematic-Thermostats",
+  "url": "https://github.com/spitzlbergerj/MMM-Homematic-Thermostats",
+  "outdated": "Abandoned. Repo has been archived at 2026-03-18."
+}

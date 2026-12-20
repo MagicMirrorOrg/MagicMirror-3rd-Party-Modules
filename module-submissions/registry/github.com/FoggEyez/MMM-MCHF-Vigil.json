@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Local mirror health with optional external system checks. Public preview.",
+  "maintainer": "FoggEyez",
+  "name": "MMM-MCHF-Vigil",
+  "url": "https://github.com/FoggEyez/MMM-MCHF-Vigil"
+}

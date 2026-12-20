@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Retrieves school meal menus from the LinqConnect (formerly Titan Schools) API (api.linqconnect.com).",
+  "maintainer": "evanhsu",
+  "name": "MMM-TitanSchoolMealMenu",
+  "url": "https://github.com/evanhsu/MMM-TitanSchoolMealMenu"
+}

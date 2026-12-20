@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display Barcelona's TMB bus times by line and stop.",
+  "maintainer": "jaumebosch",
+  "name": "MMM-TMB",
+  "url": "https://github.com/jaumebosch/MMM-TMB"
+}

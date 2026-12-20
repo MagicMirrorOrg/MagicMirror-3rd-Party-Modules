@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Keeps an eye on your UI and quits app in case the UI crashes. If you combine this with the PM2 process manager, MM2 will automaticly restart after a UI failure.",
+  "maintainer": "MichMich",
+  "name": "MMM-WatchDog",
+  "url": "https://github.com/MichMich/MMM-WatchDog"
+}

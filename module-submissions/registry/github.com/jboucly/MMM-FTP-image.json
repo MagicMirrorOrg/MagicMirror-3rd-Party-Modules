@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays images from an FTP server with a display delay.",
+  "maintainer": "jboucly",
+  "name": "MMM-FTP-image",
+  "url": "https://github.com/jboucly/MMM-FTP-image"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays departure times from given stops for public transport service in Switzerland, this uses the unoffical [search.ch API](https://search.ch/timetable/api/help).",
+  "maintainer": "luschmar",
+  "name": "mmm-abfahrten",
+  "url": "https://github.com/luschmar/mmm-abfahrten"
+}

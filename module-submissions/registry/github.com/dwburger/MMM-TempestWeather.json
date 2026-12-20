@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays real-time weather observations and a five-day forecast from a WeatherFlow Tempest personal weather station.",
+  "maintainer": "D.W. Burger",
+  "name": "MMM-TempestWeather",
+  "url": "https://github.com/dwburger/MMM-TempestWeather"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "This module allows you to display global earthquake data from the USGS.",
+  "maintainer": "rcollie",
+  "name": "MMM-EarthquakeMonitor",
+  "url": "https://github.com/rcollie/MMM-EarthquakeMonitor"
+}

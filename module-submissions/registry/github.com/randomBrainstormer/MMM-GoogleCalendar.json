@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Get your Google Calendars in the shape of MagicMirror's default calendar.",
+  "maintainer": "randomBrainstormer",
+  "name": "MMM-GoogleCalendar",
+  "url": "https://github.com/randomBrainstormer/MMM-GoogleCalendar"
+}

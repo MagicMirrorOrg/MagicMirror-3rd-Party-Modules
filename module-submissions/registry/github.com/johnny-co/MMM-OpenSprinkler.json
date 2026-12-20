@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display OpenSprinkler lawn care station and programs.",
+  "maintainer": "johnny-co",
+  "name": "MMM-OpenSprinkler",
+  "url": "https://github.com/johnny-co/MMM-OpenSprinkler",
+  "outdated": "Abandoned. No reactions to PRs and issues since years. Missing instructions to install dependency 'request'."
+}

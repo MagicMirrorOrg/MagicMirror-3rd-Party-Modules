@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons).",
+  "maintainer": "PatriceG",
+  "name": "MMM-MPR121",
+  "url": "https://github.com/PatriceG/MMM-MPR121",
+  "outdated": "Abandoned. Maintainer no longer supports this module. Seems not to work anymore. Use MMM-Mopidy-MPD instead."
+}

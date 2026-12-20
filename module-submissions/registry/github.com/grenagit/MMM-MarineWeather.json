@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display the current marine weather (water and air temperatures, wind and wave conditions).",
+  "maintainer": "Grena",
+  "name": "MMM-MarineWeather",
+  "url": "https://github.com/grenagit/MMM-MarineWeather"
+}

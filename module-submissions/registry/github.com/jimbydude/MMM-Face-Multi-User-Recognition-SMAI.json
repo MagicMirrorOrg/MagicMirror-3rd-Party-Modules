@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "This is a fork of Ebens module above. This version can handle multi-user and uses MMM-Face-Reco-DNN to hide/show modules based on user logged in.",
+  "maintainer": "jimbydude",
+  "name": "MMM-Face-Multi-User-Recognition-SMAI",
+  "url": "https://github.com/jimbydude/MMM-Face-Multi-User-Recognition-SMAI",
+  "outdated": "Abandoned. No updates since years. Seems not to work anymore."
+}

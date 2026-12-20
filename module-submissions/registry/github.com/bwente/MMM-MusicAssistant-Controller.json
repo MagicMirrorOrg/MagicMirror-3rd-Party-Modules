@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays the active queue, provides touch-enabled playback controls, switches between players, and launches configured playlists.",
+  "maintainer": "bwente",
+  "name": "MMM-MusicAssistant-Controller",
+  "url": "https://github.com/bwente/MMM-MusicAssistant-Controller"
+}

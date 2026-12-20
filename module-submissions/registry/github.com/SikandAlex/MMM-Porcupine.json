@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Picovoice Porcupine hotword detection, works with MMM-AssistantMk2.",
+  "maintainer": "SikandAlex",
+  "name": "MMM-Porcupine",
+  "url": "https://github.com/SikandAlex/MMM-Porcupine",
+  "outdated": "Deprecated, since MMM-AssistantMk2 isn't working anymore."
+}

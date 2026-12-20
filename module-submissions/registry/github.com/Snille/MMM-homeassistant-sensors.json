@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Fork of leinich module. Many new features added. Display information from Home Assistant using the home assistant REST API.",
+  "maintainer": "Snille",
+  "name": "MMM-homeassistant-sensors",
+  "url": "https://github.com/Snille/MMM-homeassistant-sensors"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Cryptocurrency",
+  "description": "A simple horizontal or vertical scrolling cryptocurrency ticker that displays prices, 24hr change, 7day change, and vol via Kraken & other exchanges with 9 themes.",
+  "maintainer": "kritch83",
+  "name": "MMM-CryptoTicker",
+  "url": "https://github.com/kritch83/MMM-CryptoTicker"
+}

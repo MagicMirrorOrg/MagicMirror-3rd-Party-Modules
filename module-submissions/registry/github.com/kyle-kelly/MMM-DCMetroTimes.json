@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "A fork of [MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) (above) that also displays arrival times for buses.",
+  "maintainer": "Kyle Kelly",
+  "name": "MMM-DCMetroTimes",
+  "url": "https://github.com/kyle-kelly/MMM-DCMetroTimes"
+}

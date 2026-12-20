@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display monitor data (online/offline detection) from <https://uptimerobot.com/>.",
+  "maintainer": "mrVragec",
+  "name": "MMM-uptimerobot",
+  "url": "https://github.com/mrVragec/MMM-uptimerobot"
+}

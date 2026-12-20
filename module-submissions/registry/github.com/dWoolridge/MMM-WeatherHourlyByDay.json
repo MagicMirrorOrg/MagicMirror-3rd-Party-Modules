@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays an hourly forecast table for multiple days. Allows you to specify what hours of the day to include and which forecast components will be displayed.",
+  "maintainer": "dWoolridge",
+  "name": "MMM-WeatherHourlyByDay",
+  "url": "https://github.com/dWoolridge/MMM-WeatherHourlyByDay"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "Displays upcoming assignments from the Canvas LMS via the built-in iCal calendar feed. No API token is required.",
+  "maintainer": "Dale Belt",
+  "name": "MMM-CanvasCalendar",
+  "url": "https://github.com/dbeltjr/MMM-CanvasCalendar"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Minimalist Weather for the bottom_bar or thirds position of your mirror.",
+  "maintainer": "Fifteen15Studios",
+  "name": "MMM-wundergroundBar",
+  "url": "https://github.com/Fifteen15Studios/MMM-wundergroundBar",
+  "outdated": "Deprecated. Wunderground API isn't working anymore."
+}

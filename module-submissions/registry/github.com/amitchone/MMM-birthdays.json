@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "A simple, lightweight birthday reminder - specified either via simple JSON file or in `config.js`. Supports multiple languages.",
+  "maintainer": "amitchone",
+  "name": "MMM-birthdays",
+  "url": "https://github.com/amitchone/MMM-birthdays"
+}

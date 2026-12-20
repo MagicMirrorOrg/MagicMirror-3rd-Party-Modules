@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Allows you to view climatic data from stations of the measuring network [Smart Urban Heat Map Bern](https://smart-urban-heat-map.ch) (temperature & humidity).",
+  "maintainer": "git-pesche",
+  "name": "MMM-SwissSmartUrbanHeatMap",
+  "url": "https://github.com/git-pesche/MMM-SwissSmartUrbanHeatMap"
+}

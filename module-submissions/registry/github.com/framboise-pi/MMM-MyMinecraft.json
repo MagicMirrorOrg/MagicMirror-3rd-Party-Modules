@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Displays Minecraft server(s) informations.",
+  "maintainer": "framboise-pi",
+  "name": "MMM-MyMinecraft",
+  "url": "https://github.com/framboise-pi/MMM-MyMinecraft",
+  "outdated": "Abandoned. Doesnt' work anymore. No reactions to issues and PRs since years."
+}

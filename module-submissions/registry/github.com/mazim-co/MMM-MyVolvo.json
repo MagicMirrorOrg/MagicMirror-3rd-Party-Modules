@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays information about your Volvo from the Volvo Connect API.",
+  "maintainer": "mazim",
+  "name": "MMM-MyVolvo",
+  "url": "https://github.com/mazim-co/MMM-MyVolvo"
+}

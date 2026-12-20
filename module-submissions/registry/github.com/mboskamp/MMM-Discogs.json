@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display a random release from your [discogs.com](https://www.discogs.com) music collection.",
+  "maintainer": "mboskamp",
+  "name": "MMM-Discogs",
+  "url": "https://github.com/mboskamp/MMM-Discogs",
+  "outdated": "Abandoned. Repo has been archived at 2022-08-26."
+}

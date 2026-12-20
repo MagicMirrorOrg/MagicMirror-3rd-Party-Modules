@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display statistics from the Solarman API, e.g. from Bosswerk PV inverter.",
+  "maintainer": "utzl",
+  "name": "MMM-Solarman",
+  "url": "https://github.com/utzl/MMM-Solarman"
+}

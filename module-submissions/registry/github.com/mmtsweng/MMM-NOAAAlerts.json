@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays current local weather warning and alerts from NOAA's [free api](https://www.weather.gov/documentation/services-web-api).",
+  "maintainer": "mmtsweng",
+  "name": "MMM-NOAAAlerts",
+  "url": "https://github.com/mmtsweng/MMM-NOAAAlerts"
+}

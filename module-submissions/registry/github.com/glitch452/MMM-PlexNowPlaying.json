@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays the list of playback sessions for a Plex Media Server.",
+  "maintainer": "glitch452",
+  "name": "MMM-PlexNowPlaying",
+  "url": "https://github.com/glitch452/MMM-PlexNowPlaying"
+}

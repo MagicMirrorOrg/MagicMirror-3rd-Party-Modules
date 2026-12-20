@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display the last value of water level at a station in the Vigicrues network in France.",
+  "maintainer": "Grena",
+  "name": "MMM-VigiCrues",
+  "url": "https://github.com/grenagit/MMM-VigiCrues"
+}

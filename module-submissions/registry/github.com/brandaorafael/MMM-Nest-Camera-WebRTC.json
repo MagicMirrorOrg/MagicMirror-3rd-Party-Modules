@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display a live WebRTC stream from a Google Nest camera via the Device Access API. Includes an audio frequency visualizer synced to the camera audio.",
+  "maintainer": "brandaorafael",
+  "name": "MMM-Nest-Camera-WebRTC",
+  "url": "https://github.com/brandaorafael/MMM-Nest-Camera-WebRTC"
+}

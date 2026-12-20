@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01).",
+  "maintainer": "msteinkogler",
+  "name": "MMM-updateFromStdOut",
+  "url": "https://github.com/msteinkogler/MMM-updateFromStdOut"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Basic template how to open a local textfile, extract data and display on screen.",
+  "maintainer": "ASteinsdoerfer",
+  "name": "MMM-Phototvoltaik",
+  "url": "https://github.com/ASteinsdoerfer/MMM-Photovoltaik"
+}

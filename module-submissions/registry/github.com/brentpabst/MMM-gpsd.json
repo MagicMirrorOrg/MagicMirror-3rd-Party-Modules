@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display real-time GPS data from GPSD.",
+  "maintainer": "brentpabst",
+  "name": "MMM-gpsd",
+  "url": "https://github.com/brentpabst/MMM-gpsd"
+}

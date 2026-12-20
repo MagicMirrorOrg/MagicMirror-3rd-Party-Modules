@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Pull charging and range data from your EV via Home Assistant. Configurable entities to work with any HA vehicle integration.",
+  "maintainer": "robotfishe",
+  "name": "MMM-HAEV",
+  "url": "https://github.com/robotfishe/MMM-HAEV"
+}

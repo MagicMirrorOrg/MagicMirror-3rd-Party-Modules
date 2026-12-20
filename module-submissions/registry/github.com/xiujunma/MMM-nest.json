@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display live data from Google Nest thermostats. It uses the homebridge-nest API client under the hood, giving you quick access to ambient temperature, humidity, operating mode, and HVAC status for every thermostat on your Nest account.",
+  "maintainer": "xiujunma",
+  "name": "MMM-nest",
+  "url": "https://github.com/xiujunma/MMM-nest"
+}

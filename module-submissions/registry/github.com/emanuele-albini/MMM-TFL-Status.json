@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Status board for TFL (Transport For London) lines including London Tube, Elizabeth line, Tram, DLR, Bus, River Coach.",
+  "maintainer": "emanuele-albini",
+  "name": "MMM-TFL-Status",
+  "url": "https://github.com/emanuele-albini/MMM-TFL-Status"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "A [MagicMirror²](https://magicmirror.builders/) module that displays bird-detection alerts from your Birdfy smart feeder camera — showing the recorded video clip, a thumbnail, or a live stream whenever a bird is spotted.",
+  "maintainer": "hearter20176",
+  "name": "MMM-Birdfy",
+  "url": "https://github.com/hearter20176/MMM-Birdfy"
+}

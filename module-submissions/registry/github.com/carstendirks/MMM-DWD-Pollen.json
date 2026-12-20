@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays Pollen data from DWD for Germany.",
+  "maintainer": "carstendirks",
+  "name": "MMM-DWD-Pollen",
+  "url": "https://github.com/carstendirks/MMM-DWD-Pollen"
+}

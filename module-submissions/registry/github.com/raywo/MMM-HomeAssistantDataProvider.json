@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Module without display: holds one WebSocket connection to Home Assistant and publishes configured entity states as notifications, so display modules like [MMM-RingGauge](https://github.com/raywo/MMM-RingGauge) can show them without knowing Home Assistant or the token.",
+  "maintainer": "raywo",
+  "name": "MMM-HomeAssistantDataProvider",
+  "url": "https://github.com/raywo/MMM-HomeAssistantDataProvider"
+}

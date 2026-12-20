@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display information from your Tado Smart Thermostat.",
+  "maintainer": "WouterEekhout",
+  "name": "MMM-Tado",
+  "url": "https://github.com/WouterEekhout/MMM-Tado"
+}

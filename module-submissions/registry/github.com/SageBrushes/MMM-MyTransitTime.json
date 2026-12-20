@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display step by step directions to a location and provide an estimated time of arrival using Google Maps API.",
+  "maintainer": "SageBrushes",
+  "name": "MMM-MyTransitTime",
+  "url": "https://github.com/SageBrushes/MMM-MyTransitTime"
+}

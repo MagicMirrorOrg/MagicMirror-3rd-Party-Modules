@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays a random Chuck Norris fact using a free public API.",
+  "maintainer": "Todd Santoro",
+  "name": "MMM-Chuck-Norris",
+  "url": "https://github.com/toddsantoro/MMM-Chuck-Norris"
+}

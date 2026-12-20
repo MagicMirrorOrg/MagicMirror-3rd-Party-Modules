@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "The official Yr Nowcast module for MagicMirror², which displays data from [Yr](https://www.yr.no). Nowcast data is only available for some Norwegian locations covered by the Norwegian weather radars. Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.",
+  "maintainer": "Yr",
+  "name": "MMM-YrNow",
+  "url": "https://github.com/Yr/MMM-YrNow"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "A compact network monitor. Checks run on the mirror server.",
+  "maintainer": "TouaregWarrior",
+  "name": "MMM-NetworkWatch",
+  "url": "https://github.com/TouaregWarrior/MMM-NetworkWatch"
+}

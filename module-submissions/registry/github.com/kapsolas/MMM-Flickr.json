@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Load last 20 images posted to user's Flickr photostream to mirror and animate them. API key required.",
+  "maintainer": "kapsolas",
+  "name": "MMM-Flickr",
+  "url": "https://github.com/kapsolas/MMM-Flickr"
+}

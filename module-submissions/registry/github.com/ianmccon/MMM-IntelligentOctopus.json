@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays energy usage history for your Octopus Energy account. For use if you are on the Intelligent Octopus tarrif. Based on MMM-OctoMon.",
+  "maintainer": "ianmccon",
+  "name": "MMM-IntelligentOctopus",
+  "url": "https://github.com/ianmccon/MMM-IntelligentOctopus"
+}

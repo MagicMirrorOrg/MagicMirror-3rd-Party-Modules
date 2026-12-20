@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Control the color (and pong game parameters) of led strips via MQTT.",
+  "maintainer": "Tom-Hirschberger",
+  "name": "MMM-LEDStripControl",
+  "url": "https://github.com/Tom-Hirschberger/MMM-LEDStripControl"
+}

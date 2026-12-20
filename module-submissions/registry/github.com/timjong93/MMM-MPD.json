@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Uses MPD to show the state and playlist of your music player.",
+  "maintainer": "timjong93",
+  "name": "MMM-MPD",
+  "url": "https://github.com/timjong93/MMM-MPD",
+  "outdated": "Abandoned. No reactions to issues since years. Seems not to work anymore. Use MMM-Mopidy-MPD instead."
+}

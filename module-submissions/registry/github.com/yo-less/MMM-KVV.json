@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Station monitor for the Karlsruhe/Germany local transport (KVV) bus, tram and train system.",
+  "maintainer": "yo-less",
+  "name": "MMM-KVV",
+  "url": "https://github.com/yo-less/MMM-KVV"
+}

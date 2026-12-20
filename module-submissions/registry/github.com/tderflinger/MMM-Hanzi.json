@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "Learn Chinese Hanzi characters directly on your MagicMirror². This module rotates between a configurable number of characters.",
+  "maintainer": "TD",
+  "name": "MMM-Hanzi",
+  "url": "https://github.com/tderflinger/MMM-Hanzi"
+}

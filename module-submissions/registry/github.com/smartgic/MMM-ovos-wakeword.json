@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "When a Mycroft AI wake word is detected, an image is displayed and when the recording is done the image disappears.",
+  "maintainer": "Smart'Gic",
+  "name": "MMM-ovos-wakeword",
+  "url": "https://github.com/smartgic/MMM-ovos-wakeword"
+}

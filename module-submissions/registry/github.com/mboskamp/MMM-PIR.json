@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands.",
+  "maintainer": "mboskamp",
+  "name": "MMM-PIR",
+  "url": "https://github.com/mboskamp/MMM-PIR",
+  "outdated": "Abandoned. Repo has been archived at 2022-08-26."
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display the status of your Philips Hue lights and light groups. Supports multiple view types and modes.",
+  "maintainer": "michael5r",
+  "name": "mmm-hue-lights",
+  "url": "https://github.com/michael5r/mmm-hue-lights"
+}

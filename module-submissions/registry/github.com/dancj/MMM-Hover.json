@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Connects to HoverLabs hover gesture detector and can raise notifications on swipes and taps.",
+  "maintainer": "dancj",
+  "name": "MMM-Hover",
+  "url": "https://github.com/dancj/MMM-Hover",
+  "outdated": "Abandoned. No updates since years. But may still work."
+}

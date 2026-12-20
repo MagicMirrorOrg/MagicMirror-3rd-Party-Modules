@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show electricity related data for Tibber customers. Shows power, prices, consumption, voltage, current and more.",
+  "maintainer": "ottopaulsen",
+  "name": "MMM-Tibber",
+  "url": "https://github.com/ottopaulsen/MMM-Tibber"
+}

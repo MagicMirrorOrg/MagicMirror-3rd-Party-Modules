@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays the status of your Husqvarna Automower with animations and information from your mower.",
+  "maintainer": "jboucly",
+  "name": "MMM-Husqvarna-status",
+  "url": "https://github.com/jboucly/MMM-Husqvarna-status"
+}

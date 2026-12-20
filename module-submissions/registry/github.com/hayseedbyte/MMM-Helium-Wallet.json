@@ -1,0 +1,7 @@
+{
+  "category": "Finance",
+  "description": "Display your helium wallet balance and value (in your chosen currency).",
+  "maintainer": "hayseedbyte",
+  "name": "MMM-Helium-Wallet",
+  "url": "https://github.com/hayseedbyte/MMM-Helium-Wallet"
+}

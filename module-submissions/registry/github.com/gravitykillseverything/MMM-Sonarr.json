@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays recent downloads and upcoming monitored TV Shows from Sonarr.",
+  "maintainer": "gravitykillseverything",
+  "name": "MMM-Sonarr",
+  "url": "https://github.com/gravitykillseverything/MMM-Sonarr"
+}

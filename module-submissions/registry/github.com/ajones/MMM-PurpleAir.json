@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display air quality sensor data from [Purple Air](https://www2.purpleair.com).",
+  "maintainer": "ajones",
+  "name": "MMM-PurpleAir",
+  "url": "https://github.com/ajones/MMM-PurpleAir"
+}

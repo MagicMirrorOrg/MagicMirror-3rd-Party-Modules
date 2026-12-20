@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Display network connection status (ping, download speed, upload speed).",
+  "maintainer": "Slamet PS",
+  "name": "MMM-NetworkConnection",
+  "url": "https://github.com/slametps/MMM-NetworkConnection"
+}

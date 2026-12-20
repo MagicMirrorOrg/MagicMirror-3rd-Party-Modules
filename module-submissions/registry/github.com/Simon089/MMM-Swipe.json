@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Uses 2 HC-SR04 ultrasonic sensors to determing hand position to produce a \"Swipe Left\", \"Swipe Right\", or \"Press\".",
+  "maintainer": "Simon089",
+  "name": "MMM-Swipe",
+  "url": "https://github.com/Simon089/MMM-Swipe"
+}

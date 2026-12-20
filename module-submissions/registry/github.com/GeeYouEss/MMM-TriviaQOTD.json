@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays daily trivia questions from Ivy Tech's educational website with an interactive toggle to reveal/hide answers. Auto-hides answer after 10 seconds.",
+  "maintainer": "GeeYouEss",
+  "name": "MMM-TriviaQOTD",
+  "url": "https://github.com/GeeYouEss/MMM-TriviaQOTD"
+}

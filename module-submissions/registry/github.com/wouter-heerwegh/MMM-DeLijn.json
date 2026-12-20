@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Retrieves live timings of busses for a specific bus stop.",
+  "maintainer": "wouter-heerwegh",
+  "name": "MMM-DeLijn",
+  "url": "https://github.com/wouter-heerwegh/MMM-DeLijn"
+}

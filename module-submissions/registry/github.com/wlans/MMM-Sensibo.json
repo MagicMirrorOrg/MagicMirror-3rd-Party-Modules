@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display real-time data from Sensibo thermostats. Features grid or list views, customizable room icons, dual temperature mode, and flexible configuration. Integrates with the Sensibo API for up-to-date thermostat information.",
+  "maintainer": "wlans",
+  "name": "MMM-Sensibo",
+  "url": "https://github.com/wlans/MMM-Sensibo"
+}

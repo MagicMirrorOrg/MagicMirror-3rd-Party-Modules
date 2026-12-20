@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Modified version of MMM-Facial-Recognition that works with OpenCV 3.3+, where training tools is merge in one project and code simplifications.",
+  "maintainer": "normyx",
+  "name": "MMM-Facial-Recognition-OCV3",
+  "url": "https://github.com/normyx/MMM-Facial-Recognition-OCV3",
+  "outdated": "Abandoned. No reactions to issues since years. Seems not to work anymore."
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Camera based motion detector that turns of your display after a while, updated fork of alexyaks version.",
+  "maintainer": "rejas",
+  "name": "MMM-MotionDetector",
+  "url": "https://github.com/rejas/MMM-MotionDetector"
+}

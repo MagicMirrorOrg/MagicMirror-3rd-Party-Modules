@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays real-time service alerts for the New York City MTA Subway. It allows you to filter alerts by specific subway lines.",
+  "maintainer": "avianto",
+  "name": "MMM-MTA-SubwayAlerts",
+  "url": "https://github.com/avianto/MMM-MTA-SubwayAlerts"
+}

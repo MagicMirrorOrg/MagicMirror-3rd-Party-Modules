@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows system stats similar to MMM-SystemStats.",
+  "maintainer": "btastic",
+  "name": "MMM-SystemMonitor",
+  "url": "https://github.com/btastic/MMM-SystemMonitor"
+}

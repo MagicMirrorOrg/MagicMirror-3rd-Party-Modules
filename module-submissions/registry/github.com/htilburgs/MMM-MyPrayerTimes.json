@@ -1,0 +1,7 @@
+{
+  "category": "Religion",
+  "description": "MyPrayerTimes is a simple module, that calculate prayer times for any location around the world, based on a variety of calculation methods currently used in Muslim communities using the Aladhan API.",
+  "maintainer": "HTilburgs",
+  "name": "MMM-MyPrayerTimes",
+  "url": "https://github.com/htilburgs/MMM-MyPrayerTimes"
+}

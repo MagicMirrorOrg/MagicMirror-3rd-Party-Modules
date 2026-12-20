@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Rain radar map for Germany, based on data from DWD, Openstreet Map and Bright Sky",
+  "maintainer": "Oliwer",
+  "name": "MMM-RainRadarDWD",
+  "url": "https://github.com/realoliwer/MMM-RainRadarDWD"
+}

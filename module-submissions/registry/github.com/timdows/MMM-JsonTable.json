@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Creates a table filled by a list gathered from a JSON request, and puts all variables of the object in its own table column.",
+  "maintainer": "Timdows",
+  "name": "MMM-JsonTable",
+  "url": "https://github.com/timdows/MMM-JsonTable"
+}

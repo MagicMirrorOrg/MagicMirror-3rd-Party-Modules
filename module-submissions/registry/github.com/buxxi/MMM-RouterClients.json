@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays a list of clients connected to your router.",
+  "maintainer": "buxxi",
+  "name": "MMM-RouterClients",
+  "url": "https://github.com/buxxi/MMM-RouterClients"
+}

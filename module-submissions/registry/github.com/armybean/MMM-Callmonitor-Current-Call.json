@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor). Displays the currently active call.",
+  "maintainer": "armybean",
+  "name": "MMM-Callmonitor-Current-Call",
+  "url": "https://github.com/armybean/MMM-Callmonitor-Current-Call"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Comprehensive weather module with customizable forecast layouts and separate rain/snow display. Features temperature-based snow depth calculation using scientific ratios for accurate estimates. Includes time-windowed weather alerts with automatic deduplication. Choose from multiple icon sets including animated SVGs.",
+  "maintainer": "KristjanESPERANTO",
+  "name": "MMM-OneCallWeather",
+  "url": "https://github.com/MagicMirrorModules/MMM-OneCallWeather"
+}

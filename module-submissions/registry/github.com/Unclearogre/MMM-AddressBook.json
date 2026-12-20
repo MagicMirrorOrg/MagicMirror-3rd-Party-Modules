@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Display an Address Book type listing. It can be used as a simple address book or for any sort of data that can be fit into such a layout.",
+  "maintainer": "Uncle Roger",
+  "name": "MMM-AddressBook",
+  "url": "https://github.com/Unclearogre/MMM-AddressBook"
+}

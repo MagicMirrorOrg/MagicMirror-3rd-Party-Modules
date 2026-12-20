@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display the video streams of cameras connected to your Synology Disc Stations and control their positions.",
+  "maintainer": "Tom-Hirschberger",
+  "name": "MMM-SynologySurveillance",
+  "url": "https://github.com/Tom-Hirschberger/MMM-SynologySurveillance"
+}

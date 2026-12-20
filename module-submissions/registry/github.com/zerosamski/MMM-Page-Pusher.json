@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Use 2 HCSR04 sensors to enable switching between pages by making a push gesture.",
+  "maintainer": "zerosamski",
+  "name": "MMM-Page-Pusher",
+  "url": "https://github.com/zerosamski/MMM-Page-Pusher"
+}

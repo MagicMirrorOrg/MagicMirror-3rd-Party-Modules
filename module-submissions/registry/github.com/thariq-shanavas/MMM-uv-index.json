@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays UV Index from openweathermap.org OneCall API 3.0.",
+  "maintainer": "thariq-shanavas",
+  "name": "MMM-uv-index",
+  "url": "https://github.com/thariq-shanavas/MMM-uv-index"
+}

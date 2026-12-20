@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "This module integrates with Panasonic Aquarea Smart Cloud to display data from your heat pump.",
+  "maintainer": "martinburheimtingstad",
+  "name": "MMM-AquareaSmartCloud",
+  "url": "https://github.com/martinburheimtingstad/MMM-AquareaSmartCloud"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Danish public transport departures (Rejseplanen API).",
+  "maintainer": "sys64760",
+  "name": "MMM-DSBDepartures",
+  "url": "https://github.com/SyS64760/MMM-DSBDepartures"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Displays how much electricity each British nuclear station is supplying and when offline units are expected back.",
+  "maintainer": "TouaregWarrior",
+  "name": "MMM-NuclearPower",
+  "url": "https://github.com/TouaregWarrior/MMM-NuclearPower"
+}

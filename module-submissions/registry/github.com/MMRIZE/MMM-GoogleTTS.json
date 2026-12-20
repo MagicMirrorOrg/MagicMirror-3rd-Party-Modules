@@ -1,0 +1,7 @@
+{
+  "category": "Voice Control",
+  "description": "Text-to-Speech module with Google Cloud TTS API. Give a voice to your Mirror.",
+  "maintainer": "MMRIZE",
+  "name": "MMM-GoogleTTS",
+  "url": "https://github.com/MMRIZE/MMM-GoogleTTS"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display live data and statistics from your SolarEdge inverter system. PV and optional battery support.",
+  "maintainer": "st3v0rr",
+  "name": "MMM-SolarEdge",
+  "url": "https://github.com/st3v0rr/MMM-SolarEdge"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Integrate Apple AirTunes/Airplay metadata coming via shairport-sync into the MagicMirror². Does not work with video or mirroring.",
+  "maintainer": "surekap",
+  "name": "MMM-ShairportMetadata",
+  "url": "https://github.com/surekap/MMM-ShairportMetadata"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Stunning imagery and information about your universe. Choose from a host of categories. Looks amazing on your mirror!",
+  "maintainer": "Mykle1",
+  "name": "MMM-NASA",
+  "url": "https://github.com/mykle1/MMM-NASA",
+  "outdated": "Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'."
+}

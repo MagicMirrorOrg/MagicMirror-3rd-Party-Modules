@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "How to make all kinds of mixed drinks - Instructions, ingredients and images.",
+  "maintainer": "Mykle1",
+  "name": "MMM-Cocktails",
+  "url": "https://github.com/mykle1/MMM-Cocktails",
+  "outdated": "Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'."
+}

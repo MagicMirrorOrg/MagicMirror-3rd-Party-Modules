@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Face recognition and hand gestures (swipe, open hand, fist, thumbs up) with one camera – OpenCV only (YuNet, SFace, MediaPipe hand models), no dlib, no cloud, Pi or USB camera; profiles via classes or MMM-ProfileSwitcher. Modernized successor of MMM-Face-Reco-DNN.",
+  "maintainer": "Michdo93",
+  "name": "MMM-Face-Gesture",
+  "url": "https://github.com/Michdo93/MMM-Face-Gesture"
+}

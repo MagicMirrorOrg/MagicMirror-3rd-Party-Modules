@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays the Miami Metrorail times for a given train station.",
+  "maintainer": "istvanfedak",
+  "name": "mmm-miami-transit",
+  "url": "https://github.com/istvanfedak/mmm-miami-transit"
+}

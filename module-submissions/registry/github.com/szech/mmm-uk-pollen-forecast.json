@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Displays pollen forecast for your area in the UK.",
+  "maintainer": "szech",
+  "name": "mmm-uk-pollen-forecast",
+  "url": "https://github.com/szech/mmm-uk-pollen-forecast",
+  "outdated": "Abandoned. No reactions to issues for a long time. Seems not to work anymore."
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "A centralized notification inbox that normalizes, prioritizes, and displays messages from MagicMirror modules, REST webhooks, MQTT, Home Assistant, and local services.",
+  "maintainer": "bwente",
+  "name": "MMM-MessageCenter",
+  "url": "https://github.com/bwente/MMM-MessageCenter"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display tidal data in British Isles with free data from UKHO/Admiralty.",
+  "maintainer": "Captsi",
+  "name": "MMM-UKTide",
+  "url": "https://github.com/Captsi/MMM-UKTide"
+}

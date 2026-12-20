@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Monitoring [myStrom](https://mystrom.ch/) smart home devices (Switch, Bulb, PIR).",
+  "maintainer": "Bernie",
+  "name": "MMM-myStrom",
+  "url": "https://github.com/ch1ledbe/MMM-myStrom"
+}

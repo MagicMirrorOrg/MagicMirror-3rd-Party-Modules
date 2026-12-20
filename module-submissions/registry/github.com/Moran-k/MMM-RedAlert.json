@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Displays Israeli missile alerts (Tzeva Adom / צבע אדום) as a full-screen overlay using the official Pikud HaOref API. Filters by location and alert category. Auto-dismisses after 90 seconds.",
+  "maintainer": "Moran-k",
+  "name": "MMM-RedAlert",
+  "url": "https://github.com/Moran-k/MMM-RedAlert"
+}

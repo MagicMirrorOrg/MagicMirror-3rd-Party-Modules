@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Connect to a MySQL database, run a select query (one value) and display the result.",
+  "maintainer": "tabsl",
+  "name": "MMM-MysqlData",
+  "url": "https://github.com/tabsl/MMM-MySQLData"
+}

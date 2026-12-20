@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display METAR data for airports world-wide. (optionally no formatting)",
+  "maintainer": "calonmerc",
+  "name": "MMM-Metar",
+  "url": "https://github.com/calonmerc/MMM-Metar"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Air quality widget based on [IQAir API](https://www.iqair.com).",
+  "maintainer": "PavlenkoM",
+  "name": "MMM-IQAir",
+  "url": "https://github.com/PavlenkoM/MagicMirror-IQAir"
+}

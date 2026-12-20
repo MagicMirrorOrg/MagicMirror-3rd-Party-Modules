@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "The Dude from The Big Lebowski providing some laid-back commentary on the currently playing song on Spotify. Using OpenAI LLM.",
+  "maintainer": "mezderman",
+  "name": "MMM-OnSpotifyDude",
+  "url": "https://github.com/mezderman/MMM-OnSpotifyDude"
+}

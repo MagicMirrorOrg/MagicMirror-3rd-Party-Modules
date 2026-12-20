@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "A module to display, manage and edit Nextcloud calendar events.",
+  "maintainer": "ndp15",
+  "name": "MMM-Nextcloud-Calendar",
+  "url": "https://github.com/ndp15/MMM-Nextcloud-Calendar"
+}

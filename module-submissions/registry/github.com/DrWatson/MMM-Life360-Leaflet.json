@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays every member of one Life360 circle on a map, with profile avatars, names, battery percentages, charging state, admin crowns, and the age of each location report.",
+  "maintainer": "DrWatson",
+  "name": "MMM-Life360-Leaflet",
+  "url": "https://github.com/DrWatson/MMM-Life360-Leaflet"
+}

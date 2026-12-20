@@ -1,0 +1,7 @@
+{
+  "category": "Health",
+  "description": "Keep track of blood glucose levels measured with your LifeScan OneTouch Glucose Meter.",
+  "maintainer": "Canonip",
+  "name": "MMM-OneTouchReveal",
+  "url": "https://github.com/Canonip/MMM-OneTouchReveal"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Let your MagicMirror² launch a browser on top of itself. Contains control bar to return to MagicMirror².",
+  "maintainer": "Aws505",
+  "name": "MMM-LaunchBrowser",
+  "url": "https://github.com/Aws505/MMM-LaunchBrowser"
+}

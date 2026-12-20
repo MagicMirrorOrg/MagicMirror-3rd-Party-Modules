@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays data from your Hoymiles solar inverter collected by AhoiDTU.",
+  "maintainer": "pixxelfriend",
+  "name": "MMM-Dtu",
+  "url": "https://github.com/pixxelfriend/MMM-Dtu"
+}

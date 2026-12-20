@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "A fork of the default MagicMirror² calendar module that displays multiple calendars in a weekly table view. Designed for family planning with 2–4 calendars side by side for a quick shared overview.",
+  "maintainer": "pixxelfriend",
+  "name": "MMM-FamilyWeekCalendar",
+  "url": "https://github.com/pixxelfriend/MMM-FamilyWeekCalendar"
+}

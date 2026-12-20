@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display data from Growatt Inveter. Support multiple Growatt Inverter types.",
+  "maintainer": "mumblebaj",
+  "name": "MMM-Growatt",
+  "url": "https://github.com/mumblebaj/MMM-Growatt"
+}

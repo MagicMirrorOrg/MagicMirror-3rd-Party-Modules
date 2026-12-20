@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "A module  that shows profile picture (optional), name (optional) and shows extream weather warnings from metalerts 2.0 (Yr.no.).",
+  "maintainer": "Kurtern84",
+  "name": "MMM-ProfileAndWeatherAlerts",
+  "url": "https://github.com/kurtern84/MMM-ProfileAndWeatherAlerts"
+}

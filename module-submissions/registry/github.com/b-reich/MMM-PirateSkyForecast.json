@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "A weather module that displays current, hourly and daily forecast information using data from the pirateweather API.",
+  "maintainer": "b-reich",
+  "name": "MMM-PirateSkyForecast",
+  "url": "https://github.com/b-reich/MMM-PirateSkyForecast"
+}

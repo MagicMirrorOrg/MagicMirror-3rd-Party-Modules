@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays forecast for today and 3 days with added severe weather warnings.",
+  "maintainer": "syntosys-101",
+  "name": "MMM-SevereWeatherAlerts",
+  "url": "https://github.com/syntosys-101/MMM-SevereWeatherAlerts"
+}

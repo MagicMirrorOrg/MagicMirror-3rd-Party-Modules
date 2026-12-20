@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Read data from and allow control of a Pentair IntelliCenter pool system.",
+  "maintainer": "Parnic",
+  "name": "MMM-IntelliCenter",
+  "url": "https://github.com/parnic/MMM-IntelliCenter"
+}

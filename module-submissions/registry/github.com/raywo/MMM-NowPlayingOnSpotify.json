@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display the song you are currently listening to on Spotify.",
+  "maintainer": "raywo",
+  "name": "MMM-NowPlayingOnSpotify",
+  "url": "https://github.com/raywo/MMM-NowPlayingOnSpotify"
+}

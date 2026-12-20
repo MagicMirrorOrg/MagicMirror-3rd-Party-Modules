@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display data from Shelly EM sensor.",
+  "maintainer": "mgarrix",
+  "name": "MMM-ShellyEMMeter",
+  "url": "https://github.com/mgarrix/MMM-ShellyEMMeter"
+}

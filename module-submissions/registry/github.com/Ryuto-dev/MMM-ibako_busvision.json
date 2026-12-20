@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Shows upcoming bus departures for selected stops in the Mito area of Japan from the Ibaraki Kotsu Bus-Vision service.",
+  "maintainer": "Ryuto-dev",
+  "name": "MMM-ibako_busvision",
+  "url": "https://github.com/Ryuto-dev/MMM-ibako_busvision"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display Finnish electricity prices from Nord Pool.",
+  "maintainer": "jannekalliola",
+  "name": "MMM-FiElectricityPrice",
+  "url": "https://github.com/jannekalliola/MMM-FiElectricityPrice",
+  "outdated": "Deprecated. Repo has been archived at 2024-10-30. Use [MMM-EUElectricityPrice](https://github.com/late4marshmellow/MMM-EUElectricityPrice)  instead."
+}

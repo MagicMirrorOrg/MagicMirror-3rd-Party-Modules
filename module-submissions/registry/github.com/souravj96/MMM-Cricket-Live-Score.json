@@ -1,0 +1,7 @@
+{
+  "category": "Sports",
+  "description": "Display live cricket scores with team logos in a beautiful scoreboard format using Cricbuzz RapidAPI.",
+  "maintainer": "souravj96",
+  "name": "MMM-Cricket-Live-Score",
+  "url": "https://github.com/souravj96/MMM-Cricket-Live-Score"
+}

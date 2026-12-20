@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows values and warnings from HomeMatic smart home components and system variables as text and/or icons. Highly flexible and customizable design.",
+  "maintainer": "Sickboy78",
+  "name": "MMM-Homematic",
+  "url": "https://github.com/Sickboy78/MMM-Homematic"
+}

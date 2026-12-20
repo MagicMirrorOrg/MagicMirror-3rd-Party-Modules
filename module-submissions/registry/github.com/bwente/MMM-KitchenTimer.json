@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "A responsive, touch-friendly countdown timer with quick presets, pause/resume controls, reliable background timing, and a notification API.",
+  "maintainer": "bwente",
+  "name": "MMM-KitchenTimer",
+  "url": "https://github.com/bwente/MMM-KitchenTimer"
+}

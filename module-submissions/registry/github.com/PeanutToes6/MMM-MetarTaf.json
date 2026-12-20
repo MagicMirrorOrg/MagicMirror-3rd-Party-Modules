@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays decoded METAR observations and optional TAF forecasts for any airport with an ICAO code, with wind direction arrows and runway diagrams. No API key required. AI-assisted (written with Claude).",
+  "maintainer": "PeanutToes6",
+  "name": "MMM-MetarTaf",
+  "url": "https://github.com/PeanutToes6/MMM-MetarTaf"
+}

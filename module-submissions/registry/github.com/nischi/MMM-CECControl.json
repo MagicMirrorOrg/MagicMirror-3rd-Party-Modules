@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Send Notification to this module to turn TV over HDMI on or off.",
+  "maintainer": "Nischi",
+  "name": "MMM-CECControl",
+  "url": "https://github.com/nischi/MMM-CECControl"
+}

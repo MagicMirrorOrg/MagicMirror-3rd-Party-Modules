@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays upcoming SNCF departures and arrivals for a station. No API token required — scrapes ter.sncf.com via FlareSolverr.",
+  "maintainer": "Kamasoutra",
+  "name": "MMM-SNCF-Station-Board",
+  "url": "https://github.com/Kamasoutra/MMM-SNCF-Station-Board"
+}

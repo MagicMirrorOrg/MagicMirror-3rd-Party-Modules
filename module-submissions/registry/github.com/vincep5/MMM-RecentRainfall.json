@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display recent US rainfall with a small map of your state.",
+  "maintainer": "vincep5",
+  "name": "MMM-RecentRainfall",
+  "url": "https://github.com/vincep5/MMM-RecentRainfall"
+}

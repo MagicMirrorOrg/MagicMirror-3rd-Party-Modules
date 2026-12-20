@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Automatically discovers your Sonos groups and shows rich now-playing cards with album art, grouping, and layout controls.",
+  "maintainer": "matskkolstad",
+  "name": "MMM-Sonos",
+  "url": "https://github.com/matskkolstad/MMM-Sonos"
+}

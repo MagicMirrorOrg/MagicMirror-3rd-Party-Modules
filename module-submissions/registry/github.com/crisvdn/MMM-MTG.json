@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Fetches a random MTG card on a configured interval and displays this.",
+  "maintainer": "crisvdn",
+  "name": "MMM-MTG",
+  "url": "https://github.com/crisvdn/MMM-MTG"
+}

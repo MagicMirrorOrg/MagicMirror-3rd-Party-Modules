@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display live Valheim dedicated server status via A2S query — online/offline, player count, and world name. No external APIs, no npm install required.",
+  "maintainer": "Gregoid88",
+  "name": "MMM-ValheimServer",
+  "url": "https://github.com/Gregoid88/MMM-ValheimServer"
+}

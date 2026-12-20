@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Shows the text based weather alerts from the Norwegian Meteorological Institute (the Yr weather providers). Norwegian language only.",
+  "maintainer": "mabahj",
+  "name": "MMM-Farevarsel",
+  "url": "https://github.com/mabahj/MMM-Farevarsel"
+}

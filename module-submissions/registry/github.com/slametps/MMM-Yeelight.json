@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display the status of Yeelight bulbs in your local network.",
+  "maintainer": "Slamet PS",
+  "name": "MMM-Yeelight",
+  "url": "https://github.com/slametps/MMM-Yeelight"
+}

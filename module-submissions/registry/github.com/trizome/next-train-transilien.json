@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Next trains / RER transilien (SNCF) Ile-de-France from a station.",
+  "maintainer": "trizome",
+  "name": "next-train-transilien",
+  "url": "https://github.com/trizome/next-train-transilien"
+}

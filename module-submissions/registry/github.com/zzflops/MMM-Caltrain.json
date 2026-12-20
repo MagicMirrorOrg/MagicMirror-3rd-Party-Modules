@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display departure times or estimated time to departure for the selected Caltrain station.",
+  "maintainer": "zzflops",
+  "name": "MMM-Caltrain",
+  "url": "https://github.com/zzflops/MMM-Caltrain"
+}

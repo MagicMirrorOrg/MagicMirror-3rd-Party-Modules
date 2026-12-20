@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Turn your MagicMirror² into a MQTT device with Home Assistant autodiscovery.",
+  "maintainer": "ambarusa",
+  "name": "MMM-HomeAssistant",
+  "url": "https://github.com/ambarusa/MMM-HomeAssistant"
+}

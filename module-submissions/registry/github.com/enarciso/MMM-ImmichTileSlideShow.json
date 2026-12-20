@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Fullscreen, tile‑based [Immich](https://immich.app/) slideshow (mosaic) with internal proxy, captions, featured center tiles, and periodic reshuffle.",
+  "maintainer": "enarciso",
+  "name": "MMM-ImmichTileSlideShow",
+  "url": "https://github.com/enarciso/MMM-ImmichTileSlideShow"
+}

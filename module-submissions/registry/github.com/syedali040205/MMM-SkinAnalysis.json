@@ -1,0 +1,7 @@
+{
+  "category": "Health",
+  "description": "Performs skin analysis and detects skin defects like acne, pimples, and dark circles, then suggests relevant products and natural remedies.",
+  "maintainer": "Saniya Afzali",
+  "name": "MMM-SkinAnalysis",
+  "url": "https://github.com/syedali040205/MMM-SkinAnalysis"
+}

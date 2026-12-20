@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "This module pulls data (lock and door status) from August Locks connected to the configured account using august-connect.",
+  "maintainer": "relm923",
+  "name": "MMM-August-Lock",
+  "url": "https://github.com/relm923/MMM-August-Lock"
+}

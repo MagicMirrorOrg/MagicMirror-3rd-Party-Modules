@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Live covid19 numbers provided via <https://covid19api.com/>.",
+  "maintainer": "0m4r",
+  "name": "MMM-covid19",
+  "url": "https://github.com/0m4r/MMM-covid19",
+  "outdated": "Deprecated. API no longer works."
+}

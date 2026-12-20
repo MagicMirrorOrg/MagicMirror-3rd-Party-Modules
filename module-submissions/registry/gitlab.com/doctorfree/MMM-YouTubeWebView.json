@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Embed YouTube videos and playlists using the Electron webview tag rather than an iframe. May assist access to YouTube videos blocked in an iframe.",
+  "maintainer": "doctorfree",
+  "name": "MMM-YouTubeWebView",
+  "url": "https://gitlab.com/doctorfree/MMM-YouTubeWebView"
+}

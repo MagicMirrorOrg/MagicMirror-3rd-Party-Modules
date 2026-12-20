@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Calls configurable scripts periodically and send the output as notification(s).",
+  "maintainer": "Tom-Hirschberger",
+  "name": "MMM-CommandToNotification",
+  "url": "https://github.com/Tom-Hirschberger/MMM-CommandToNotification"
+}

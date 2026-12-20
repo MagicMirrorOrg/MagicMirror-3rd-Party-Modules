@@ -1,0 +1,7 @@
+{
+  "category": "Religion",
+  "description": "Display the verse of the day from <www.biblegateway.com>.",
+  "maintainer": "Arthur Garza",
+  "name": "MMM-DailyBibleVerse",
+  "url": "https://github.com/arthurgarzajr/MMM-DailyBibleVerse"
+}

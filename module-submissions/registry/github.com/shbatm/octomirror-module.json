@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "View & Control an OctoPrint 3d Printer Server Instance.",
+  "maintainer": "shbatm",
+  "name": "octomirror-module",
+  "url": "https://github.com/shbatm/octomirror-module"
+}

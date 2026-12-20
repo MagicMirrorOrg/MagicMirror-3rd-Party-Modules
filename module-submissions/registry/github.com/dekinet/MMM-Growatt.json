@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Simple display for data from a Growatt solar panel inverter.",
+  "maintainer": "dekinet",
+  "name": "MMM-Growatt",
+  "url": "https://github.com/dekinet/MMM-Growatt"
+}

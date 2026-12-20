@@ -1,0 +1,7 @@
+{
+  "category": "Religion",
+  "description": "Display the **dutch** verse of the day from <www.dagelijkswoord.nl>.",
+  "maintainer": "Wim Timmer",
+  "name": "MMM-DagelijksWoord",
+  "url": "https://github.com/wctimmer/MMM-DagelijksWoord"
+}

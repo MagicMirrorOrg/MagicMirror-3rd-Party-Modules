@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display the next departures for your favorite (train) connection in Switzerland (SBB).",
+  "maintainer": "nixnuex",
+  "name": "MMM-SwissCommute",
+  "url": "https://github.com/nixnuex/MMM-SwissCommute"
+}

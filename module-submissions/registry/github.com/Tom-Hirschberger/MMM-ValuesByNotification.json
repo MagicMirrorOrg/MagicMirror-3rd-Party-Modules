@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display the values of messages of notifications. Titles, icons, reformatting and parsing are supported.",
+  "maintainer": "Tom-Hirschberger",
+  "name": "MMM-ValuesByNotification",
+  "url": "https://github.com/Tom-Hirschberger/MMM-ValuesByNotification"
+}

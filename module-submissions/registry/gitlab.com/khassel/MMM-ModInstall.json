@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Simplifies module installation in MagicMirror.",
+  "maintainer": "karsten13",
+  "name": "MMM-ModInstall",
+  "url": "https://gitlab.com/khassel/MMM-ModInstall"
+}

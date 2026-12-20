@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows repository statistics for DockerHub, GitHub and GitLab.",
+  "maintainer": "karsten13",
+  "name": "MMM-RepoStats",
+  "url": "https://gitlab.com/khassel/MMM-RepoStats"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Time to the next buses, metros, rers & tramways for Paris Network (RATP), along with: the traffic status for selected lines, the risk of rain in the next hour, autolib and velib stations status.",
+  "maintainer": "da4throux",
+  "name": "MMM-Paris-RATP-PG",
+  "url": "https://github.com/da4throux/MMM-Paris-RATP-PG"
+}

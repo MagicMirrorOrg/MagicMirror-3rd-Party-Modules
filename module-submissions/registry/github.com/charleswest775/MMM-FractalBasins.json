@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "A pendulum over three magnets: each pixel coloured by the magnet it ends over, then a zoom into the fractal boundary between them.",
+  "maintainer": "Charles West",
+  "name": "MMM-FractalBasins",
+  "url": "https://github.com/charleswest775/MMM-FractalBasins"
+}

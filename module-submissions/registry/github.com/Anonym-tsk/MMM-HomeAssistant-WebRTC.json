@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays IP camera RTSP stream in real time using WebRTC technology. Depends on HomeAssistant [WebRTC Camera](https://github.com/AlexxIT/WebRTC) component.",
+  "maintainer": "Anonym-tsk",
+  "name": "MMM-HomeAssistant-WebRTC",
+  "url": "https://github.com/Anonym-tsk/MMM-HomeAssistant-WebRTC"
+}

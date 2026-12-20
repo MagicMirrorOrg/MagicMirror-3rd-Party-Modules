@@ -1,0 +1,7 @@
+{
+  "category": "Finance",
+  "description": "Display stocks and currency pairs with line charts in three layouts (rows, tiles, featured). Exchange rates from the European Central Bank need no key; stocks use your own free Tiingo or Alpha Vantage key.",
+  "maintainer": "KristijanS99",
+  "name": "MMM-Markets",
+  "url": "https://github.com/KristijanS99/MMM-Markets"
+}

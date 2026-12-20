@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Shows information on trains departuring a configurable Dutch trainstation.",
+  "maintainer": "qistoph",
+  "name": "MMM-nstreinen",
+  "url": "https://github.com/qistoph/MMM-nstreinen"
+}

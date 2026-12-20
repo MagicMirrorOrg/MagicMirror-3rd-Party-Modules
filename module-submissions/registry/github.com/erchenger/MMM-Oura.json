@@ -1,0 +1,7 @@
+{
+  "category": "Health",
+  "description": "Allows you to see last night's sleep data from your Oura sleep tracker. WIP.",
+  "maintainer": "erchenger",
+  "name": "MMM-Oura",
+  "url": "https://github.com/erchenger/MMM-Oura"
+}

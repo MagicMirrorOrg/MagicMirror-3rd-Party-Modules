@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays temperature readings from multiple rooms in a radar chart. Integrates with Home Assistant to show real-time temperature data.",
+  "maintainer": "sanghviharshit",
+  "name": "MMM-TemperatureRadar",
+  "url": "https://github.com/sanghviharshit/MMM-TemperatureRadar"
+}

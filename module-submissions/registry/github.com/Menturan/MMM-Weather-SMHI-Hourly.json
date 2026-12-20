@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays weather from Swedish SMHI hourly.",
+  "maintainer": "Menturan",
+  "name": "MMM-Weather-SMHI-Hourly",
+  "url": "https://github.com/Menturan/MMM-Weather-SMHI-Hourly"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Know when the International Space Station is visible from your location. Can be seen with the naked eye.",
+  "maintainer": "Mykle1",
+  "name": "MMM-ISS",
+  "url": "https://github.com/mykle1/MMM-ISS",
+  "outdated": "Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'."
+}

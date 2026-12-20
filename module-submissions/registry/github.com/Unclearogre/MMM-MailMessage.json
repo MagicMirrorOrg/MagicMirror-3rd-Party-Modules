@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Send messages to be displayed on your MagicMirror via e-mail.",
+  "maintainer": "Uncle Roger",
+  "name": "MMM-MailMessage",
+  "url": "https://github.com/Unclearogre/MMM-MailMessage"
+}

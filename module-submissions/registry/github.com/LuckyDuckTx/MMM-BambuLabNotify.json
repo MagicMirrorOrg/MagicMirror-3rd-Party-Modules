@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Provides real-time notifications and status updates from your Bambu Lab printer.",
+  "maintainer": "LuckyDuckTx",
+  "name": "MMM-BambuLabNotify",
+  "url": "https://github.com/LuckyDuckTx/MMM-BambuLabNotify"
+}

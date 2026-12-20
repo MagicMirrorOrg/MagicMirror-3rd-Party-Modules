@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display public transport information for Oslo and Akershus in Norway.",
+  "maintainer": "CatoAntonsen",
+  "name": "MMM-Ruter",
+  "url": "https://github.com/CatoAntonsen/MMM-Ruter",
+  "outdated": "Abandoned. Repo has been archived at 2019-03-14. See [MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) instead."
+}

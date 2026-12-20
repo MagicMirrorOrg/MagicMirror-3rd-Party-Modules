@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display the temperature and humidity of the I2C-based HDC1080-sensor.",
+  "maintainer": "MichiMich",
+  "name": "MMM-HDC1080",
+  "url": "https://github.com/MichiMich/MMM-HDC1080"
+}

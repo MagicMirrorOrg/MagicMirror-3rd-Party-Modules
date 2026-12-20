@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Triggers any specified rpi pins with different trigger notifications. All messages will be registered with the MMM-Remote Module automatically. It can also play sounds using MMM-Sounds module when a pin is toggled.",
+  "maintainer": "PtrBld",
+  "name": "MMM-Pins",
+  "url": "https://github.com/ptrbld/mmm-pins"
+}

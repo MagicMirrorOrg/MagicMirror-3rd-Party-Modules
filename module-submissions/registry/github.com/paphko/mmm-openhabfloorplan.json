@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show lights and window states on a floorplan of an openhab server.",
+  "maintainer": "paphko",
+  "name": "MMM-openhabfloorplan",
+  "url": "https://github.com/paphko/mmm-openhabfloorplan"
+}

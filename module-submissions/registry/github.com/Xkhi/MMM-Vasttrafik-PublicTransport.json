@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg. This version is updated to support multi-filtering and Vasttrafik's API version 4.",
+  "maintainer": "Xkhi",
+  "name": "MMM-Vasttrafik-PublicTransport",
+  "url": "https://github.com/Xkhi/MMM-Vasttrafik-PublicTransport"
+}

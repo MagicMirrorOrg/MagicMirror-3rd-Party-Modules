@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Integrates the official Raspberry Pi Sense HAT: shows temperature, humidity, pressure, optional orientation, and can control the 8×8 LED matrix (status colors or scrolling text).",
+  "maintainer": "GEmanuel2558",
+  "name": "MMM-SenseHat",
+  "url": "https://github.com/GEmanuel2558/MMM-SenseHat"
+}

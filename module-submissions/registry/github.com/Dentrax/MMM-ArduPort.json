@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "This module provides Arduino serial communication support with Raspberry PI. Arduino sends the sensor's data value to the module using Python. Your next favorite Plug&Play utility module.",
+  "maintainer": "Dentrax",
+  "name": "MMM-ArduPort",
+  "url": "https://github.com/Dentrax/MMM-ArduPort"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "A rotation of astronauts that are currently in space and the spacecraft they are on.",
+  "maintainer": "Mykle1",
+  "name": "MMM-Astronauts",
+  "url": "https://github.com/mykle1/MMM-Astronauts",
+  "outdated": "Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'."
+}

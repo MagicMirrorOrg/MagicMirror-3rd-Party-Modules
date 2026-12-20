@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Graph daily low and high tide predictions for a given NOAA tide station, and measured data as it is reported. Data is pulled from [NOAA-tidesandcurrents](https://tidesandcurrents.noaa.gov/map/index.html). Data is a free service - no API key.",
+  "maintainer": "crice009",
+  "name": "MMM-NOAATides",
+  "url": "https://github.com/crice009/MMM-NOAATides"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Turns on or off a device connected to GPIO (in my case, an LCD screen) based on the input of a PIR device. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).",
+  "maintainer": "Txukie",
+  "name": "MMM-LCDControl",
+  "url": "https://github.com/Txukie/MMM-LCDControl"
+}

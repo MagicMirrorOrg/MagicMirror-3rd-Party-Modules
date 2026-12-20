@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "A heavily configurable module to display different animations based on current weather and show customized event effects.",
+  "maintainer": "scottcl88",
+  "name": "MMM-DynamicWeather",
+  "url": "https://github.com/scottcl88/MMM-DynamicWeather"
+}

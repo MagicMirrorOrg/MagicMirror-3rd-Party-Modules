@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays live data, battery status and cumulative daily values for Solarwatt PV systems.",
+  "maintainer": "wiiare",
+  "name": "MMM-Solarwatt",
+  "url": "https://github.com/wiiare/MMM-Solarwatt"
+}

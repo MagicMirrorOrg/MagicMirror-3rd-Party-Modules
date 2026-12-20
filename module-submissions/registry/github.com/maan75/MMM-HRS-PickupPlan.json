@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display upcoming pickup dates for garbage in the Norwegian municipalities of Harstad, Narvik, Evenes, Gratangen, Ibestad, Kvæfjord, Lavangen and Tjeldsund.",
+  "maintainer": "Martin Andreassen",
+  "name": "MMM-HRS-PickupPlan",
+  "url": "https://github.com/maan75/MMM-HRS-PickupPlan"
+}

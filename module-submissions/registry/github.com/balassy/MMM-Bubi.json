@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi).",
+  "maintainer": "balassy",
+  "name": "MMM-Bubi",
+  "url": "https://github.com/balassy/MMM-Bubi"
+}

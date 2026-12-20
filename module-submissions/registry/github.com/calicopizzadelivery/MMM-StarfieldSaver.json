@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Idle-triggered screensaver with a Windows-3D-Starfield-style animation and a drifting digital clock, to reduce burn-in on always-on displays. Dismisses on any touch/mouse/keyboard activity.",
+  "maintainer": "calicopizzadelivery",
+  "name": "MMM-StarfieldSaver",
+  "url": "https://github.com/calicopizzadelivery/MMM-StarfieldSaver"
+}

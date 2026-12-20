@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Custom element `mm-time` launcher.",
+  "maintainer": "MMRIZE",
+  "name": "MMM-CustomElementTime",
+  "url": "https://github.com/MMRIZE/MMM-CustomElementTime"
+}

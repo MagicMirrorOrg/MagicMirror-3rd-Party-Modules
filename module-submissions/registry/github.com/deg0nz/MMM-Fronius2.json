@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays data from a Fronius Solar Inverter, supports auto-off inverters and can be used as a data source for [MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor).",
+  "maintainer": "deg0nz",
+  "name": "MMM-Fronius2",
+  "url": "https://github.com/deg0nz/MMM-Fronius2"
+}

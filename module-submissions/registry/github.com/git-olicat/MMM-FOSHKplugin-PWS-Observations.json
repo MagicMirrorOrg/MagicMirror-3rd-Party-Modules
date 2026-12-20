@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display local current weather data from your PWS via [FOSHKplugin](https://foshkplugin.phantasoft.de/generic) (Ecowitt, Wunderground).",
+  "maintainer": "olicat",
+  "name": "MMM-FOSHKplugin-PWS-Observations",
+  "url": "https://github.com/git-olicat/MMM-FOSHKplugin-PWS-Observations"
+}

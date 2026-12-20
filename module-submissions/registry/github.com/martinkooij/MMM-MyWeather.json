@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Weather module based on the Weatherbit API.",
+  "maintainer": "Martin Kooij",
+  "name": "MMM-MyWeather",
+  "url": "https://github.com/martinkooij/MMM-MyWeather"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Fronius Solar Module. Display data from a Fronius Solar Inverter.",
+  "maintainer": "peteyjaym",
+  "name": "MMM-fronius",
+  "url": "https://github.com/peteyjaym/MMM-fronius"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display data from Anker Solix Powerbank 3 battery and Anker Solix Smart Meter.",
+  "maintainer": "utzl",
+  "name": "MMM-AnkerSolixMQTT",
+  "url": "https://github.com/utzl/MMM-AnkerSolixMQTT"
+}

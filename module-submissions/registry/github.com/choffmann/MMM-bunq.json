@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display your bunq account balance.",
+  "maintainer": "choffmann",
+  "name": "MMM-bunq",
+  "url": "https://github.com/choffmann/MMM-bunq",
+  "outdated": "Abandoned. No reaction to PRs since years."
+}

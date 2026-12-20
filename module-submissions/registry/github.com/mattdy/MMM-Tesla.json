@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display Tesla data from either [TeslaFi](https://teslafi.com) or [Tessie](https://www.tessie.com).",
+  "maintainer": "mattdy",
+  "name": "MMM-Tesla",
+  "url": "https://github.com/mattdy/MMM-Tesla"
+}

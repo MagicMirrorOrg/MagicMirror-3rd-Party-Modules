@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display weather data from WetterOnline.",
+  "maintainer": "bogenpirat",
+  "name": "MMM-WetterOnline",
+  "url": "https://github.com/bogenpirat/MMM-WetterOnline"
+}

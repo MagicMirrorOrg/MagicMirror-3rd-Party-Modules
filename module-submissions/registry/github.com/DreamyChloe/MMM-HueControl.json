@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Control other MagicMirror modules using Philips Hue v2 API.",
+  "maintainer": "DreamyChloe",
+  "name": "MMM-HueControl",
+  "url": "https://github.com/DreamyChloe/MMM-HueControl"
+}

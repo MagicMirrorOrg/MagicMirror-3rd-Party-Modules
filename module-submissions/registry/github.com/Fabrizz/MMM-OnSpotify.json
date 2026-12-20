@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Highly customizable module that displays what you are listening to in Spotify. Works with [MMM-LiveLyrics](https://github.com/Fabrizz/MMM-LiveLyrics) and allows theming other modules!",
+  "maintainer": "Fabrizz",
+  "name": "MMM-OnSpotify",
+  "url": "https://github.com/Fabrizz/MMM-OnSpotify"
+}

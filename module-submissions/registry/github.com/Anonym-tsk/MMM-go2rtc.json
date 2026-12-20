@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Viewing IP cameras RTSP stream in real time using WebRTC technology. Depends on go2rtc installed.",
+  "maintainer": "Anonym-tsk",
+  "name": "MMM-go2rtc",
+  "url": "https://github.com/Anonym-tsk/MMM-go2rtc"
+}

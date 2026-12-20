@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays temperature/humidity readings from DHT22 sensor.",
+  "maintainer": "J0n4e",
+  "name": "MMM-DHT22",
+  "url": "https://github.com/J0n4e/MMM-DHT22"
+}

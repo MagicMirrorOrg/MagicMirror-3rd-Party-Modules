@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display data from your FreeBox v6 server (Revolution) from the french ISP free.",
+  "maintainer": "tataille",
+  "name": "MMM-FreeBox-Monitor",
+  "url": "https://github.com/tataille/MMM-FreeBox-Monitor"
+}

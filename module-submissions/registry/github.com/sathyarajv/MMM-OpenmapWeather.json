@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display current weather as image based on the Openmap Weather API data with different formatting.",
+  "maintainer": "SathyarajV",
+  "name": "MMM-OpenmapWeather",
+  "url": "https://github.com/sathyarajv/MMM-OpenmapWeather"
+}

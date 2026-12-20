@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Raspberry Pi SenseHat Module. Show sensors values, display pixelart and more.",
+  "maintainer": "framboise-pi",
+  "name": "MMM-MySenseHat",
+  "url": "https://github.com/framboise-pi/MMM-MySenseHat",
+  "outdated": "Abandoned. Seems not to work anymore. No reactions to issues and PRs since years."
+}

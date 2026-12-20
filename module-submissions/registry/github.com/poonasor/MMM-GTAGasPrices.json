@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays current and forecasted gas prices for the Greater Toronto Area (GTA) from CityNews.",
+  "maintainer": "poonasor",
+  "name": "MMM-GTAGasPrices",
+  "url": "https://github.com/poonasor/MMM-GTAGasPrices"
+}

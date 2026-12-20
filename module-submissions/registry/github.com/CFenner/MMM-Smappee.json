@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Integrate [Smappee](https://www.smappee.com)s smart home energy consumption monitor.",
+  "maintainer": "CFenner",
+  "name": "MMM-Smappee",
+  "url": "https://github.com/CFenner/MMM-Smappee"
+}

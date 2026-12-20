@@ -1,0 +1,7 @@
+{
+  "category": "Productivity",
+  "description": "Track family chores with personal tasks, rotating daily assignments that cycle through family members on completion, configurable family-wide summary and per-person views, interactive on-mirror checkboxes, and a web-based admin panel with activity history and optional PIN protection.",
+  "maintainer": "jonyo",
+  "name": "MMM-FamilyChores",
+  "url": "https://github.com/jonyo/MMM-FamilyChores"
+}

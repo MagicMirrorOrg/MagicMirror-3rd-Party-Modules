@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays your Custom Garbage Calendar based on a CSV file or ICAL link.",
+  "maintainer": "HTilburgs",
+  "name": "MMM-MyGarbage",
+  "url": "https://github.com/htilburgs/MMM-MyGarbage"
+}

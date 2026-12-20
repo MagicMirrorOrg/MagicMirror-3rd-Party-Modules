@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "A weather module that displays current, hourly and daily forecast information using data from the Dark Sky API.",
+  "maintainer": "jclarke0000",
+  "name": "MMM-DarkSkyForecast",
+  "url": "https://github.com/jclarke0000/MMM-DarkSkyForecast",
+  "outdated": "Deprecated. DarkSky API no longer works since 2023-03-31."
+}

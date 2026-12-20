@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display users currently connected on the mumble server (murmur).",
+  "maintainer": "TPWSOS",
+  "name": "MMM-mumble",
+  "url": "https://github.com/ThePirateWhoSmellsOfSunflowers/MMM-mumble"
+}

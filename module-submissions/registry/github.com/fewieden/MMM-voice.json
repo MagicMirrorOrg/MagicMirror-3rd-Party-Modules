@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Offline Voice Recognition Module, with ability to control other modules, based on pocketsphinx.",
+  "maintainer": "fewieden",
+  "name": "MMM-voice",
+  "url": "https://github.com/fewieden/MMM-voice",
+  "outdated": "Abandoned. No reactions to issues since years. Seems not to work anymore."
+}

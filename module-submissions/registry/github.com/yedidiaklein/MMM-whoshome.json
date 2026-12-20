@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Get info about who is home, based on ping to cell phone. Like Mrs. Weasley clock.",
+  "maintainer": "YedidiaKlein",
+  "name": "MMM-Whoshome",
+  "url": "https://github.com/yedidiaklein/MMM-whoshome"
+}

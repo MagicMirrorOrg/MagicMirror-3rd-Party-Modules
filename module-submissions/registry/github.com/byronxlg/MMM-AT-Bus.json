@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays arrival time in minutes or scheduled arrival for a selected bus or stop in Auckland, NZ.",
+  "maintainer": "byronxlg",
+  "name": "MMM-AT-Bus",
+  "url": "https://github.com/byronxlg/MMM-AT-Bus"
+}

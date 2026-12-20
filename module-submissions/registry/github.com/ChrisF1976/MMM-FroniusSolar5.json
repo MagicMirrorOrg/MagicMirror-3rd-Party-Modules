@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Similar to #2 but can monitor and visualize solar energy data from multiple Fronius inverters simultaneously.",
+  "maintainer": "ChrisF1976",
+  "name": "MMM-FroniusSolar5",
+  "url": "https://github.com/ChrisF1976/MMM-FroniusSolar5"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Lightweight tide-charts based on NOAA data. Shows recent observations, astronomical forecasts, and potential surge-based predictions.",
+  "maintainer": "zchadick",
+  "name": "MMM-TideChartSVG",
+  "url": "https://github.com/zchadick/MMM-TideChartSVG"
+}

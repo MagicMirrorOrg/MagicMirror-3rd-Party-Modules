@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Show the lyrics of your current Spotify track. Connects to [MMM-OnSpotify](https://github.com/Fabrizz/MMM-OnSpotify), customizable everything!",
+  "maintainer": "Fabrizz",
+  "name": "MMM-LiveLyrics",
+  "url": "https://github.com/Fabrizz/MMM-LiveLyrics"
+}

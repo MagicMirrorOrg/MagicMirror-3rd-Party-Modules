@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Show the previous and upcoming launches of any rocket, bases on SpaceLaunchNow API.",
+  "maintainer": "koxm",
+  "name": "MMM-SpaceLaunchNow",
+  "url": "https://github.com/koxm/MMM-SpaceLaunchNow",
+  "outdated": "Deprecated. Doesn't work anymore. Successor is [MMM-TheSpaceDevs](https://github.com/AlexMNet/MMM-TheSpaceDevs)."
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Fetching REST data and display them on the mirror.",
+  "maintainer": "dathbe",
+  "name": "MMM-Rest",
+  "url": "https://github.com/dathbe/MMM-Rest"
+}

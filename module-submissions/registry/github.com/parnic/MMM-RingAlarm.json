@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display status and allow arming/disarming of a Ring alarm system.",
+  "maintainer": "Parnic",
+  "name": "MMM-RingAlarm",
+  "url": "https://github.com/parnic/MMM-RingAlarm"
+}

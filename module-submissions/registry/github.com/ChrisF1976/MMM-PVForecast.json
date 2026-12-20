@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays PV forecasts, actual production, battery state and forecast comparison using Solcast, Forecast.Solar and Fronius GEN24 data.",
+  "maintainer": "ChrisF1976",
+  "name": "MMM-PVForecast",
+  "url": "https://github.com/ChrisF1976/MMM-PVForecast"
+}

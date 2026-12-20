@@ -1,0 +1,7 @@
+{
+  "category": "Productivity",
+  "description": "Shows what's due today in your [Chores Machine](https://choresmachine.com) lists, with whose turn it is, and stays quiet when nothing is. Needs Chores Machine Pro.",
+  "maintainer": "Jhonte",
+  "name": "MMM-ChoresMachine",
+  "url": "https://github.com/Jhonte/MMM-ChoresMachine"
+}

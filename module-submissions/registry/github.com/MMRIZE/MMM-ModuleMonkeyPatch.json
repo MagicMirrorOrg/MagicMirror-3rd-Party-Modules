@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "On running-time monkey patch for other module.",
+  "maintainer": "MMRIZE",
+  "name": "MMM-ModuleMonkeyPatch",
+  "url": "https://github.com/MMRIZE/MMM-ModuleMonkeyPatch"
+}

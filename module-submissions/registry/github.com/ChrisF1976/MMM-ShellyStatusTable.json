@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays switch status and power consumption of Shelly devices via the Shelly Cloud API. Should be independent from the used devices.",
+  "maintainer": "ChrisF1976",
+  "name": "MMM-ShellyStatusTable",
+  "url": "https://github.com/ChrisF1976/MMM-ShellyStatusTable"
+}

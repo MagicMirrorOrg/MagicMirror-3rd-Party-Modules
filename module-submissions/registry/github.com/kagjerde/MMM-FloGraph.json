@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays tide graph for Norway.",
+  "maintainer": "KAG",
+  "name": "MMM-FloGraph",
+  "url": "https://github.com/kagjerde/MMM-FloGraph"
+}

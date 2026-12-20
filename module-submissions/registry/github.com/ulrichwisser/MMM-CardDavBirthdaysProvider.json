@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Birthday calendar from your CardDav contacts.",
+  "maintainer": "Ulrich Wisser",
+  "name": "MMM-CardDavBirthdaysProvider",
+  "url": "https://github.com/ulrichwisser/MMM-CardDavBirthdaysProvider"
+}

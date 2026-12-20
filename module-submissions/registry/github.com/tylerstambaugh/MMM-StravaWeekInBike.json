@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Simple display of basic ride stats from [Strava](https://www.strava.com) for a rolling window of time.",
+  "maintainer": "tylerstambaugh",
+  "name": "MMM-StravaWeekInBike",
+  "url": "https://github.com/tylerstambaugh/MMM-StravaWeekInBike"
+}

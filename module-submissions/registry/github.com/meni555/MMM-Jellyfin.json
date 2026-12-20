@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Shows the latest movies and series of a Jellyfin server.",
+  "maintainer": "meni555",
+  "name": "MMM-Jellyfin",
+  "url": "https://github.com/meni555/MMM-Jellyfin"
+}

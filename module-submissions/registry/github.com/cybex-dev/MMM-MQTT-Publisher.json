@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Publishe notifications with any payload (messages, values, etc) sent via received by `sendNotification()` method to specified topics on MQTT Broker(s).",
+  "maintainer": "cybex-dev",
+  "name": "MMM-MQTT-Publisher",
+  "url": "https://github.com/cybex-dev/MMM-MQTT-Publisher"
+}

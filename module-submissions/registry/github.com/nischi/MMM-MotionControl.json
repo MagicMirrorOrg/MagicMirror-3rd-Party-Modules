@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Control HDMI TV if some movement are detected from 3rd Party modules.",
+  "maintainer": "Nischi",
+  "name": "MMM-MotionControl",
+  "url": "https://github.com/nischi/MMM-MotionControl"
+}

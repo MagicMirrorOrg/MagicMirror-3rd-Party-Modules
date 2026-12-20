@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays next refuse and recycling collections for West Berkshire (UK) houses based on Unique Property Reference Number.",
+  "maintainer": "hdurdle",
+  "name": "MMM-WestBerksBinDay",
+  "url": "https://github.com/hdurdle/MMM-WestBerksBinDay"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Weather forecast with rain & temp graphs. Lots of options to turn on & off. Data from OpenWeatherMap API.",
+  "maintainer": "FlatPepsi",
+  "name": "MMM-WeatherGraph",
+  "url": "https://github.com/FlatPepsi17/MMM-WeatherGraph"
+}

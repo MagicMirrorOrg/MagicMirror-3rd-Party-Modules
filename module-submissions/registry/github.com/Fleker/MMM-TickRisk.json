@@ -1,0 +1,7 @@
+{
+  "category": "Health",
+  "description": "Fetches and displays the Fordham Tri-State Tick Risk.",
+  "maintainer": "fleker",
+  "name": "MMM-TickRisk",
+  "url": "https://github.com/Fleker/MMM-TickRisk"
+}

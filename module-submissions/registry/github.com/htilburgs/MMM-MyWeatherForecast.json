@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Simple Weather module based on the free PiratesWeather API.",
+  "maintainer": "HTilburgs",
+  "name": "MMM-MyWeatherForecast",
+  "url": "https://github.com/htilburgs/MMM-MyWeatherForecast"
+}

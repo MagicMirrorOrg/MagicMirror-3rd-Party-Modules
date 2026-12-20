@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays upcoming near-Earth asteroid encounters using NASA/JPL close-approach data. No API key required.",
+  "maintainer": "TouaregWarrior",
+  "name": "MMM-AsteroidWatch",
+  "url": "https://github.com/TouaregWarrior/MMM-AsteroidWatch"
+}

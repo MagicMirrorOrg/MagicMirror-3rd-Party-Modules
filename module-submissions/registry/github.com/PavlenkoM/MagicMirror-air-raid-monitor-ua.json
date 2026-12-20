@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Shows the current status of air raid sirens in Ukraine.",
+  "maintainer": "PavlenkoM",
+  "name": "MMM-air-raid-monitor-ua",
+  "url": "https://github.com/PavlenkoM/MagicMirror-air-raid-monitor-ua"
+}

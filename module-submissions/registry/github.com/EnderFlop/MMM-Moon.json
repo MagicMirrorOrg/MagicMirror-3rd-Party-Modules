@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays moonrise, moonset, and an image of the moon using AstronomyAPI.",
+  "maintainer": "EnderFlop",
+  "name": "MMM-Moon",
+  "url": "https://github.com/EnderFlop/MMM-Moon"
+}

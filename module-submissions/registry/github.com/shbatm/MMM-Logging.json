@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Formats and displays MagicMirror's Node.js and browser console logs, with optional on-screen output.",
+  "maintainer": "shbatm & KristjanESPERANTO",
+  "name": "MMM-Logging",
+  "url": "https://github.com/shbatm/MMM-Logging"
+}

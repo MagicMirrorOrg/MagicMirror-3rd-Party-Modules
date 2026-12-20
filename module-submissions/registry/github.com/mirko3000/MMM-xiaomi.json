@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Integrate temperature and humidity from your xiaomi smarthome system.",
+  "maintainer": "mirko3000",
+  "name": "MMM-xiaomi",
+  "url": "https://github.com/mirko3000/MMM-xiaomi"
+}

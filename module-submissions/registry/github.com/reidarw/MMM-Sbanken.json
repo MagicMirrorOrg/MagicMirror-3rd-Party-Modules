@@ -1,0 +1,7 @@
+{
+  "category": "Finance",
+  "description": "Displaying transactions and account balance from Sbanken (Norway).",
+  "maintainer": "reidarw",
+  "name": "MMM-Sbanken",
+  "url": "https://github.com/reidarw/MMM-Sbanken"
+}

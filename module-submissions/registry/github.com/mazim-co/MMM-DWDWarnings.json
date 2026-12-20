@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Shows official weather warnings from the German weather service (Deutscher Wetterdienst, DWD) for your region.",
+  "maintainer": "mazim",
+  "name": "MMM-DWDWarnings",
+  "url": "https://github.com/mazim-co/MMM-DWDWarnings"
+}

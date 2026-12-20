@@ -1,0 +1,7 @@
+{
+  "category": "Finance",
+  "description": "A simple but powerful vertical, horizontal or static stock ticker based on Yahoo's finance API. Supports international stocks, crypto currencies and index symbols. No API key required.",
+  "maintainer": "jalibu & KristjanESPERANTO",
+  "name": "MMM-Jast",
+  "url": "https://github.com/jalibu/MMM-Jast"
+}

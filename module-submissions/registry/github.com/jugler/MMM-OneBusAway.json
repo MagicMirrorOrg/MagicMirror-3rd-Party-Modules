@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Shows ETA for buses for a given stop using OneBusAway API.",
+  "maintainer": "Jesus Silva",
+  "name": "MMM-OneBusAway",
+  "url": "https://github.com/jugler/MMM-OneBusAway"
+}

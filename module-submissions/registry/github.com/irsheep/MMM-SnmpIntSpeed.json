@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Uses SNMP to display bandwidth usage from a network device interface.",
+  "maintainer": "irsheep",
+  "name": "MMM-SnmpIntSpeed",
+  "url": "https://github.com/irsheep/MMM-SnmpIntSpeed"
+}

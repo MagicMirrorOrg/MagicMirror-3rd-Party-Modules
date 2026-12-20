@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Send notifications based on GPIO events. Can be used as PIR module and with rotary encoders.",
+  "maintainer": "Tom-Hirschberger",
+  "name": "MMM-GPIO-Notifications",
+  "url": "https://github.com/Tom-Hirschberger/MMM-GPIO-Notifications"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "A phone-controlled teleprompter for rehearsing speeches on your mirror, with voice tracking, automatic pacing, and private local scoring.",
+  "maintainer": "bwente",
+  "name": "MMM-Rehearsal",
+  "url": "https://github.com/bwente/MMM-Rehearsal"
+}

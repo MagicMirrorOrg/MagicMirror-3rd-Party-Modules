@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displayg random photos from your Nextcloud instance.",
+  "maintainer": "schlomm",
+  "name": "MMM-Nextcloud",
+  "url": "https://github.com/schlomm/MMM-Nextcloud"
+}

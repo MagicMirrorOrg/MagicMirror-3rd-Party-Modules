@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows either the time remaining to an event, or the time since an event. This module also supports having a supporting image.",
+  "maintainer": "alltopafi",
+  "name": "MMM-DateCounter",
+  "url": "https://github.com/alltopafi/MMM-DateCounter"
+}

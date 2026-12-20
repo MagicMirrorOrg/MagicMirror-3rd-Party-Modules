@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occasionally, its origin.",
+  "maintainer": "drventure",
+  "name": "MMM-WordGenius",
+  "url": "https://github.com/drventure/MMM-WordGenius"
+}

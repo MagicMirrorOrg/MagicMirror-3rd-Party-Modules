@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Client implementation for German NINA Warn API. Supports alerts of KatWarn, Biwapp and Mowas.",
+  "maintainer": "jalibu & KristjanESPERANTO",
+  "name": "MMM-NINA",
+  "url": "https://github.com/jalibu/MMM-NINA"
+}

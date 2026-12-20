@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "This module displays a table of the 5 latest statistics for COVID-19 New Vaccinations as published by the UK Government.",
+  "maintainer": "blighter",
+  "name": "MMM-covid19uk-stats",
+  "url": "https://github.com/blighter/MMM-covid19uk-stats",
+  "outdated": "Obsolete, no new data since 2022-05-20."
+}

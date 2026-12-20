@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays a QR code to scan to connect along with voucher code or portal password to a UniFi Guest WiFi network making use of the Hotspot Portal Feature.",
+  "maintainer": "Rickey Roach",
+  "name": "MMM-UniFiGuestWiFi",
+  "url": "https://github.com/rroach3753/MMM-UniFiGuestWiFi"
+}

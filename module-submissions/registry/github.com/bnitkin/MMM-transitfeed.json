@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Upcoming departures for any transit agencies that publishes GTFS.",
+  "maintainer": "bnitkin",
+  "name": "MMM-transitfeed",
+  "url": "https://github.com/bnitkin/MMM-transitfeed"
+}

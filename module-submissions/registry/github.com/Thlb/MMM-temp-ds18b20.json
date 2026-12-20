@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display DS18B20 sensor's temperature.",
+  "maintainer": "Thlb",
+  "name": "MMM-temp-ds18b20",
+  "url": "https://github.com/Thlb/MMM-temp-ds18b20"
+}

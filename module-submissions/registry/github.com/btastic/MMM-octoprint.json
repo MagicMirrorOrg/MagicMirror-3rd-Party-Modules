@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Octoprint API integration.",
+  "maintainer": "btastic",
+  "name": "MMM-octoprint",
+  "url": "https://github.com/btastic/MMM-octoprint"
+}

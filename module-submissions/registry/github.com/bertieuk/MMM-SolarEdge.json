@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display statistics from your SolarEdge PV inverter system.",
+  "maintainer": "bertieuk",
+  "name": "MMM-SolarEdge",
+  "url": "https://github.com/bertieuk/MMM-SolarEdge"
+}

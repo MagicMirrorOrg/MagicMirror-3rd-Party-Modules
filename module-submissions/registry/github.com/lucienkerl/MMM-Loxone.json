@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror².",
+  "maintainer": "lucienkerl",
+  "name": "MMM-Loxone",
+  "url": "https://github.com/lucienkerl/MMM-Loxone"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays Budapest public transport information directly from the Futár webservice.",
+  "maintainer": "balassy",
+  "name": "MMM-Futar",
+  "url": "https://github.com/balassy/MMM-Futar"
+}

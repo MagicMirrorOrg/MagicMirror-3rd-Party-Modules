@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Connecting your mirror to the Mycroft messagebus.",
+  "maintainer": "oenstrom",
+  "name": "MMM-mycroft-bridge",
+  "url": "https://github.com/oenstrom/MMM-mycroft-bridge"
+}

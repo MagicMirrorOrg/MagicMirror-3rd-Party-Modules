@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays the temperature from a remote sensor that is capable to POST the measured value through HTTP protocol in JSON.",
+  "maintainer": "balassy",
+  "name": "MMM-RemoteTemperature",
+  "url": "https://github.com/balassy/MMM-RemoteTemperature"
+}

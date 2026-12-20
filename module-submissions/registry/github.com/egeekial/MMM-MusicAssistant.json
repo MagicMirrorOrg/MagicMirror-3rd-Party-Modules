@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Now-playing display (artist, album, song, progress, album art) for a Music Assistant server.",
+  "maintainer": "egeekial",
+  "name": "MMM-MusicAssistant",
+  "url": "https://github.com/egeekial/MMM-MusicAssistant"
+}

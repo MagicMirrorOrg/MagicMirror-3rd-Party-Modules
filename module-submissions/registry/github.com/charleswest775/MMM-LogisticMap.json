@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "The road to chaos: the logistic map's bifurcation diagram paints itself, then a cobweb sweeps through period doubling into chaos.",
+  "maintainer": "Charles West",
+  "name": "MMM-LogisticMap",
+  "url": "https://github.com/charleswest775/MMM-LogisticMap"
+}

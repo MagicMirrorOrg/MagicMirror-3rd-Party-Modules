@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "iOS-style Wi-Fi signal bars coloured by link quality, read from iw (real dBm). Linux only, no API key.",
+  "maintainer": "ago1776",
+  "name": "MMM-WifiLink",
+  "url": "https://github.com/ago1776/MMM-WifiLink"
+}

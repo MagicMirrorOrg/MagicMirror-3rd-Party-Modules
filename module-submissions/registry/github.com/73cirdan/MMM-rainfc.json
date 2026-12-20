@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "2 hour Dutch rain forecast graph based on Buienradar.",
+  "maintainer": "cirdan",
+  "name": "MMM-rainfc",
+  "url": "https://github.com/73cirdan/MMM-rainfc"
+}

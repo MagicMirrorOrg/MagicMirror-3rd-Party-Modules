@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Station monitor for local transport companies using the EFA system.",
+  "maintainer": "sourceforge807",
+  "name": "MMM-EFA-departures",
+  "url": "https://github.com/sourceforge807/MMM-EFA-departures"
+}

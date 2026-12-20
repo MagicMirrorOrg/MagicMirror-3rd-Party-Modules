@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display upcoming trains between 2 SNCF stations (France).",
+  "maintainer": "tsoonav",
+  "name": "MMM-SNCF",
+  "url": "https://github.com/tsoonav/MMM-SNCF"
+}

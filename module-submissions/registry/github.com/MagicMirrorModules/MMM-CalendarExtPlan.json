@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`.",
+  "maintainer": "klaernie",
+  "name": "MMM-CalendarExtPlan",
+  "url": "https://github.com/MagicMirrorModules/MMM-CalendarExtPlan"
+}

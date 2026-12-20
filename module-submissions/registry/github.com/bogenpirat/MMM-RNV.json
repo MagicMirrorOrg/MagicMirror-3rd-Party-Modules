@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Monitor a given station in the RNV traffic network.",
+  "maintainer": "bogenpirat",
+  "name": "MMM-RNV",
+  "url": "https://github.com/bogenpirat/MMM-RNV"
+}

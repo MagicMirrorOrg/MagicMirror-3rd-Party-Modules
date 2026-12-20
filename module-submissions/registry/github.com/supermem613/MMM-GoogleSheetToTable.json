@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Fetches a public Google Sheet and displays a filtered table of matching entries",
+  "maintainer": "supermem613",
+  "name": "MMM-GoogleSheetToTable",
+  "url": "https://github.com/supermem613/MMM-GoogleSheetToTable"
+}

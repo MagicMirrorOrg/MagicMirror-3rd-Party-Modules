@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays live Washington DC Metro train arrivals (and MetroBus too!) and active service alerts using the WMATA API.",
+  "maintainer": "Rickey Roach",
+  "name": "MMM-DCMetroTrains",
+  "url": "https://github.com/rroach3753/MMM-DCMetroTrains"
+}

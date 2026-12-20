@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Takes images from a Dropbox folder, scales & formats them nicely, and then displays them in organized rows.",
+  "maintainer": "michael5r",
+  "name": "mmm-dropbox",
+  "url": "https://github.com/michael5r/mmm-dropbox"
+}

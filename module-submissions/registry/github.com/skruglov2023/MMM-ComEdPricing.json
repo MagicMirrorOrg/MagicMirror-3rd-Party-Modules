@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays ComEd 5 Minute and Hourly Average, the other repo (MMM-ComEdPrice) has not been updated in a while.",
+  "maintainer": "skruglov2023",
+  "name": "MMM-ComEdPricing",
+  "url": "https://github.com/skruglov2023/MMM-ComEdPricing"
+}

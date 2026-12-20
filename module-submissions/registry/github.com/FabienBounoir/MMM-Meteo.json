@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Current weather and the next days as temperature range bars, colored by the weather. Data from [Open-Meteo](https://open-meteo.com): free, no API key. French labels, no dependencies.",
+  "maintainer": "FabienBounoir",
+  "name": "MMM-Meteo",
+  "url": "https://github.com/FabienBounoir/MMM-Meteo"
+}

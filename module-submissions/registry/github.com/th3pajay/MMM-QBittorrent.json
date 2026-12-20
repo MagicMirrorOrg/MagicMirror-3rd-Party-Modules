@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display QBittorrent overall and per torrent progress and transfer details.",
+  "maintainer": "th3pajay",
+  "name": "MMM-QBittorrent",
+  "url": "https://github.com/th3pajay/MMM-QBittorrent"
+}

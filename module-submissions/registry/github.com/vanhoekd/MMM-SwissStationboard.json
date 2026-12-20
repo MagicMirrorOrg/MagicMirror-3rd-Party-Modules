@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display the next departures in every direction for your favorite trainstation in Switzerland with delay information.",
+  "maintainer": "vanhoekd",
+  "name": "MMM-SwissStationboard",
+  "url": "https://github.com/vanhoekd/MMM-SwissStationboard"
+}

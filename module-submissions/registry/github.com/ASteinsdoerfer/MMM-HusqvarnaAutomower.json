@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays the current status of a Husqvarna Automower.",
+  "maintainer": "ASteinsdoerfer",
+  "name": "MMM-HusqvarnaAutomower",
+  "url": "https://github.com/ASteinsdoerfer/MMM-HusqvarnaAutomower"
+}

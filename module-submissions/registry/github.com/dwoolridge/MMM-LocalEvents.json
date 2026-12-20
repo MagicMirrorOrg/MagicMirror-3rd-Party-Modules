@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Upcoming events in your city from G**gle. Could be an update to the \"Eventful API\". Modular so additional event providers can be added.",
+  "maintainer": "dwoolridge",
+  "name": "MMM-LocalEvents",
+  "url": "https://github.com/dwoolridge/MMM-LocalEvents"
+}

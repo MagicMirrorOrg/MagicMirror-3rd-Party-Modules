@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Calendar-aware multi-countdowns with calendar days, regional working days, selected weekdays, public holidays, and configurable excluded dates.",
+  "maintainer": "spitzlbergerj",
+  "name": "MMM-CalendarAwareCountdown",
+  "url": "https://github.com/spitzlbergerj/MMM-CalendarAwareCountdown"
+}

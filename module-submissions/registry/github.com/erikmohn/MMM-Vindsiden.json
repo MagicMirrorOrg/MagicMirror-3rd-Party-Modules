@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display weather data from weather stations available at vindsiden.no (Norway).",
+  "maintainer": "erikmohn",
+  "name": "MMM-Vindsiden",
+  "url": "https://github.com/erikmohn/MMM-Vindsiden"
+}

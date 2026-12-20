@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Uses an LLM to summarize other dashboard modules. Supports OpenAI, Anthropic, and any OpenAI-compatible API (Ollama, LM Studio). Features smart change detection, diff-based prompts, quiet hours, and adaptive polling.",
+  "maintainer": "garethsprice",
+  "name": "MMM-LLM-Summary",
+  "url": "https://github.com/garethsprice/MMM-LLM-Summary"
+}

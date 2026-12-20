@@ -1,0 +1,7 @@
+{
+  "category": "Religion",
+  "description": "Display a new verse per minute corresonding to the current time, from <https://bible.helloao.org/docs/>.",
+  "maintainer": "Tydyrium",
+  "name": "MMM-BibleVerseClock",
+  "url": "https://github.com/Tydyrium/MMM-BibleVerseClock"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Provides real-time status updates from your Bambulab printer and AMS.",
+  "maintainer": "TAGinside",
+  "name": "MMM-Bambulink",
+  "url": "https://github.com/TAGinside/MMM-Bambulink"
+}

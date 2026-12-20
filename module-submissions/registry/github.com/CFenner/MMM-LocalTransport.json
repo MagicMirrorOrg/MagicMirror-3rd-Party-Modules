@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display the next public transport connections for a certain route.",
+  "maintainer": "CFenner",
+  "name": "MMM-LocalTransport",
+  "url": "https://github.com/CFenner/MMM-LocalTransport"
+}

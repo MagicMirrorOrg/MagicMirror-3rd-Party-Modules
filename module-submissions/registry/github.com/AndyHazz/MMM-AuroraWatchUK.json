@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display Aurora alerts when visibility is likely in the UK.",
+  "maintainer": "AndyHazz",
+  "name": "MMM-AuroraWatchUK",
+  "url": "https://github.com/AndyHazz/MMM-AuroraWatchUK"
+}

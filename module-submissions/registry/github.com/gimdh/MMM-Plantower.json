@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays air quality readings from Plantower PMSx003 series sensors.",
+  "maintainer": "gimdh",
+  "name": "MMM-Plantower",
+  "url": "https://github.com/gimdh/MMM-Plantower"
+}

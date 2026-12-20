@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display a Nest Like thermostat from a remote sensor that is capable to POST values through HTTP protocol. It is designed to be generic. Useful when having Home Assistant and MagicMirror².",
+  "maintainer": "sisimomo",
+  "name": "MMM-NestRemoteThermostat",
+  "url": "https://github.com/sisimomo/MMM-NestRemoteThermostat"
+}

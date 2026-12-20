@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Have ws2812 LEDs on your mirror with [RPI-WS2812-Server](https://github.com/tom-2015/rpi-ws2812-server).",
+  "maintainer": "c0d3rpu55y",
+  "name": "MMM-WS281X-Server",
+  "url": "https://github.com/coderpussy/MMM-WS281X-Server"
+}

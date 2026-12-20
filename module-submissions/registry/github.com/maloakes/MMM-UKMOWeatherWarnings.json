@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display weather warnings for the UK issued by UK Met Office.",
+  "maintainer": "maloakes",
+  "name": "MMM-UKMOWeatherWarnings",
+  "url": "https://github.com/maloakes/MMM-UKMOWeatherWarnings"
+}

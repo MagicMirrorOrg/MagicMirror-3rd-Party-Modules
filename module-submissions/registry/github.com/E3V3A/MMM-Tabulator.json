@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "A Demo module for using [Tabulator](https://tabulator.info) to directly parse JSON/XML into MM DHTML tables.",
+  "maintainer": "E:V:A",
+  "name": "MMM-Tabulator",
+  "url": "https://github.com/E3V3A/MMM-Tabulator"
+}

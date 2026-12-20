@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display a radar map from DarkSky.",
+  "maintainer": "vincep5",
+  "name": "MMM-DarkSkyRadar",
+  "url": "https://github.com/vincep5/MMM-DarkSkyRadar",
+  "outdated": "Deprecated. DarkSky API no longer works since 2023-03-31."
+}

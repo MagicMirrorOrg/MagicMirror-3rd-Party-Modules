@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Upcoming events in your city. Concerts, Performances, Comedy Shows, Sporting Events, Theatre, Exhibits, Art Galleries, Museums, Festivals, Food & Drink and many more.",
+  "maintainer": "Mykle1",
+  "name": "MMM-Events",
+  "url": "https://github.com/mykle1/MMM-Events",
+  "outdated": "Deprecated. Eventful API discontinued. This module needs updated."
+}

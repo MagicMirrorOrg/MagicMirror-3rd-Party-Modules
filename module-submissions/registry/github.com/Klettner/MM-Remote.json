@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Android 📱 and Windows-desktop 💻 app to control your MagicMirror² remotely. (Shutdown, reboot, toggle monitor on/off, change brightness of monitor, custom-commands, etc.).",
+  "maintainer": "Klettner",
+  "name": "MM-Remote",
+  "url": "https://github.com/Klettner/MM-Remote"
+}

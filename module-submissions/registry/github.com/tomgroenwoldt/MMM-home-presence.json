@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Monitors reachability of local IP addresses.",
+  "maintainer": "tomgroenwoldt",
+  "name": "MMM-Home-Presence",
+  "url": "https://github.com/tomgroenwoldt/MMM-home-presence"
+}

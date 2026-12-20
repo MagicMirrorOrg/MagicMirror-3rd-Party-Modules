@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display Synology Download Station tasks.",
+  "maintainer": "Thlb",
+  "name": "MMM-synology-ds",
+  "url": "https://github.com/Thlb/MMM-synology-ds"
+}

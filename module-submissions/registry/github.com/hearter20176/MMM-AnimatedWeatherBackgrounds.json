@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Full-screen looping video backdrops that change with the current weather condition and time of day. Meant to sit behind the other modules on a MagicMirror page.",
+  "maintainer": "hearter20176",
+  "name": "MMM-AnimatedWeatherBackgrounds",
+  "url": "https://github.com/hearter20176/MMM-AnimatedWeatherBackgrounds"
+}

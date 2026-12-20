@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display ioBroker values.",
+  "maintainer": "Bluefox",
+  "name": "MMM-ioBroker",
+  "url": "https://github.com/ioBroker/MMM-ioBroker"
+}

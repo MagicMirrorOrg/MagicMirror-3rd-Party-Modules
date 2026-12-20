@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show sensor readings from any module's notifications as three-quarter rings with colored bands, a marker and a status word – one ring or a group in one row.",
+  "maintainer": "raywo",
+  "name": "MMM-RingGauge",
+  "url": "https://github.com/raywo/MMM-RingGauge"
+}

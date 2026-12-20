@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Lists travel times to requested locations taking into account Google traffic information with \"classic view\".",
+  "maintainer": "Jacopo1891",
+  "name": "MMM-GoogleTrafficTimes",
+  "url": "https://github.com/Jacopo1891/MMM-GoogleTrafficTimes"
+}

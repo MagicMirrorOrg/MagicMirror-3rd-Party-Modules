@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display real time Deutsche Bahn train departures, including delays, from one or more selected stations.",
+  "maintainer": "Paschke",
+  "name": "MMM-DBF-Navigator",
+  "url": "https://github.com/Pascal-nie/MMM-DBF-Navigator"
+}

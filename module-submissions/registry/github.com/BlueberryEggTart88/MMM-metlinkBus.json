@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays live bus departure times for a specified stop within Wellington, New Zealand's Metlink public transport network.",
+  "maintainer": "BlueberryEggTart",
+  "name": "MMM-metlinkBus",
+  "url": "https://github.com/BlueberryEggTart88/MMM-metlinkBus"
+}

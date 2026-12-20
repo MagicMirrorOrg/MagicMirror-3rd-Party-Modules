@@ -1,0 +1,7 @@
+{
+  "category": "Sports",
+  "description": "Shows live tennis scores from the ATP, WTA, Challenger and ITF tours, using the [Live Tennis API](https://livetennisapi.com).",
+  "maintainer": "livetennisapi",
+  "name": "MMM-LiveTennis",
+  "url": "https://github.com/livetennisapi/MMM-LiveTennis"
+}

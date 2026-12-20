@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display the stats for your Waveshare UPS HAT (E) Battery with various metrics.",
+  "maintainer": "Souperman",
+  "name": "MMM-UPSBattery",
+  "url": "https://github.com/miniboathead/MMM-UPSBattery"
+}

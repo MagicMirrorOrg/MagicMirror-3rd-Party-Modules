@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Show french jokes from the BlaguesAPI <https://www.blagues-api.fr>.",
+  "maintainer": "pcurt",
+  "name": "MMM-BlaguesAPI",
+  "url": "https://github.com/pcurt/MMM-BlaguesAPI"
+}

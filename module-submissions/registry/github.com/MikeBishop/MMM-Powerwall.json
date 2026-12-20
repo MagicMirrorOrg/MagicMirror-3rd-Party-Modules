@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display status of Tesla Powerwall & Tesla vehicle charging.",
+  "maintainer": "MikeBishop",
+  "name": "MMM-Powerwall",
+  "url": "https://github.com/MikeBishop/MMM-Powerwall"
+}

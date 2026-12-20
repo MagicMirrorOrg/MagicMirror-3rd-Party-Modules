@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Simple at-a-glance display of the London Underground system status. See [MMM-TFL-Status](https://github.com/emanuele-albini/MMM-TFL-Status) for more modes (e.g., Elizabeth line, DLR, Buses, Tram, etc.).",
+  "maintainer": "nigel-daniels",
+  "name": "MMM-Tube-Status",
+  "url": "https://github.com/nigel-daniels/MMM-Tube-Status"
+}

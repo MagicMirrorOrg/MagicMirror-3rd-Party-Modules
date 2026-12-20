@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display a custom message on your mirror, updatable via notification.  Similar to MMM-CustomMessage, but allows multiple instances.",
+  "maintainer": "dathbe",
+  "name": "MMM-CustomText",
+  "url": "https://github.com/dathbe/MMM-CustomText"
+}

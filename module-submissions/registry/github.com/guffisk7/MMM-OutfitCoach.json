@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Personal AI stylist: the mirror's camera takes a photo and a vision AI compliments your outfit and answers follow-up questions by voice or tap. Runs fully locally with Ollama and Whisper, no cloud and no API key.",
+  "maintainer": "guffisk7",
+  "name": "MMM-OutfitCoach",
+  "url": "https://github.com/guffisk7/MMM-OutfitCoach"
+}

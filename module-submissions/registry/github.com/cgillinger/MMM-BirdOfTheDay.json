@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays a new bird every day with a photo, name, and interesting facts. Powered by the Nuthatch API by Last Elm Software, it's perfect for bird enthusiasts or anyone who wants to bring a touch of nature to their MagicMirror setup.",
+  "maintainer": "cgillinger",
+  "name": "MMM-BirdOfTheDay",
+  "url": "https://github.com/cgillinger/MMM-BirdOfTheDay"
+}

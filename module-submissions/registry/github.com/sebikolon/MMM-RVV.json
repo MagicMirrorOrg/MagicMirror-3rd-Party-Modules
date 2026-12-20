@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Departure monitor for the RVV (Regensburger Verkehrsverbund) public transport (bus) system (Bavaria/Germany).",
+  "maintainer": "sebikolon",
+  "name": "MMM-RVV",
+  "url": "https://github.com/sebikolon/MMM-RVV"
+}

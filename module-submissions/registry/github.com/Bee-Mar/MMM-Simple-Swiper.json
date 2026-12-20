@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Simple, multi-threaded interface for HC-SR04 ultra sonic sensors to be used with MMM-pages.",
+  "maintainer": "Bee-Mar",
+  "name": "MMM-Simple-Swiper",
+  "url": "https://github.com/Bee-Mar/MMM-Simple-Swiper",
+  "outdated": "Abandoned. Repo has been archived at 2022-05-22."
+}

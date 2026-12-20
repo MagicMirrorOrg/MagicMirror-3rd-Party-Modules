@@ -1,0 +1,7 @@
+{
+  "category": "Finance",
+  "description": "Display UAH currency from bank.gov.ua.",
+  "maintainer": "wzooff",
+  "name": "mmm-uah-currency",
+  "url": "https://github.com/wzooff/mmm-uah-currency"
+}

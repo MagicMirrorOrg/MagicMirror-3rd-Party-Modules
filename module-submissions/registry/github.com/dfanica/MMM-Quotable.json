@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display random quotes using the [Quotable API](https://github.com/lukePeavey/quotable). Filters quotes by max length and tags.",
+  "maintainer": "dfanica",
+  "name": "MMM-Quotable",
+  "url": "https://github.com/dfanica/MMM-Quotable"
+}

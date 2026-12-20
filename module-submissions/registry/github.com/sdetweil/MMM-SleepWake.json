@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Use an external source for motion detection, like a web camera.",
+  "maintainer": "sdetweil",
+  "name": "MMM-SleepWake",
+  "url": "https://github.com/sdetweil/MMM-SleepWake"
+}

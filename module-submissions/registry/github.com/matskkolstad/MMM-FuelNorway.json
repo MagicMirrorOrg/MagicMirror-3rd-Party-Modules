@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display Norwegian fuel prices using the Drivstoff App API.",
+  "maintainer": "matskkolstad",
+  "name": "MMM-FuelNorway",
+  "url": "https://github.com/matskkolstad/MMM-FuelNorway"
+}

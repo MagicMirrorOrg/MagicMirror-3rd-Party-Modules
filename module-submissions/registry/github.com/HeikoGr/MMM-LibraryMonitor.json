@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "Shows which media are currently borrowed from the local library (via OPAC account) and when they are due.",
+  "maintainer": "HeikoGr",
+  "name": "MMM-LibraryMonitor",
+  "url": "https://github.com/HeikoGr/MMM-LibraryMonitor"
+}

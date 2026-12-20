@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays weather forecast information from NOAA for locations in the United States and its territories. Drop-in replacement for MMM-OpenWeatherForecast. (free, no API keys needed)",
+  "maintainer": "supermem613",
+  "name": "MMM-NOAAForecast",
+  "url": "https://github.com/supermem613/MMM-NOAAForecast"
+}

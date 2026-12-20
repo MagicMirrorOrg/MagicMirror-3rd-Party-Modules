@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display the song you are currently streaming on your [Librespot Java](https://github.com/librespot-org/librespot-java) Spotify Speaker.",
+  "maintainer": "l3d00m",
+  "name": "MMM-LibrespotJava",
+  "url": "https://github.com/l3d00m/MMM-LibrespotJava",
+  "outdated": "Abandoned. Repo has been archived at 2023-10-01."
+}

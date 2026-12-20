@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display the status of devices on the network based on their MAC address with nice columnview.",
+  "maintainer": "ms-zone-41",
+  "name": "MMM-NetworkScanner",
+  "url": "https://github.com/ms-zone-41/MMM-NetworkScanner"
+}

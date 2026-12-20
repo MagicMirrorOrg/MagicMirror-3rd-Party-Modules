@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system.",
+  "maintainer": "skastenholz",
+  "name": "MMM-DVB",
+  "url": "https://github.com/skastenholz/MMM-DVB"
+}

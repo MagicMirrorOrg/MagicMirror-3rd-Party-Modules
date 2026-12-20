@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Shows a map with the weather forecast provided by Buienradar.",
+  "maintainer": "StefanNienhuis",
+  "name": "MMM-Buienradar",
+  "url": "https://github.com/StefanNienhuis/MMM-Buienradar"
+}

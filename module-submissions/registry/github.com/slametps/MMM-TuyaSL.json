@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display the status of smarthome devices based on Tuya IoT-Platform (managed by SmartLife app).",
+  "maintainer": "Slamet PS",
+  "name": "MMM-TuyaSL",
+  "url": "https://github.com/slametps/MMM-TuyaSL"
+}

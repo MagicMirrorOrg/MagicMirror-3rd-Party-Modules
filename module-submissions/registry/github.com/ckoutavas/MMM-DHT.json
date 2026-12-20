@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Reads the temperature and humidity from a DHT22 sensor and displays one or both with custom coloring based on a temperature/humidity range you specify.",
+  "maintainer": "ckoutavas",
+  "name": "MMM-DHT",
+  "url": "https://github.com/ckoutavas/MMM-DHT"
+}

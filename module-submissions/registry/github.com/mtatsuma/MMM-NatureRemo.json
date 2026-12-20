@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays sensor data collected by [Nature Remo](https://en.nature.global) devices.",
+  "maintainer": "mtatsuma",
+  "name": "MMM-NatureRemo",
+  "url": "https://github.com/mtatsuma/MMM-NatureRemo"
+}

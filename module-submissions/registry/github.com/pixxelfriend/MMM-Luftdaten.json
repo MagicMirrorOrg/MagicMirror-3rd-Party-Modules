@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays data (particulate matter PM2.5/PM10, temperature, pressure) from air quality sensors, connected to [sensor.community](https://sensor.community) or local wifi.",
+  "maintainer": "pixxelfriend",
+  "name": "MMM-Luftdaten",
+  "url": "https://github.com/pixxelfriend/MMM-Luftdaten"
+}

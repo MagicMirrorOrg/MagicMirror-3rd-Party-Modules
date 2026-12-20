@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Connect to the Transmission BitTorrent client and display current torrent list information.",
+  "maintainer": "nikxif",
+  "name": "MMM-Transmission",
+  "url": "https://github.com/nikxif/MMM-Transmission"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Track the status of your services with opened/closed ports.",
+  "maintainer": "Wanztwurst",
+  "name": "MMM-portscan",
+  "url": "https://github.com/Wanztwurst/MMM-portscan"
+}

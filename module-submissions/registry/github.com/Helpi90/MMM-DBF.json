@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display train arrivals/departures (unofficial frontend for db navigator) with details for Germany.",
+  "maintainer": "Helpi90",
+  "name": "MMM-DBF",
+  "url": "https://github.com/Helpi90/MMM-DBF"
+}

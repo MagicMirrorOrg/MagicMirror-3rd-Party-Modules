@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Show a map of a given area with TomTom traffic information.",
+  "maintainer": "bendardenne",
+  "name": "MMM-TomTomTraffic",
+  "url": "https://github.com/bendardenne/MMM-TomTomTraffic"
+}

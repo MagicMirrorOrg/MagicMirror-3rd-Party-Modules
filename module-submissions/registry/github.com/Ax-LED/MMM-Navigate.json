@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Connect a rotary encoder to MagicMirror² and use it for navigation inside of MagicMirror².",
+  "maintainer": "AxLED",
+  "name": "MMM-Navigate",
+  "url": "https://github.com/Ax-LED/MMM-Navigate"
+}

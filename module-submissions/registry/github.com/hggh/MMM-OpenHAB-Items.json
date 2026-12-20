@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show OpenHAB Items (label, values) in a list. Also supports touchscreen to toggle Switches or use RollerShutter items.",
+  "maintainer": "hggh",
+  "name": "MMM-OpenHAB-Items",
+  "url": "https://github.com/hggh/MMM-OpenHAB-Items"
+}

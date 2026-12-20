@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows/hides modules and turns on/off hdmi display based on mqtt command.",
+  "maintainer": "moejetz",
+  "name": "MMM-toggle-by-mqtt",
+  "url": "https://github.com/moejetz/mmm-toggle-by-mqtt"
+}

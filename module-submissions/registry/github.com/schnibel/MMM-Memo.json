@@ -1,0 +1,7 @@
+{
+  "category": "Productivity",
+  "description": "Add one to many memo notes (\"post-it look & feel\"). Content is manageable through HTTP get requests.",
+  "maintainer": "schnibel",
+  "name": "MMM-Memo",
+  "url": "https://github.com/schnibel/MMM-Memo"
+}

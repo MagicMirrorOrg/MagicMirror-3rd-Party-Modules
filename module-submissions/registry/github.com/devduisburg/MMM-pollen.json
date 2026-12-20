@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display 2 day pollen forecast based on DWD geoserver data.",
+  "maintainer": "devduisburg",
+  "name": "MMM-pollen",
+  "url": "https://github.com/devduisburg/MMM-pollen"
+}

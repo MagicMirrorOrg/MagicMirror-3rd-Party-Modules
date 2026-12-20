@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display rotating quotes in 14 languages from 250+ categories, with a layout that adapts to any region. Works offline from cache, no dependencies. [Online config generator](https://quote-ouns.vercel.app/magicmirror).",
+  "maintainer": "FabienBounoir",
+  "name": "MMM-QuoteOuns",
+  "url": "https://github.com/FabienBounoir/MMM-QuoteOuns"
+}

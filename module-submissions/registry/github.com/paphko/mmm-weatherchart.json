@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display a weather diagram provided by yr.no.",
+  "maintainer": "paphko",
+  "name": "mmm-weatherchart",
+  "url": "https://github.com/paphko/mmm-weatherchart"
+}

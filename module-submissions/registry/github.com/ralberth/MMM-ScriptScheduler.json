@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Run a set of command-line scripts on a cron schedule and display an icon to differentiate.",
+  "maintainer": "ralberth",
+  "name": "MMM-ScriptScheduler",
+  "url": "https://github.com/ralberth/MMM-ScriptScheduler"
+}

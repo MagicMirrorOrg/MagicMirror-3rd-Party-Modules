@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display the currently playing track of your Sonos system.",
+  "maintainer": "CFenner",
+  "name": "MMM-Sonos",
+  "url": "https://github.com/CFenner/MMM-Sonos"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show my Smartthings Home automation device status using firebase realtime database.",
+  "maintainer": "aduyng",
+  "name": "MMM-IOTStatus",
+  "url": "https://github.com/aduyng/MMM-IOTStatus"
+}

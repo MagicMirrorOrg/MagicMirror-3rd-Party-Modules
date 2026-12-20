@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display your Netatmo in/outdoor weather station data.",
+  "maintainer": "CFenner",
+  "name": "MMM-Netatmo",
+  "url": "https://github.com/CFenner/MMM-Netatmo"
+}

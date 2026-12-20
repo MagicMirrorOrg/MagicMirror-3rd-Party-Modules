@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "World Population and demographics, by age and sex, or by individual country. 1950 - 2100.",
+  "maintainer": "Mykle1",
+  "name": "MMM-Census",
+  "url": "https://github.com/mykle1/MMM-Census",
+  "outdated": "Abandoned. The API endpoint changed. There is a PR to fix that, but the author is inactive."
+}

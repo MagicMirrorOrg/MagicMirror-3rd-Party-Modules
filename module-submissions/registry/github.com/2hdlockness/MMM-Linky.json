@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "A module to retrieve and display Linky consumption data using CONSO API. Intended for French users.",
+  "maintainer": "2hdlockness",
+  "name": "MMM-Linky",
+  "url": "https://github.com/2hdlockness/MMM-Linky"
+}

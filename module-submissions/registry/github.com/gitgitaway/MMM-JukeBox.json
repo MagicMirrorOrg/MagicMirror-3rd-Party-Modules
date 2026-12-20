@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "JukeBox faceplate that automaticaly populates with buttons that lets you play your music from the SD card, USB or URL, can be set to auto shuffel play and will continue playing even when module hidden.",
+  "maintainer": "gitgitaway",
+  "name": "MMM-JukeBox",
+  "url": "https://github.com/gitgitaway/MMM-JukeBox"
+}

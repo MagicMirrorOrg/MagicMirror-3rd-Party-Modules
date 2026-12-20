@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays information from Home Assistant using Home Assistant Templates to render any HTML you want for the module. Includes support for Material Design Icons, Websockets for fast updating, and auto reconnect on Home Assistant restarts. Allows you to show or hide a whole module based on a Home Assistant Template as well.",
+  "maintainer": "WonderSlug",
+  "name": "MMM-HomeAssistantDisplay",
+  "url": "https://github.com/wonderslug/MMM-HomeAssistantDisplay"
+}

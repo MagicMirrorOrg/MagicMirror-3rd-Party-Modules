@@ -1,0 +1,7 @@
+{
+  "category": "Religion",
+  "description": "Display the \"Unreached of the Day\" data from [Joshua Project](www.joshuaproject.net/pray/unreachedoftheday/today).",
+  "maintainer": "MStoltzfus",
+  "name": "MMM-DailyUnreachedPeopleGroup",
+  "url": "https://github.com/MStoltzfus/MMM-DailyUnreachedPeopleGroup"
+}

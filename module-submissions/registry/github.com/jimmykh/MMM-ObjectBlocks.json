@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Talk to Arduino two-way via web-socket and ObjectBlocks platform.",
+  "maintainer": "jimmykh",
+  "name": "MMM-ObjectBlocks",
+  "url": "https://github.com/jimmykh/MMM-ObjectBlocks"
+}

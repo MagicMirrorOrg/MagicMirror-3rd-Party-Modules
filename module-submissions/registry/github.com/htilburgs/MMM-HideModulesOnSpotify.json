@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "This is a small module that can hide one ore more modules when MMM-OnSpotify starts.",
+  "maintainer": "HTilburgs",
+  "name": "MMM-HideModulesOnSpotify",
+  "url": "https://github.com/htilburgs/MMM-HideModulesOnSpotify"
+}

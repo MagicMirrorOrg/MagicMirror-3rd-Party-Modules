@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Displays brief information (flag, weather, exchange rate) about multiple locations at once.",
+  "maintainer": "njwilliams",
+  "name": "MMM-PlaceInfo",
+  "url": "https://github.com/njwilliams/MMM-PlaceInfo"
+}

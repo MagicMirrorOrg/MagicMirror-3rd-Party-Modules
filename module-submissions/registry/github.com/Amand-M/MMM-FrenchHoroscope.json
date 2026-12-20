@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Show your horoscope of the day, the week or the month on your MagicMirror². Currently only in French.",
+  "maintainer": "Amand-M",
+  "name": "MMM-FrenchHoroscope",
+  "url": "https://github.com/Amand-M/MMM-FrenchHoroscope"
+}

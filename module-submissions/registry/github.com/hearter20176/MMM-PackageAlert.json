@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Front-door package banner with carrier icons, driven by Home Assistant (Nest via Google Home + carrier emails).",
+  "maintainer": "hearter20176",
+  "name": "MMM-PackageAlert",
+  "url": "https://github.com/hearter20176/MMM-PackageAlert"
+}

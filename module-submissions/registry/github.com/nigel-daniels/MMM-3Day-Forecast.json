@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Simple display of today, tomorrow & next-day, designed to work with MMM-Weather-Now. Now uses WeatherAPI as Open Weather reduced the free service :( If you installed an older version ( < 6 May 2024 ), please update and get a new api key!",
+  "maintainer": "nigel-daniels",
+  "name": "MMM-3Day-Forecast",
+  "url": "https://github.com/nigel-daniels/MMM-3Day-Forecast"
+}

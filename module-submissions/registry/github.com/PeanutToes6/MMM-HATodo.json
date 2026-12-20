@@ -1,0 +1,7 @@
+{
+  "category": "Productivity",
+  "description": "Displays a Home Assistant to-do list on your mirror and cycles through pages when the list is long.",
+  "maintainer": "PeanutToes6 (https://github.com/PeanutToes6)",
+  "name": "MMM-HATodo",
+  "url": "https://github.com/PeanutToes6/MMM-HATodo"
+}

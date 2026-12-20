@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "An infinite zoom into the Mandelbrot set and Julia sets, down to 10¹⁰×, rendered in web workers.",
+  "maintainer": "Charles West",
+  "name": "MMM-FractalZoom",
+  "url": "https://github.com/charleswest775/MMM-FractalZoom"
+}

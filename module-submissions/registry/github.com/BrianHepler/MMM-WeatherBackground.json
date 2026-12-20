@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Dynamically loaded weather image background from Unsplash. This is a plugin of other weather modules.",
+  "maintainer": "Brian Hepler",
+  "name": "MMM-WeatherBackground",
+  "url": "https://github.com/BrianHepler/MMM-WeatherBackground"
+}

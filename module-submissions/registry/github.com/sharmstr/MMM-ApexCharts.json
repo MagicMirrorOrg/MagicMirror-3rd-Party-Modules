@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Chart data. Data can be supplied in config or pulled from JSON API.",
+  "maintainer": "sharmstr",
+  "name": "MMM-ApexCharts",
+  "url": "https://github.com/sharmstr/MMM-ApexCharts"
+}

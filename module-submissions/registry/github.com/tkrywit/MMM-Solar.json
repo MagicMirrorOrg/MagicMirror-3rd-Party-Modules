@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display statistics from your Enphase Energy microinverter PV system.",
+  "maintainer": "tkrywit",
+  "name": "MMM-Solar",
+  "url": "https://github.com/tkrywit/MMM-Solar"
+}

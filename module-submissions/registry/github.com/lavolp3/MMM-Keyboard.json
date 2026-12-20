@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Creates a virtual keyboard to be used to send commands or text to other modules.",
+  "maintainer": "lavolp3",
+  "name": "MMM-Keyboard",
+  "url": "https://github.com/lavolp3/MMM-Keyboard"
+}

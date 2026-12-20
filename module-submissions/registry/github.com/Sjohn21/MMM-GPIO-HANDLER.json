@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Handle GPIO, Inputs (Buttons, PIR, Other) and Outputs (including PWM), with notifications from and to other modules.",
+  "maintainer": "Sjohn21",
+  "name": "MMM-GPIO-HANDLER",
+  "url": "https://github.com/Sjohn21/MMM-GPIO-HANDLER"
+}

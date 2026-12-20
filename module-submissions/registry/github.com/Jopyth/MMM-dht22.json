@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays temperature/humidity readings from DHT22 sensor connected via GPIOs.",
+  "maintainer": "Jopyth",
+  "name": "MMM-dht22",
+  "url": "https://github.com/Jopyth/MMM-dht22"
+}

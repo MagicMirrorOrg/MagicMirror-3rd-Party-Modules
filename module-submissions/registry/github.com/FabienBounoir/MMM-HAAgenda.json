@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Today's and tomorrow's events from every Home Assistant calendar (iCloud, Google, CalDAV…) plus a to-do list, pushed by Home Assistant: no token on the mirror. One line per event with its calendar color and a countdown.",
+  "maintainer": "FabienBounoir",
+  "name": "MMM-HAAgenda",
+  "url": "https://github.com/FabienBounoir/MMM-HAAgenda"
+}

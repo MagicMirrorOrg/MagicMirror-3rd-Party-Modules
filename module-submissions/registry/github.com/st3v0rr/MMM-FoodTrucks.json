@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Integrates the [Craftplaces API](https://api.craftplaces.com) to show Foodtrucks in a surrounding area.",
+  "maintainer": "st3v0rr",
+  "name": "MMM-FoodTrucks",
+  "url": "https://github.com/st3v0rr/MMM-FoodTrucks"
+}

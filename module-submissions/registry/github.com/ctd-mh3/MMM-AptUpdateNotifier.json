@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Provides notification if any apt package updates are available.",
+  "maintainer": "ctd-mh3",
+  "name": "MMM-AptUpdateNotifier",
+  "url": "https://github.com/ctd-mh3/MMM-AptUpdateNotifier"
+}

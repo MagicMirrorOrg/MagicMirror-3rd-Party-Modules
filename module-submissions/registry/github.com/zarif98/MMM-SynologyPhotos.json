@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display photos from your Synology library as a slideshow. Supports personal Space, albums, folders, size presets, and auto refreshes.",
+  "maintainer": "zarif98",
+  "name": "MMM-SynologyPhotos",
+  "url": "https://github.com/zarif98/MMM-SynologyPhotos"
+}

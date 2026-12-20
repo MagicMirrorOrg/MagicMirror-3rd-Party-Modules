@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display monitor data from selfhosted <https://github.com/louislam/uptime-kuma>. Uses token authentication and does not need a public status page like MMM-uptimekuma. There are also more styling options and different values can be displayed.",
+  "maintainer": "totoluto",
+  "name": "MMM-AuthenticatedUptimeKuma",
+  "url": "https://github.com/totoluto/MMM-AuthenticatedUptimeKuma"
+}

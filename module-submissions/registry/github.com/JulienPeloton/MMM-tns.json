@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display latest new astronomical transients from [TNS](https://wis-tns.weizmann.ac.il) such as supernova candidates.",
+  "maintainer": "JulienPeloton",
+  "name": "MMM-tns",
+  "url": "https://github.com/JulienPeloton/MMM-tns",
+  "outdated": "Deprecated. API no longer works without authentication. Module needs to implement this."
+}

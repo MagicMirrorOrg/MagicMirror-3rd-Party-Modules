@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Flicker the whole screen to prevent a burn-in effect on your display.",
+  "maintainer": "werthdavid",
+  "name": "MMM-BurnIn",
+  "url": "https://github.com/werthdavid/MMM-BurnIn"
+}

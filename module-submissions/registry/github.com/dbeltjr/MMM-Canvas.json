@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "Display upcoming assignments from Canvas LMS platform. Fork from chase-cromwell/MMM-Canvas (no longer active).",
+  "maintainer": "Dale Belt",
+  "name": "MMM-Canvas",
+  "url": "https://github.com/dbeltjr/MMM-Canvas"
+}

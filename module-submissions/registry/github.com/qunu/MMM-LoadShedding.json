@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Display the expected power cut periods throughout the day.",
+  "maintainer": "Qunu",
+  "name": "MMM-LoadShedding",
+  "url": "https://github.com/qunu/MMM-LoadShedding"
+}

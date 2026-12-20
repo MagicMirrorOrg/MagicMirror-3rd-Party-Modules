@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display aviation weather (METAR) and FAA delay data for continental U.S. airports.",
+  "maintainer": "stuloh",
+  "name": "MMM-aviationwx",
+  "url": "https://github.com/stuloh/MMM-aviationwx"
+}

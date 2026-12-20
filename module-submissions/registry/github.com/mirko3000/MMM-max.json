@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays the status of you MAX! radiator thermostats via the MAX! cube gateway.",
+  "maintainer": "mirko3000",
+  "name": "MMM-max",
+  "url": "https://github.com/mirko3000/MMM-max"
+}

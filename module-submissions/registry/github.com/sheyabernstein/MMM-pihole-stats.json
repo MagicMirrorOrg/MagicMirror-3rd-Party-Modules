@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display stats from Pi-Hole DNS ad blocking.",
+  "maintainer": "SheyaBernstein",
+  "name": "MMM-pihole-stats",
+  "url": "https://github.com/sheyabernstein/MMM-pihole-stats"
+}

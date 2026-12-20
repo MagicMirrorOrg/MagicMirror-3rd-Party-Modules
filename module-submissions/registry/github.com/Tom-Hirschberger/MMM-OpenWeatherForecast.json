@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays current, hourly and daily forecast information using data from the OpenWeather One Call API.",
+  "maintainer": "Tom-Hirschberger",
+  "name": "MMM-OpenWeatherForecast",
+  "url": "https://github.com/Tom-Hirschberger/MMM-OpenWeatherForecast"
+}

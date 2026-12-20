@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display notifications from phone and PC and control your mirror using Pushbullet (API).",
+  "maintainer": "basknol",
+  "name": "MMM-PushBulletNotifications",
+  "url": "https://github.com/basknol/MMM-PushBulletNotifications"
+}

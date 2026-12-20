@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display live departures from public passenger transport service of the 'Verkehrsverbund Oberelbe' (VVO).",
+  "maintainer": "ostfilinchen",
+  "name": "MMM-PublicTransportVVO",
+  "url": "https://github.com/ostfilinchen/MMM-PublicTransportVVO"
+}

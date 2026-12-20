@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Ambient brightness detection and Auto-Brightness of the mirror modules accordingly.",
+  "maintainer": "eric-h-st",
+  "name": "MMM-AmbientBrightnessDetection",
+  "url": "https://github.com/eric-h-st/MMM-AmbientBrightnessDetection"
+}

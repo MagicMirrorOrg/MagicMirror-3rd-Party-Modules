@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display clothing depending on the weather forecast and your personal preferences.",
+  "maintainer": "fruestueck",
+  "name": "MMM-WeatherDependentClothes",
+  "url": "https://github.com/fruestueck/MMM-WeatherDependentClothes"
+}

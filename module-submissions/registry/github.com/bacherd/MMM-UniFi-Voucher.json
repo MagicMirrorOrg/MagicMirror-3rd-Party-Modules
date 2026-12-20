@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays UniFi hotspot vouchers.",
+  "maintainer": "bacherd",
+  "name": "MMM-UniFi-Voucher",
+  "url": "https://github.com/bacherd/MMM-UniFi-Voucher"
+}

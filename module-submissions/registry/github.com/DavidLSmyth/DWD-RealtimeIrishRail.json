@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display Realtime Irish Rail data for a targeted station.",
+  "maintainer": "DavidLSmyth",
+  "name": "DWD-RealtimeIrishRail",
+  "url": "https://github.com/DavidLSmyth/DWD-RealtimeIrishRail"
+}

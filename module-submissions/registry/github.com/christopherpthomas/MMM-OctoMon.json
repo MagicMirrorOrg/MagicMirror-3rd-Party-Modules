@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays energy usage history for your Octopus Energy account.",
+  "maintainer": "ChrisThomas",
+  "name": "MMM-OctoMon",
+  "url": "https://github.com/christopherpthomas/MMM-OctoMon"
+}

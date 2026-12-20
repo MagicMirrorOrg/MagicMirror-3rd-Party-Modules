@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "Display current Duolingo streak.",
+  "maintainer": "thomaspich",
+  "name": "MMM-duolingo-streak",
+  "url": "https://github.com/thomaspich/MMM-duolingo-streak"
+}

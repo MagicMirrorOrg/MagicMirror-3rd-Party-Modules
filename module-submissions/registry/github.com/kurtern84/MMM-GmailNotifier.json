@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays the user's Gmail profile picture and name, and checks for unread emails in the inbox.",
+  "maintainer": "Kurtern84",
+  "name": "MMM-GmailNotifier",
+  "url": "https://github.com/kurtern84/MMM-GmailNotifier"
+}

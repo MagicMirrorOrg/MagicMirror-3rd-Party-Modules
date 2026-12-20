@@ -1,0 +1,7 @@
+{
+  "category": "Voice Control",
+  "description": "Text-to-Speech using Amazon Polly.",
+  "maintainer": "dgburr",
+  "name": "MMM-Polly",
+  "url": "https://github.com/dgburr/MMM-Polly"
+}

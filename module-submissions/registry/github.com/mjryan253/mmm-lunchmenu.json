@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display school lunch menus. Default is once-a-day scrape, and serve of the daily information. Use it to collect info off any site and display in MagicMirror².",
+  "maintainer": "MJRyan253",
+  "name": "MMM-LunchMenu",
+  "url": "https://github.com/mjryan253/mmm-lunchmenu"
+}

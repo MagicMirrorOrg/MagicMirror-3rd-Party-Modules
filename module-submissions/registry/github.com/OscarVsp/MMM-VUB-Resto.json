@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Get the menu of day of the VUB restaurant (Vrije Universiteit Brussel). Based on MMM-json.",
+  "maintainer": "Oscar Vsp",
+  "name": "MMM-VUB-Resto",
+  "url": "https://github.com/OscarVsp/MMM-VUB-Resto",
+  "outdated": "Abandoned. Repo has been archived at 2023-09-20."
+}

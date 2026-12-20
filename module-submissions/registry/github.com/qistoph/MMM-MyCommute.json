@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays your commute times to several destinations. Highly configurable. [TomTom API Fork](https://github.com/poonasor/MMM-MyCommute)",
+  "maintainer": "Jeff Clarke",
+  "name": "MMM-MyCommute",
+  "url": "https://github.com/qistoph/MMM-MyCommute"
+}

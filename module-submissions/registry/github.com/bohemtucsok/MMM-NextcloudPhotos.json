@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display Nextcloud photos as fullscreen background with smooth crossfade transitions. OAuth2 authentication, smart image resizing with sharp, Raspberry Pi optimized.",
+  "maintainer": "bohemtucsok",
+  "name": "MMM-NextcloudPhotos",
+  "url": "https://github.com/bohemtucsok/MMM-NextcloudPhotos"
+}

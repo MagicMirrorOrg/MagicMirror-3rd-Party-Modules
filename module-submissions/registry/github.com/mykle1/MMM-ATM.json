@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Another Trivia Module? Really?",
+  "maintainer": "Mykle1",
+  "name": "MMM-ATM",
+  "url": "https://github.com/mykle1/MMM-ATM",
+  "outdated": "Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'."
+}

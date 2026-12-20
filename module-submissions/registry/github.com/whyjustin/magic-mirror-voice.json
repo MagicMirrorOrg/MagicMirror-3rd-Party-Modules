@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Voice control based on based on Sphinx and Alexa.",
+  "maintainer": "whyjustin",
+  "name": "magic-mirror-voice",
+  "url": "https://github.com/whyjustin/magic-mirror-voice",
+  "outdated": "Abandoned. No reactions to Pull Requests and issues since years. Seems not to work anymore."
+}

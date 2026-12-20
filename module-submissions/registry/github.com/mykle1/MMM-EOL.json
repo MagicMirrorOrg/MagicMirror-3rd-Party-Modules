@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "The Encyclopedia of Life.",
+  "maintainer": "Mykle1",
+  "name": "MMM-EOL",
+  "url": "https://github.com/mykle1/MMM-EOL",
+  "outdated": "Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'."
+}

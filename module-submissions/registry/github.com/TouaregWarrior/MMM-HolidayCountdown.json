@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays the number of days until a Holiday/Trip. Displays the next 4 trips from a configured list.",
+  "maintainer": "TouaregWarrior",
+  "name": "MMM-HolidayCountdown",
+  "url": "https://github.com/TouaregWarrior/MMM-HolidayCountdown"
+}

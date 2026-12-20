@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display local transport for different regions of Finland (Helsinki, Hämeenlinna, Joensuu, Jyväskylä, Kajaani, Kotka, Kouvola, Kuopio, Lahti, Lappeenranta, Mikkeli, Tampere, Oulu, Rovaniemi, Turku, Vaasa)",
+  "maintainer": "alonsourbano",
+  "name": "publika",
+  "url": "https://github.com/alonsourbano/publika",
+  "outdated": "Abandoned. No reactions to issues since years. Missing instructions to install used dependency. API not working without API key anymore."
+}

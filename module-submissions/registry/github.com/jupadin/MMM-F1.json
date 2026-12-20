@@ -1,0 +1,7 @@
+{
+  "category": "Sports",
+  "description": "Displays the current driver standings of the current Formula 1 season.",
+  "maintainer": "jupadin",
+  "name": "MMM-F1",
+  "url": "https://github.com/jupadin/MMM-F1"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display current weather based on the Meteoblue.com API.",
+  "maintainer": "Bangee44",
+  "name": "MMM-meteoblueCurrent",
+  "url": "https://github.com/Bangee44/MMM-meteoblueCurrent"
+}

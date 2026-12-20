@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Requests device information from the HomeMatic CCU and displays them grouped by the assigned room.",
+  "maintainer": "JFWenisch",
+  "name": "MMM-Homematic-Rooms",
+  "url": "https://github.com/JFWenisch/MMM-Homematic-Rooms"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.",
+  "maintainer": "AdamMoses-GitHub",
+  "name": "MMM-DCMetroTrainTimes",
+  "url": "https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes"
+}

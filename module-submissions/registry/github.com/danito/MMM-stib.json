@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display the next transports for any given STIB (Brussel/Belgium) station.",
+  "maintainer": "danito",
+  "name": "MMM-stib",
+  "url": "https://github.com/danito/MMM-stib",
+  "outdated": "Deprecated. API no longer works. Depends on deprecated module. Not recommended installation instructions (globally). Use module **MMM-stib2** instead."
+}

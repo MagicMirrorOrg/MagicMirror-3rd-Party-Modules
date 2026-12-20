@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Tracking of multiple objects on a google map. Position can be updated by a notification.",
+  "maintainer": "MartinGris",
+  "name": "MMM-GoogleMaps-Tracking",
+  "url": "https://github.com/MartinGris/MMM-GoogleMaps-Tracking"
+}

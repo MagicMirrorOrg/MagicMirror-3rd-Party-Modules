@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays a rotating globe constructed of Hexadecimal shapes specifically formatted to look great on a MagicMirror.",
+  "maintainer": "Eunanibus",
+  "name": "MMM-Globe",
+  "url": "https://github.com/Eunanibus/MMM-Globe"
+}

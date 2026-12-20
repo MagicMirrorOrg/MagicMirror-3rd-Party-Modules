@@ -1,0 +1,7 @@
+{
+  "category": "Religion",
+  "description": "Display shabbat times for the current week and optionally hide all modules.",
+  "maintainer": "SheyaBernstein",
+  "name": "MMM-shabbat",
+  "url": "https://github.com/sheyabernstein/MMM-shabbat"
+}

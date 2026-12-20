@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display weather information using the AccuWeather API.",
+  "maintainer": "maxbethge",
+  "name": "MMM-AccuWeatherForecastDeluxe",
+  "url": "https://github.com/maxbethge/MMM-AccuWeatherForecastDeluxe"
+}

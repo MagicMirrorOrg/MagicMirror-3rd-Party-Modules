@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Single-row household presence (home/away) from a presence JSON and/or calendar events. No API key.",
+  "maintainer": "ago1776",
+  "name": "MMM-FamilyPresence",
+  "url": "https://github.com/ago1776/MMM-FamilyPresence"
+}

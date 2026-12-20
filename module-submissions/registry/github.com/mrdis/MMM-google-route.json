@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays the two best routes from an origin to a destination, using Google Directions API.",
+  "maintainer": "mrdis",
+  "name": "MMM-google-route",
+  "url": "https://github.com/mrdis/MMM-google-route"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display live timetables for specific bus stops of Lothian buses network.",
+  "maintainer": "tbouron",
+  "name": "MMM-LothianBuses",
+  "url": "https://github.com/tbouron/MMM-LothianBuses"
+}

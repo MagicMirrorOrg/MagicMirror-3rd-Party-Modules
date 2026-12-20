@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Detecting 3D gesture with GroveGesture Sensor(PAJ7620u2).",
+  "maintainer": "MMRIZE",
+  "name": "MMM-GroveGestures",
+  "url": "https://github.com/MMRIZE/MMM-GroveGestures"
+}

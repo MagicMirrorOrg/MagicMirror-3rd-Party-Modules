@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "This module complements the [MMM-Spotify module](https://github.com/skuethe/MMM-Spotify) and listens for it's song info notifications to automatically fetch the lyrics for the currently playing song. API key required.",
+  "maintainer": "shin10",
+  "name": "MMM-FF-Genius-Lyrics",
+  "url": "https://github.com/shin10/MMM-FF-Genius-Lyrics"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays live solar, grid and home power flow, self-sufficiency ratio and totals from Panasonic energy monitors such as the VBPX274.",
+  "maintainer": "Ryuto-dev",
+  "name": "MMM-HomePowerMonitor_forPanasonic",
+  "url": "https://github.com/Ryuto-dev/MMM-HomePowerMonitor_forPanasonic"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Moonraker API integration for Klipper powered 3D printers.",
+  "maintainer": "btastic",
+  "name": "MMM-moonraker",
+  "url": "https://github.com/btastic/MMM-moonraker"
+}

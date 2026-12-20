@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "This module allows you to display alerts for earthquakes near a chosen location.",
+  "maintainer": "dathbe",
+  "name": "MMM-EarthquakeAlerts",
+  "url": "https://github.com/dathbe/MMM-EarthquakeAlerts"
+}

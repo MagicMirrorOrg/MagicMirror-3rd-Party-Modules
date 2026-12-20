@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display next bus/tramway/metro/train in the Paris/Ile-de-France region in France using IDFM API.",
+  "maintainer": "FalseIlyu",
+  "name": "MMM-IdF-Transport",
+  "url": "https://github.com/FalseIlyu/MMM-IdF-Transport"
+}

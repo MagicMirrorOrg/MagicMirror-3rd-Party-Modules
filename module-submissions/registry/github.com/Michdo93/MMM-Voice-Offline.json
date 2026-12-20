@@ -1,0 +1,7 @@
+{
+  "category": "Voice Control",
+  "description": "Offline voice control with wake word (\"Hallo Spiegel\", \"Magic Mirror\") using Whisper and Silero VAD via sherpa-onnx – no cloud, no Python, German and English; profiles, pages, own commands, MMM-voice compatible protocol. Modernized successor of MMM-voice.",
+  "maintainer": "Michdo93",
+  "name": "MMM-Voice-Offline",
+  "url": "https://github.com/Michdo93/MMM-Voice-Offline"
+}

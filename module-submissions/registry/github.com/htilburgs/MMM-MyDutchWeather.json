@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays local Dutch weather from the KNMI 10-minutes netwerk.",
+  "maintainer": "HTilburgs",
+  "name": "MMM-MyDutchWeather",
+  "url": "https://github.com/htilburgs/MMM-MyDutchWeather"
+}

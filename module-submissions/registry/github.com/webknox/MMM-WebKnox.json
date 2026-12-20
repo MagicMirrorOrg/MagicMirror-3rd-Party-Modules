@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Shows WebKnox answer cards: the week's weather, sunrise and the moon, on this day in history, a joke, or the answer to an everyday question, in English, German, French, Spanish, Portuguese and Italian. Needs a free WebKnox API key (50 answers a day).",
+  "maintainer": "webknox",
+  "name": "MMM-WebKnox",
+  "url": "https://github.com/webknox/MMM-WebKnox"
+}

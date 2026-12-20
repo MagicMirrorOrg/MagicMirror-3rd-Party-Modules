@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows the current PV output of a Wifi enabled HMS Hoymiles inverter.",
+  "maintainer": "schris88 & evroom",
+  "name": "MMM-Hoymiles-Wifi",
+  "url": "https://github.com/schris88/MMM-Hoymiles-Wifi"
+}

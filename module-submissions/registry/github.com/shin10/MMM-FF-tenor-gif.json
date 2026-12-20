@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display random gifs by topic from [tenor](https://tenor.com). API key required.",
+  "maintainer": "shin10",
+  "name": "MMM-FF-tenor-gif",
+  "url": "https://github.com/shin10/MMM-FF-tenor-gif"
+}

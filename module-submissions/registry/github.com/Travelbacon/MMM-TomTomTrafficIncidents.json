@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Shows on a TomTom map of your location the current traffic and actual traffic incidents like crashes and road construction. You can choose if you want traffic delay/jam or traffic speed/flow to be displayed.",
+  "maintainer": "travelbacon",
+  "name": "MMM-TomTomTrafficIncidents",
+  "url": "https://github.com/Travelbacon/MMM-TomTomTrafficIncidents"
+}

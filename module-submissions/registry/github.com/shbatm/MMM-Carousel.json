@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Create dynamic slideshows of your modules. Switch between different screens automatically or manually, organize modules by position, or build custom slide layouts. Great for small screens or information-rich setups.",
+  "maintainer": "shbatm & KristjanESPERANTO",
+  "name": "MMM-Carousel",
+  "url": "https://github.com/shbatm/MMM-Carousel"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Shows shared iCal (.ics) calendars as a full-screen month wall calendar for digital signage.",
+  "maintainer": "Ryuto-dev",
+  "name": "MMM-CalendarforSignage",
+  "url": "https://github.com/Ryuto-dev/MMM-CalendarforSignage"
+}

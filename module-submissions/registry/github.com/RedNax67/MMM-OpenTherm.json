@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display information from your OpenTherm gateway.",
+  "maintainer": "RedNax67",
+  "name": "MMM-OpenTherm",
+  "url": "https://github.com/RedNax67/MMM-OpenTherm"
+}

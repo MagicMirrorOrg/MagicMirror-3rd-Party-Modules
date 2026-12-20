@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Create schedules to control when other modules are shown, hidden or dimmed and to send notifications to other modules.",
+  "maintainer": "ianperrin",
+  "name": "MMM-ModuleScheduler",
+  "url": "https://github.com/ianperrin/MMM-ModuleScheduler"
+}

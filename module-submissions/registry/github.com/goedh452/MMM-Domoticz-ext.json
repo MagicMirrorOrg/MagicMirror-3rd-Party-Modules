@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "A highly configurable module for displaying domoticz information and performing actions on Domoticz.",
+  "maintainer": "goedh452",
+  "name": "MMM-Domoticz-ext",
+  "url": "https://github.com/goedh452/MMM-Domoticz-ext",
+  "outdated": "Abandoned. Repo has been archived at 2023-07-05."
+}

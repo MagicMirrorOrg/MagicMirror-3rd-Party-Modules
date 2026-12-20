@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "The module displays oil prices for the current year based on Chart.js and the API of heizoel24.de.",
+  "maintainer": "Eckonator",
+  "name": "MMM-Oelpreise",
+  "url": "https://github.com/eckonator/MMM-Oelpreise"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays the current and forecasted UV Index for a given location given its longitude and latitude. It requires a free API token from <https://www.openuv.io/>.",
+  "maintainer": "rsperezn",
+  "name": "MMM-UVIndex",
+  "url": "https://bitbucket.org/rsperezn/mmm-uvindex"
+}

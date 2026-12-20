@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Monitor your system logs, application logs, or any text file with live updates and beautiful log-level color coding.",
+  "maintainer": "schlomm",
+  "name": "MMM-LogfileViewer",
+  "url": "https://github.com/schlomm/MMM-LogfileViewer"
+}

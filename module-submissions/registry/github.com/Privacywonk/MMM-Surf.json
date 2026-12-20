@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "A module that displays weather conditions, water temp, tides, and [Magicseaweed](https://magicseaweed.com) forecast for your favorite spot.",
+  "maintainer": "Privacywonk",
+  "name": "MMM-Surf",
+  "url": "https://github.com/Privacywonk/MMM-Surf",
+  "outdated": "Deprecated. DarkSky API no longer works since 2023-03-31."
+}

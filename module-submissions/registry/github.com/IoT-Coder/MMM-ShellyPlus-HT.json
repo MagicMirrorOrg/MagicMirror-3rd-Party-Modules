@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display data from Shelly+ HT sensor. Forked from Shelly-HT for Gen2 device Shelly Plus HT.",
+  "maintainer": "IoT-Coder",
+  "name": "MMM-ShellyPlus-HT",
+  "url": "https://github.com/IoT-Coder/MMM-ShellyPlus-HT"
+}

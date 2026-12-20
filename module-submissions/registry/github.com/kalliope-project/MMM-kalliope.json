@@ -1,0 +1,7 @@
+{
+  "category": "Voice Control",
+  "description": "Control MM from Kalliope assistant.",
+  "maintainer": "sispheor",
+  "name": "MMM-kalliope",
+  "url": "https://github.com/kalliope-project/MMM-kalliope"
+}

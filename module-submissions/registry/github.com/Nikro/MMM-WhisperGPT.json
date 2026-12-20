@@ -1,0 +1,7 @@
+{
+  "category": "Voice Control",
+  "description": "Adds a personal ChatGPT (3.5) voice-controlled (through PicoVoice, Whisper, Mimic3) assistant.",
+  "maintainer": "Nikro",
+  "name": "MMM-WhisperGPT",
+  "url": "https://github.com/Nikro/MMM-WhisperGPT"
+}

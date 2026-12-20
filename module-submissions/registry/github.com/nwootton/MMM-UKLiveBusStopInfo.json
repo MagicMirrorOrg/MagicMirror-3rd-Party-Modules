@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays LIVE UK information about a specific bus stop and the routes that serve it.",
+  "maintainer": "nwootton",
+  "name": "MMM-UKLiveBusStopInfo",
+  "url": "https://github.com/nwootton/MMM-UKLiveBusStopInfo"
+}

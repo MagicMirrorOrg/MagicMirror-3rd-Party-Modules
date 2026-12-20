@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display energy flows of a Fronius inverter using intuitive gauges and flow lines.",
+  "maintainer": "ChrisF1976",
+  "name": "MMM-FroniusSolar2",
+  "url": "https://github.com/ChrisF1976/MMM-FroniusSolar2"
+}

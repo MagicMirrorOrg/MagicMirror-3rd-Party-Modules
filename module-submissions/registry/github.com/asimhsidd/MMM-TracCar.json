@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Track moving objects through Traccar.org APIs on google maps. This is based on a websocket connection to the Traccar.org server over which the locations of all the registered users are received upon any update. Not only the markers are updated but also the map's center & zoom level. All online users have a green icon, rest are red. Error handling is built in too.",
+  "maintainer": "asimhsidd",
+  "name": "MMM-TracCar",
+  "url": "https://github.com/asimhsidd/MMM-TracCar"
+}

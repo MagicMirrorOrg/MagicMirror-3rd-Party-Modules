@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays the live health of the host running your local LLMs — GPU utilization & power, unified memory, [Ollama](https://ollama.com/) resident models + VRAM, and [Hermes](https://github.com/NousResearch/hermes-agent) process status.",
+  "maintainer": "Corey Caverly",
+  "name": "MMM-OllamaHostMonitor",
+  "url": "https://github.com/coreycaverly/MMM-OllamaHostMonitor"
+}

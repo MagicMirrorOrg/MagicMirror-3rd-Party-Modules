@@ -1,0 +1,7 @@
+{
+  "category": "Health",
+  "description": "Displays real-time baby tracking data from Baby Buddy: last feeding, sleep, diaper changes, and active timers. Supports multiple children with an auto-cycling carousel.",
+  "maintainer": "jualfoar",
+  "name": "MMM-BabyBuddy",
+  "url": "https://github.com/jualfoar/MMM-BabyBuddy"
+}

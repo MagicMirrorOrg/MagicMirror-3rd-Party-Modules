@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display a shopping list and interact with it using MMM-GoogleAssistant.",
+  "maintainer": "miguelrflor",
+  "name": "MMM-ShoppingList",
+  "url": "https://github.com/miguelrflor/MMM-ShoppingList",
+  "outdated": "Deprecated. MMM-GoogleAssistant doesn't work anymore."
+}

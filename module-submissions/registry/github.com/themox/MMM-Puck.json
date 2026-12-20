@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Basic [Puck.js](https://www.puck-js.com/) bluetooth button integration with your mirror.",
+  "maintainer": "themox",
+  "name": "MMM-Puck",
+  "url": "https://github.com/themox/MMM-Puck"
+}

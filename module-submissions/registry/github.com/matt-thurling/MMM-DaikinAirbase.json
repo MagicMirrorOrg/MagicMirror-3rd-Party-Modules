@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Forked from MMM-Daikin to work with Daikin Airbase controllers (wifi air conditioner controllers used in Australia/New Zealand regions).",
+  "maintainer": "matt-thurling",
+  "name": "MMM-DaikinAirbase",
+  "url": "https://github.com/matt-thurling/MMM-DaikinAirbase"
+}

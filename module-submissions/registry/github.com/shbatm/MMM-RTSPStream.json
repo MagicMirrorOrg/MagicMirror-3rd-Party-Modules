@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show RTSP video stream(s) from one or more security cameras.",
+  "maintainer": "shbatm & KristjanESPERANTO",
+  "name": "MMM-RTSPStream",
+  "url": "https://github.com/shbatm/MMM-RTSPStream"
+}

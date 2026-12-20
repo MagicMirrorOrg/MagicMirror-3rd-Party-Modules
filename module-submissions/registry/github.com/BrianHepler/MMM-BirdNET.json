@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "Display submissions to BirdNET, Cornell University's machine learning project to identify birds by their song.",
+  "maintainer": "Brian Hepler",
+  "name": "MMM-BirdNET",
+  "url": "https://github.com/BrianHepler/MMM-BirdNET"
+}

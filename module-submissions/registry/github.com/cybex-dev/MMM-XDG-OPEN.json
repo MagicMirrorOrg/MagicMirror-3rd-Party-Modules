@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Opens a file, URL, etc using default applications for a particular MIME, all done by using the [Notification Mechanism](https://github.com/MagicMirrorOrg/MagicMirror/wiki/notifications).",
+  "maintainer": "cybex-dev",
+  "name": "MMM-Xdg-Open",
+  "url": "https://github.com/cybex-dev/MMM-XDG-OPEN"
+}

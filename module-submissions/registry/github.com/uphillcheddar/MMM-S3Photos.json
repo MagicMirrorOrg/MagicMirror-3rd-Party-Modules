@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays image & video files from AWS S3, comes with setup script to set up AWS resources. Addtional features include, attributation labels, video autoplay with optional mute, and various layout options. <br> Supported Formats: <br>- Video: MP4, WebM, OGG, MOV, AVI, MKV, M4V. <br>- Images: JPG, JPEG, PNG, GIF, WebP",
+  "maintainer": "uphillcheddar",
+  "name": "MMM-S3Photos",
+  "url": "https://github.com/uphillcheddar/MMM-S3Photos"
+}

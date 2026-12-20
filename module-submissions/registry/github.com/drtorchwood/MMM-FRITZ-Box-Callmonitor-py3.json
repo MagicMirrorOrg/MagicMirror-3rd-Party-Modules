@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "FRITZ!Box Callmonitor. Display an alert when someone is calling and offers a call history.",
+  "maintainer": "drtorchwood",
+  "name": "MMM-FRITZ-Box-Callmonitor-py3",
+  "url": "https://github.com/drtorchwood/MMM-FRITZ-Box-Callmonitor-py3"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Load iCloud addressbook and provide birthday iCal feed for calendar module and addressbook for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor).",
+  "maintainer": "Bitte-ein-Bit",
+  "name": "MMM-iCloud-Client",
+  "url": "https://github.com/bitte-ein-bit/MMM-iCloud-Client"
+}

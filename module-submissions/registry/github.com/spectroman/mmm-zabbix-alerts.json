@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show the status of triggers from Zabbix via API calls.",
+  "maintainer": "Spectroman",
+  "name": "mmm-zabbix-alerts",
+  "url": "https://github.com/spectroman/mmm-zabbix-alerts"
+}

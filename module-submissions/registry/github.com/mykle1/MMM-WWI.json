@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Nope! Not World War I. It's **Weather Without Icons**. Up to the minute weather. Full weather information, yet a small footprint.",
+  "maintainer": "Mykle1",
+  "name": "MMM-WWI",
+  "url": "https://github.com/mykle1/MMM-WWI",
+  "outdated": "Deprecated. DarkSky API no longer works since 2023-03-31."
+}

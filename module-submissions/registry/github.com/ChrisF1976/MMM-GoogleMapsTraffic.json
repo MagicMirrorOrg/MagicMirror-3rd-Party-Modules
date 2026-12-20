@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays a Google map, centred at provided coordinates, with traffic information.",
+  "maintainer": "ChrisF1976",
+  "name": "MMM-GoogleMapsTraffic",
+  "url": "https://github.com/ChrisF1976/MMM-GoogleMapsTraffic"
+}

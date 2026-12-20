@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays current or upcoming Pokemon GO Events. Event data is scraped from [LeekDuck](https://www.leekduck.com/events).",
+  "maintainer": "bigfoott",
+  "name": "MMM-PokemonGOEvents",
+  "url": "https://github.com/bigfoott/MMM-PokemonGOEvents"
+}

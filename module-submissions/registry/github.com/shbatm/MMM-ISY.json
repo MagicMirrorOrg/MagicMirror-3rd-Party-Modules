@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display status of lights and variables on a floor plan connected to an ISY-994i Device.",
+  "maintainer": "shbatm",
+  "name": "MMM-ISY",
+  "url": "https://github.com/shbatm/MMM-ISY"
+}

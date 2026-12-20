@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Displays the ETA of San Francisco's MUNI Bus and Rail systems based on the given stops and routes.",
+  "maintainer": "vikramraja1995",
+  "name": "MMM-SFMuniBusTimes",
+  "url": "https://github.com/vikramraja1995/MMM-SFMuniBusTimes",
+  "outdated": "Abandoned. The API used no longer works, there is a new API but the developer no longer seems to be active."
+}

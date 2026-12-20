@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "CalDav Parser to convert to iCal format.",
+  "maintainer": "MMRIZE",
+  "name": "MMM-CalDAV",
+  "url": "https://github.com/MMRIZE/MMM-CalDAV"
+}

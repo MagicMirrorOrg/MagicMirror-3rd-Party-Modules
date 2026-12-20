@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Shows trains and other public transports for a configured ÖBB-Station.",
+  "maintainer": "Michael Scharl",
+  "name": "MMM-oebb-station-board",
+  "url": "https://github.com/mscharl/MMM-oebb-station-board"
+}

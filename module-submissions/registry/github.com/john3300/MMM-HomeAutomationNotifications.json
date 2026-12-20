@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays notifications sent with a simple HTTP POST request.",
+  "maintainer": "john3300",
+  "name": "MMM-HomeAutomationNotifications",
+  "url": "https://github.com/john3300/MMM-HomeAutomationNotifications"
+}

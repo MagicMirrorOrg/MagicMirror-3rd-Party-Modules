@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Post announcements to your mirror from a designated Slack channel.",
+  "maintainer": "Hacker Home MTV",
+  "name": "MMM-SlackAnnouncements",
+  "url": "https://github.com/Monkeyanator/MMM-SlackAnnouncements"
+}

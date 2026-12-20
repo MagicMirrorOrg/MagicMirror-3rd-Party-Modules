@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show an icon according to a MagicMirror² notification.",
+  "maintainer": "wiedsee",
+  "name": "MMM-IconDisplayer",
+  "url": "https://github.com/wiedsee/MMM-IconDisplayer"
+}

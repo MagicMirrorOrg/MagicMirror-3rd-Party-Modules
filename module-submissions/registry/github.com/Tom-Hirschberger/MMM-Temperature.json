@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display tempature, humdity, and more of DHT11, DHT22, BMT280, HTU21, DS18B20 or other sensors.",
+  "maintainer": "Tom-Hirschberger",
+  "name": "MMM-Temperature",
+  "url": "https://github.com/Tom-Hirschberger/MMM-Temperature"
+}

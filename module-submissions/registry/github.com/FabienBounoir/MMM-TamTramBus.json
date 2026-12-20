@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Montpellier (France) trams and buses (TaM): real-time departures with a picture of the vehicle coming, line disruptions, and saved journeys with the time to leave home. No API key, no dependencies.",
+  "maintainer": "FabienBounoir",
+  "name": "MMM-TamTramBus",
+  "url": "https://github.com/FabienBounoir/MMM-TamTramBus"
+}

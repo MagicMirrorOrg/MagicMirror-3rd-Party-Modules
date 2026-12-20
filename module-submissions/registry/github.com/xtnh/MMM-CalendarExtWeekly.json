@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Shows your calendar events in week columns (the current week and the following ones, side by side). Works with the default `calendar` module.",
+  "maintainer": "xtnh",
+  "name": "MMM-CalendarExtWeekly",
+  "url": "https://github.com/xtnh/MMM-CalendarExtWeekly"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Weather designed for bottom bar position, now using the OpenWeather API.",
+  "maintainer": "Mykle1",
+  "name": "MMM-BMW-OW",
+  "url": "https://github.com/mykle1/MMM-BMW-OW",
+  "outdated": "Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'."
+}

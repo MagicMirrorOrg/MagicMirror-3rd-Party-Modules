@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Hero weather card: large condition icon overlapping the temperature, right-aligned location header and a horizontal 5-day forecast. Ships MIT Meteocons, supports custom icon packs. Requires a free OpenWeather API key.",
+  "maintainer": "ago1776",
+  "name": "MMM-WeatherHero",
+  "url": "https://github.com/ago1776/MMM-WeatherHero"
+}

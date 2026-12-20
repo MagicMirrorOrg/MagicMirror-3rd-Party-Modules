@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Directly cast from the MagicMirror² server to a chromecast.",
+  "maintainer": "flo80",
+  "name": "MMM-chromecast",
+  "url": "https://github.com/flo80/MMM-chromecast"
+}

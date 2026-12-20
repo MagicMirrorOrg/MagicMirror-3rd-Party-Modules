@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays departure information for public transportation in Germany and some other European countries. The [hafas-client](https://github.com/public-transport/hafas-client) is used to query the information. The interface of the Deutsche Bahn is used as standard, this includes most of the local networks with buses, trams, etc. However, [other hafas interfaces](https://github.com/public-transport/hafas-client/blob/main/p/readme.md) can also be used.",
+  "maintainer": "KristjanESPERANTO",
+  "name": "MMM-PublicTransportHafas",
+  "url": "https://github.com/KristjanESPERANTO/MMM-PublicTransportHafas"
+}

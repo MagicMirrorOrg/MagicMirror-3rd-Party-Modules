@@ -1,0 +1,7 @@
+{
+  "category": "Finance",
+  "description": "Display market indices using (free) Yahoo Finance API.",
+  "maintainer": "thess",
+  "name": "MMM-MktIndex",
+  "url": "https://github.com/thess/MMM-MktIndex"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Voice Control",
+  "description": "Modular, offline-first voice assistant for MagicMirror² processes the user input using AI running locally or cloud.",
+  "maintainer": "rahil234",
+  "name": "MMM-Assistant",
+  "url": "https://github.com/rahil234/MMM-Assistant"
+}

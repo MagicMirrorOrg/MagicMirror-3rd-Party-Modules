@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Shows flights overhead using OpenSky API.",
+  "maintainer": "Jcurrie314",
+  "name": "MMM-FlightsOverhead",
+  "url": "https://github.com/Jcurrie314/MMM-FlightsOverhead"
+}

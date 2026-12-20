@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Compact family agenda on top of the default calendar module — events grouped by day with semantic emojis, participant avatars and optional per-event weather (needs an OpenWeather API key).",
+  "maintainer": "ago1776",
+  "name": "MMM-FamilyAgenda",
+  "url": "https://github.com/ago1776/MMM-FamilyAgenda"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Get the Air Quality Index (AQI) using the World Air Quality Index project API.",
+  "maintainer": "ryck",
+  "name": "MMM-AQI",
+  "url": "https://github.com/ryck/MMM-AQI"
+}

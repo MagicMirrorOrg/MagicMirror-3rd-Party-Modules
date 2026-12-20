@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display current and upcoming Octopus Agile electricity prices, with alerts when power is free or unusually expensive.",
+  "maintainer": "bdavj",
+  "name": "MMM-AgileGlance",
+  "url": "https://github.com/bdavj/MMM-AgileGlance"
+}

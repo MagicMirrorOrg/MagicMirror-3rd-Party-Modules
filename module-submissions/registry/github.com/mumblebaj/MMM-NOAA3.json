@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Different providers for users to choose from. Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set.",
+  "maintainer": "mumblebaj",
+  "name": "MMM-NOAA3",
+  "url": "https://github.com/mumblebaj/MMM-NOAA3"
+}

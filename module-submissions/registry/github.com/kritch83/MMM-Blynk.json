@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays Blynk values (datastreams). Supports multiple devices/pins but only receives data to display... for now.",
+  "maintainer": "kritch83",
+  "name": "MMM-Blynk",
+  "url": "https://github.com/kritch83/MMM-Blynk"
+}

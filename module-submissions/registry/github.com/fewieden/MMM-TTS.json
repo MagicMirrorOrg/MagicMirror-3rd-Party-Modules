@@ -1,0 +1,7 @@
+{
+  "category": "Voice Control",
+  "description": "Offline Text-To-Speech based on festival.",
+  "maintainer": "fewieden",
+  "name": "MMM-TTS",
+  "url": "https://github.com/fewieden/MMM-TTS"
+}

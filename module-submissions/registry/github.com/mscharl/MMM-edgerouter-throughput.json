@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show the interface throughput of an Ubiquity EdgeRouter.",
+  "maintainer": "Michael Scharl",
+  "name": "MMM-edgerouter-throughput",
+  "url": "https://github.com/mscharl/MMM-edgerouter-throughput"
+}

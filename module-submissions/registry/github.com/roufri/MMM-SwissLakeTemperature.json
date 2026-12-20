@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display the water temperature of a Swiss lake at a given point.",
+  "maintainer": "roufri",
+  "name": "MMM-SwissLakeTemperature",
+  "url": "https://github.com/roufri/MMM-SwissLakeTemperature"
+}

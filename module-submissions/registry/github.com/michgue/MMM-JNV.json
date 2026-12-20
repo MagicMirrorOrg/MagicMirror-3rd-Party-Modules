@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Station monitor for the Jena/Germany local transport (JNV) bus and tram.",
+  "maintainer": "michgue",
+  "name": "MMM-JNV",
+  "url": "https://github.com/michgue/MMM-JNV"
+}

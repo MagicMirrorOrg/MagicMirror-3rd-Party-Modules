@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "HomeAssistant frontend module using HA REST API, including Light, Switch, Sensor.",
+  "maintainer": "zuo000",
+  "name": "MMM-HomeAssistant",
+  "url": "https://github.com/zuo000/MMM-HomeAssistant"
+}

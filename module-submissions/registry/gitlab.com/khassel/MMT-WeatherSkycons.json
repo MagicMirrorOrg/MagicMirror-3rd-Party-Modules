@@ -1,0 +1,7 @@
+{
+  "category": "Weather Themes",
+  "description": "Weather module theme which uses [skycons](https://github.com/maxdow/skycons).",
+  "maintainer": "karsten13",
+  "name": "MMT-WeatherSkycons",
+  "url": "https://gitlab.com/khassel/MMT-WeatherSkycons"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Displays GitHub repository information.",
+  "maintainer": "fpfuetsch",
+  "name": "MMM-GitHub-Monitor",
+  "url": "https://github.com/fpfuetsch/MMM-GitHub-Monitor"
+}

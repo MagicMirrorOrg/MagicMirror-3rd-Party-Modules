@@ -1,0 +1,7 @@
+{
+  "category": "Sports",
+  "description": "Displays current and upcoming pro matches in different e-sport games from Liquipedia (dota2, cs, lol etc).",
+  "maintainer": "buxxi",
+  "name": "MMM-Liquipedia-Matches",
+  "url": "https://github.com/buxxi/MMM-Liquipedia-Matches"
+}

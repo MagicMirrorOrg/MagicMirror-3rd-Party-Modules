@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Display internet connection status.",
+  "maintainer": "SheyaBernstein",
+  "name": "MMM-connection-status",
+  "url": "https://github.com/sheyabernstein/MMM-connection-status"
+}

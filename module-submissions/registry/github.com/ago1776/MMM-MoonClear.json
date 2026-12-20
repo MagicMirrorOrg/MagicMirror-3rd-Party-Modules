@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Clean comic moon phase with sunrise/sunset flanking the moon (SunCalc, no API key).",
+  "maintainer": "ago1776",
+  "name": "MMM-MoonClear",
+  "url": "https://github.com/ago1776/MMM-MoonClear"
+}

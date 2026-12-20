@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Controlling an RGB-LED strip around a smart mirror with or without touch input. It provides features for static background lighting, highly customizable effects on notifications and party lighting.",
+  "maintainer": "RaspiManu",
+  "name": "MMM-FrameLight",
+  "url": "https://github.com/RaspiManu/MMM-FrameLight"
+}

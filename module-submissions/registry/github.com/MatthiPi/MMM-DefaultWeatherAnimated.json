@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Adds animated icons and changes layout of default weather plugin.",
+  "maintainer": "MatthiPi",
+  "name": "MMM-DefaultWeatherAnimated",
+  "url": "https://github.com/MatthiPi/MMM-DefaultWeatherAnimated"
+}

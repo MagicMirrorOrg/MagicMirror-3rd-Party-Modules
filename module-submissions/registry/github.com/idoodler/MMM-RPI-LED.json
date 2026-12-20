@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Control the built in LEDs of your Raspberry Pi.",
+  "maintainer": "idoodler",
+  "name": "MMM-RPI-LED",
+  "url": "https://github.com/idoodler/MMM-RPI-LED"
+}

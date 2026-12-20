@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "A polished month-view calendar module that connects directly to Google Calendar via iCal URL.",
+  "maintainer": "johnster000",
+  "name": "MMM-MyGCalendar",
+  "url": "https://github.com/johnster000/MMM-MyGCalendar"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "UniFi Protect: live camera video (fMP4/MSE), motion and doorbell alerts, smart (AI) detection events. Auth, WebSockets, and streaming run in node_helper.js on the mirror; the browser gets video segments, snapshots, and notifications.",
+  "maintainer": "awestley",
+  "name": "MMM-UniFiProtect",
+  "url": "https://github.com/awestley/MMM-UniFiProtect"
+}

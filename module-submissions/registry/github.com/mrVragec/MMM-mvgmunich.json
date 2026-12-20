@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Displays the public transport information for Munich - Germany.",
+  "maintainer": "mrVragec",
+  "name": "MMM-mvgmunich",
+  "url": "https://github.com/mrVragec/MMM-mvgmunich",
+  "outdated": "Abandoned. Doesnt' work anymore. No reactions to issues and PRs since years."
+}

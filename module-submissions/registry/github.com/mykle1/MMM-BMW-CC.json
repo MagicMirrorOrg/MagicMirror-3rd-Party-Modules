@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Weather designed for bottom bar position, now using the ClimaCell API.",
+  "maintainer": "Mykle1",
+  "name": "MMM-BMW-CC",
+  "url": "https://github.com/mykle1/MMM-BMW-CC",
+  "outdated": "Abandoned. The API endpoint changed. This module needs updated, but the author is inactive."
+}

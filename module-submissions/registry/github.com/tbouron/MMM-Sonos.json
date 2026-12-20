@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display playing tracks on your Sonos network.",
+  "maintainer": "tbouron",
+  "name": "MMM-Sonos",
+  "url": "https://github.com/tbouron/MMM-Sonos"
+}

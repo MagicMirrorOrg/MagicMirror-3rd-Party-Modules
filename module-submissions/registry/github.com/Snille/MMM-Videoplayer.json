@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Play a video file (from local folder or internet) in any region. The module will pause the video when hidden and resume when shown. You can also pause and play by using notifications.",
+  "maintainer": "Snille",
+  "name": "MMM-Videoplayer",
+  "url": "https://github.com/Snille/MMM-Videoplayer"
+}

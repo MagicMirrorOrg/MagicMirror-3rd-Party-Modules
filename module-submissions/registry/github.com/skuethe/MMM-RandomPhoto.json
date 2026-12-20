@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Load a random photo from picsum. Originally by diego-vieira, now with support for local paths and NextCloud shares.",
+  "maintainer": "skuethe",
+  "name": "MMM-RandomPhoto",
+  "url": "https://github.com/skuethe/MMM-RandomPhoto"
+}

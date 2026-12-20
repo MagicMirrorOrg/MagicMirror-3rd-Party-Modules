@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display when and which type of trash will be collected by Dutch garbage service ROVA.",
+  "maintainer": "jeroenpeters1986",
+  "name": "MMM-ROVA-trashcalendar",
+  "url": "https://github.com/jeroenpeters1986/MMM-ROVA-trashcalendar"
+}

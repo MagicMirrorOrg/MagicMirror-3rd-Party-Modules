@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Show jokes from the JokeAPI.",
+  "maintainer": "Kreshnik",
+  "name": "MMM-JokeAPI",
+  "url": "https://github.com/Kreshnik/MMM-JokeAPI"
+}

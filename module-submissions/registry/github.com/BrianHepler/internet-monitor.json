@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display internet statistics such as strength and speed information.",
+  "maintainer": "BrianHepler",
+  "name": "internet-monitor",
+  "url": "https://github.com/BrianHepler/internet-monitor"
+}

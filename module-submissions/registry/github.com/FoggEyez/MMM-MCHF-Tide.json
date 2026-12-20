@@ -1,0 +1,7 @@
+{
+  "category": "Finance",
+  "description": "US economic releases via FRED with clear reporting periods; requires Python 3. Public preview.",
+  "maintainer": "FoggEyez",
+  "name": "MMM-MCHF-Tide",
+  "url": "https://github.com/FoggEyez/MMM-MCHF-Tide"
+}

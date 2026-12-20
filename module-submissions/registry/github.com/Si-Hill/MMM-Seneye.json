@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Connects to the Seneye Aquarium Monitor API and displays water parameters from the most recent test data.",
+  "maintainer": "Si-Hill",
+  "name": "MMM-Seneye",
+  "url": "https://github.com/Si-Hill/MMM-Seneye"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display data from 1 Shelly HT sensor.",
+  "maintainer": "Medve",
+  "name": "Shelly-HT",
+  "url": "https://github.com/Medve01/Shelly-HT"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Ever wonder just how often mankind is launching things into space? Once a year? Twice? WRONG! On a daily basis. Often, several times a day! Don’t believe it? Neither did I.",
+  "maintainer": "Mykle1",
+  "name": "MMM-Launch",
+  "url": "https://github.com/mykle1/MMM-Launch",
+  "outdated": "Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'."
+}

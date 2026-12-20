@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Fetches and displays event information using the SerpAPI to search for events based on a given query.",
+  "maintainer": "ChrisF1976",
+  "name": "MMM-EventSearch",
+  "url": "https://github.com/ChrisF1976/MMM-EventSearch"
+}

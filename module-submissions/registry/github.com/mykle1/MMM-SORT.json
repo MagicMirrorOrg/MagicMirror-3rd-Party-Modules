@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Static Or Rotating Tides module. Replaces/combines MMM-SimpleTides and MMM-StaticTides.",
+  "maintainer": "Mykle1",
+  "name": "MMM-SORT",
+  "url": "https://github.com/mykle1/MMM-SORT",
+  "outdated": "Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'."
+}

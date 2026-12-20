@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Real-time bus tracking for NJ Transit.",
+  "maintainer": "dimitrystd",
+  "name": "MMM-NJTransit",
+  "url": "https://github.com/dimitrystd/MMM-NJTransit",
+  "outdated": "Deprecated. Old API doesn't work anymore. There is a new API, but it's not clear if keys are available. 2023-12-01."
+}

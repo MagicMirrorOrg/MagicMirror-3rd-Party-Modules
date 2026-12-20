@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "This module gets real time arrival predictions for specifc stops using the TfL API.",
+  "maintainer": "MMM-TFL-Arrivals",
+  "name": "MMM-TFL-Arrivals",
+  "url": "https://github.com/ryck/MMM-TFL-Arrivals"
+}

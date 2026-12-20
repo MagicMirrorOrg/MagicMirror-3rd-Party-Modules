@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display my tesla status using data from firebase realtime database.",
+  "maintainer": "aduyng",
+  "name": "MMM-TeslaStatus",
+  "url": "https://github.com/aduyng/MMM-TeslaStatus"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display a count down to a date/event.",
+  "maintainer": "boazarad",
+  "name": "MMM-CountDown",
+  "url": "https://github.com/boazarad/MMM-CountDown",
+  "outdated": "Abandoned. No reactions to issues since years. Seems not to work anymore. Try MMM-CountDown by daterrell instead."
+}

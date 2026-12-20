@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "A Weather module and standalone provider for a Personal Weather Station at [Weather Underground](https://www.wunderground.com).",
+  "maintainer": "msimon360",
+  "name": "MMM-PWSWeather",
+  "url": "https://github.com/msimon360/MMM-PWSWeather"
+}

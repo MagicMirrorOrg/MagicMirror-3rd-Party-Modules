@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display your photovoltaic statistics from neoom.",
+  "maintainer": "Martin Loidolt",
+  "name": "MMM-neoomAPI",
+  "url": "https://github.com/MartinLoidolt/MMM-neoomAPI"
+}

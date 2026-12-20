@@ -1,0 +1,7 @@
+{
+  "category": "Health",
+  "description": "Displays a random juice recipe daily, including the image, title, and ingredients.",
+  "maintainer": "BerkSmash1984",
+  "name": "MMM-DailyJuice",
+  "url": "https://github.com/BerkSmash1984/MMM-DailyJuice"
+}

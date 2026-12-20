@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show your System Information, like CPU Load, CPU Temp, free Memory, Uptime, IP Addresses and more.",
+  "maintainer": "HTilburgs",
+  "name": "MMM-MySystem",
+  "url": "https://github.com/htilburgs/MMM-MySystem"
+}

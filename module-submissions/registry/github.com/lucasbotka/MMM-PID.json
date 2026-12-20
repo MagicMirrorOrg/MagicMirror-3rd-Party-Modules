@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays real-time public transport departure boards from stops integrated into the PID (Prague Integrated Transport) system, using the free Golemio API.",
+  "maintainer": "lucasbotka",
+  "name": "MMM-PID",
+  "url": "https://github.com/lucasbotka/MMM-PID"
+}

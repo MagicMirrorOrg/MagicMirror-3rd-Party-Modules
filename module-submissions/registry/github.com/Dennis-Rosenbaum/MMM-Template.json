@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "A template for creating new MagicMirror² modules.",
+  "maintainer": "Dennis-Rosenbaum",
+  "name": "MMM-Template",
+  "url": "https://github.com/Dennis-Rosenbaum/MMM-Template"
+}

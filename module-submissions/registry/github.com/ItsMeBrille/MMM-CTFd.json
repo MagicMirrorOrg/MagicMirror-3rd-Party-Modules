@@ -1,0 +1,7 @@
+{
+  "category": "Sports",
+  "description": "Display live scoreboard and team standings from CTFd leaderboards.",
+  "maintainer": "ItsMeBrille",
+  "name": "MMM-CTFd",
+  "url": "https://github.com/ItsMeBrille/MMM-CTFd"
+}

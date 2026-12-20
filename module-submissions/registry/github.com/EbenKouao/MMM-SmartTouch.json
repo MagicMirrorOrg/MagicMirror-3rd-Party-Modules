@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "This module allows you to transform your MagicMirror² into a touchscreen interactive experience. This includes hiding all modules (Standby Mode) and Side Menu Option to shutdown your mirror via MagicMirror² UI.",
+  "maintainer": "EbenKouao",
+  "name": "MMM-SmartTouch",
+  "url": "https://github.com/EbenKouao/MMM-SmartTouch"
+}

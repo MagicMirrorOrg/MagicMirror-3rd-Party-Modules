@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display a QR code with a link to a local module.",
+  "maintainer": "Roger Poore",
+  "name": "MMM-QR-Remote-Link",
+  "url": "https://github.com/JasonVonKrueger/MMM-QR-Remote-Link"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Show how many minutes until the next bus(es) goes from given bus stops.",
+  "maintainer": "ottopaulsen",
+  "name": "MMM-NesteBuss",
+  "url": "https://github.com/ottopaulsen/MMM-NesteBuss"
+}

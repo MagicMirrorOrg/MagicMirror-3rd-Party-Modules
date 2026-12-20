@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "This module integrates a WH2600 System to display several statistics like temperature and humidity for all registered sensors, wind data, UV index and rain data.",
+  "maintainer": "st3v0rr",
+  "name": "MMM-WH2600",
+  "url": "https://github.com/st3v0rr/MMM-WH2600"
+}

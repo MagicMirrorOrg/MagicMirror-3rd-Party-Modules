@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display upcoming collection dates from the official garbage collection of AHA (Zweckverband Abfallwirtschaft Region Hannover/Germany).",
+  "maintainer": "ehrenberg",
+  "name": "MMM-AhaAbfuhr",
+  "url": "https://github.com/ehrenberg/MMM-AhaAbfuhr"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Play 5 Card Stud Poker against your mirror.",
+  "maintainer": "Mykle1",
+  "name": "MMM-CARDS",
+  "url": "https://github.com/mykle1/MMM-CARDS",
+  "outdated": "Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'."
+}

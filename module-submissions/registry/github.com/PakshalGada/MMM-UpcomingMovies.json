@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays upcoming movies using TMDB API.",
+  "maintainer": "PakshalGada",
+  "name": "MMM-UpcomingMovies",
+  "url": "https://github.com/PakshalGada/MMM-UpcomingMovies"
+}

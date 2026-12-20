@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Presents appropriate outfit depending on current outside temperature received from Otto Paulsen's outstanding [MQTT module](https://github.com/ottopaulsen/MMM-MQTT).",
+  "maintainer": "Lavve",
+  "name": "MMM-WeatherOutfit",
+  "url": "https://github.com/Lavve/MMM-WeatherOutfit"
+}

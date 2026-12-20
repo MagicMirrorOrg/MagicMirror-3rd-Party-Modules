@@ -1,0 +1,7 @@
+{
+  "category": "Finance",
+  "description": "Display stock prices and charts using Yahoo Finance API.",
+  "maintainer": "lavolp3",
+  "name": "MMM-AVStock",
+  "url": "https://github.com/lavolp3/MMM-AVStock"
+}

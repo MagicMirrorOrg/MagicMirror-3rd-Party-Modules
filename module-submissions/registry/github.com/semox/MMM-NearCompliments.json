@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Uses HC-SR04 sensors to measure distance and display compliments if USER_PRESENCE is detected by MMM-PIR-Sensor and user is near the MagicMirror².",
+  "maintainer": "semox",
+  "name": "MMM-NearCompliments",
+  "url": "https://github.com/semox/MMM-NearCompliments"
+}

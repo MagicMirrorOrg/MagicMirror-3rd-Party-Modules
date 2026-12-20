@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "The module builds charts to your FRÖLING pellet boiler based on data from the FRÖLING Connect API. Inspiration and code base comes from [TA2k/ioBroker.froeling](https://github.com/TA2k/ioBroker.froeling).",
+  "maintainer": "Eckonator",
+  "name": "MMM-FroelingConnect",
+  "url": "https://github.com/eckonator/MMM-FroelingConnect"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays a weekly meal menu from the [Mealie](https://mealie.io) recipe management app.",
+  "maintainer": "zanix",
+  "name": "MMM-MealieMenu",
+  "url": "https://github.com/zanix/MMM-MealieMenu"
+}

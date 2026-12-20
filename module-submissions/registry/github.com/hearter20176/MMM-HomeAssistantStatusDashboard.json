@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows a real-time status dashboard for Home Assistant entities, with visual alerting for any conditions that require attention. Uses the Home Assistant WebSocket API for near-instant state updates — no polling delay.",
+  "maintainer": "hearter20176",
+  "name": "MMM-HomeAssistantStatusDashboard",
+  "url": "https://github.com/hearter20176/MMM-HomeAssistantStatusDashboard"
+}

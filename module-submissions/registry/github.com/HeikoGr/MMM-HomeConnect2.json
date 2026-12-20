@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows status such as remaining program time of your Home Connect appliances. Based on djeriks module MMM-HomeConnect, but with headless auth workflow.",
+  "maintainer": "HeikoGr",
+  "name": "MMM-HomeConnect2",
+  "url": "https://github.com/HeikoGr/MMM-HomeConnect2"
+}

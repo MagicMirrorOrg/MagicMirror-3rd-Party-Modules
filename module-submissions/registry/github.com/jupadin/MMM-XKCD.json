@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays either the daily XKCD comic or a random XKCD comic.",
+  "maintainer": "jupadin",
+  "name": "MMM-XKCD",
+  "url": "https://github.com/jupadin/MMM-XKCD"
+}

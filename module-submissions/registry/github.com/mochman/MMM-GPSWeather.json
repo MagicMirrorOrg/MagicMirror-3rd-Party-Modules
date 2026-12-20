@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display weather from a self-updated GPS Location.",
+  "maintainer": "mochman",
+  "name": "MMM-GPSWeather",
+  "url": "https://github.com/mochman/MMM-GPSWeather",
+  "outdated": "Abandoned. Repo has been archived at 2022-02-27."
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display Soliscloud inverter data.",
+  "maintainer": "dekinet",
+  "name": "MMM-Soliscloud",
+  "url": "https://github.com/dekinet/MMM-Soliscloud"
+}

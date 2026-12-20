@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays information retreived from a D2L module for Linky.",
+  "maintainer": "lberryer",
+  "name": "MMM-D2L",
+  "url": "https://github.com/berryerlouis/MMM-D2L"
+}

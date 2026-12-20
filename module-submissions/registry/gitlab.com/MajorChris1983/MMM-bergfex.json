@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays snow reports from bergfex.at. Countries provided by bergfex.at can be configured and set.",
+  "maintainer": "MajorChris1983",
+  "name": "MMM-bergfex",
+  "url": "https://gitlab.com/MajorChris1983/MMM-bergfex"
+}

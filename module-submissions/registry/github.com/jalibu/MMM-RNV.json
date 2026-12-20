@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "A departure monitor for stations within the Rhein-Neckar-Verkehr (RNV) public traffic network.",
+  "maintainer": "jalibu & KristjanESPERANTO",
+  "name": "MMM-RNV",
+  "url": "https://github.com/jalibu/MMM-RNV"
+}

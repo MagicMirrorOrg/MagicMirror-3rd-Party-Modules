@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Weather Underground Forecast Module retrieves forecast from Weather Underground. Also adds a percentage probability of precipitation to forecast display.",
+  "maintainer": "MattLugar",
+  "name": "wuforecast",
+  "url": "https://github.com/MattLugar/wuforecast",
+  "outdated": "Deprecated. Wunderground API isn't working anymore."
+}

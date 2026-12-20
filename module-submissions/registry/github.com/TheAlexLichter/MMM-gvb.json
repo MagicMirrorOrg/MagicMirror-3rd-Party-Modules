@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display real-time departure times for GVB (Amsterdam public transport) stops.",
+  "maintainer": "TheAlexLichter",
+  "name": "MMM-gvb",
+  "url": "https://github.com/TheAlexLichter/MMM-gvb"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Gets weather watches, warnings, and advisories for user specified regions. Using alert data published by Environment Canada.",
+  "maintainer": "aSouchereau",
+  "name": "MMM-CanadianPublicWeatherAlerts",
+  "url": "https://github.com/aSouchereau/MMM-CanadianPublicWeatherAlerts"
+}

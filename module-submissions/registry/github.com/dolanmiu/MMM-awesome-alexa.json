@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Easy, hands free Amazon Alexa integration; activated, simply by saying \"Alexa\".",
+  "maintainer": "dolanmiu",
+  "name": "MMM-awesome-alexa",
+  "url": "https://github.com/dolanmiu/MMM-awesome-alexa",
+  "outdated": "Abandoned. No reactions to issues since years. The documentation currently available does not work any more ([#3398](https://github.com/MagicMirrorOrg/MagicMirror/issues/3398))."
+}

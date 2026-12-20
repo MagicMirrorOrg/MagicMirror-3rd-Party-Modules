@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Departures, estimated delays and remaining vehicle space for Washington State Ferries (WSF) sailings.",
+  "maintainer": "zchadick",
+  "name": "MMM-WaStateFerry",
+  "url": "https://github.com/zchadick/MMM-WaStateFerry"
+}

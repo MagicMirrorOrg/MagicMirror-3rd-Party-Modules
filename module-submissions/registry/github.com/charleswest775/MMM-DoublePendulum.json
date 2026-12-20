@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "Sensitive dependence: five double pendulums released 10⁻⁶ rad apart swing as one, then fan out, with a log plot of their spread.",
+  "maintainer": "Charles West",
+  "name": "MMM-DoublePendulum",
+  "url": "https://github.com/charleswest775/MMM-DoublePendulum"
+}

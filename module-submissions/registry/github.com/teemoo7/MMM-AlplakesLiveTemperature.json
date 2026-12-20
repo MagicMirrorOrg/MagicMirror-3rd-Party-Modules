@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display live temperature of a given lake in the Alps (Switzerland, Italy, France, ...). Based on [Alplakes](https://www.alplakes.eawag.ch/) API.",
+  "maintainer": "teemoo7",
+  "name": "MMM-AlplakesLiveTemperature",
+  "url": "https://github.com/teemoo7/MMM-AlplakesLiveTemperature"
+}

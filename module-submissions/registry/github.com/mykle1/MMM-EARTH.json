@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Watch the sunlit side of Earth as it rotates.",
+  "maintainer": "Mykle1",
+  "name": "MMM-EARTH",
+  "url": "https://github.com/mykle1/MMM-EARTH",
+  "outdated": "Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'."
+}

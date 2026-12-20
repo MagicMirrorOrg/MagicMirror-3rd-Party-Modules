@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display departures for public transport in Helsinki region - Finland.",
+  "maintainer": "ZakarFin",
+  "name": "mm-hsl-timetable",
+  "url": "https://github.com/ZakarFin/mm-hsl-timetable"
+}

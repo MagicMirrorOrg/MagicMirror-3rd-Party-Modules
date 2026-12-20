@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Combined Presence Detection: MQTT and PIR sensor in parallel.",
+  "maintainer": "Dr. Ralf Korell",
+  "name": "MMM-PresenceScreenControl",
+  "url": "https://github.com/rkorell/MMM-PresenceScreenControl"
+}

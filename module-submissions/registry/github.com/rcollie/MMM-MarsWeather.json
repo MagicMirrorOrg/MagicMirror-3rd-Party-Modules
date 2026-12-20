@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display current weather on Mars as provided by The {MAAS} API.",
+  "maintainer": "rcollie",
+  "name": "MMM-MarsWeather",
+  "url": "https://github.com/rcollie/MMM-MarsWeather"
+}

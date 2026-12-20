@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Sending notifications to other modules based on keys pressed.",
+  "maintainer": "ItsMeBrille",
+  "name": "MMM-Keypress",
+  "url": "https://github.com/ItsMeBrille/MMM-Keypress"
+}

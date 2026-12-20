@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Utility module that does a one-way sync of an iCloud Photos album onto your device.",
+  "maintainer": "Mark Simon",
+  "name": "MMM-iCloudPhotos",
+  "url": "https://github.com/msimon360/MMM-iCloudPhotos"
+}

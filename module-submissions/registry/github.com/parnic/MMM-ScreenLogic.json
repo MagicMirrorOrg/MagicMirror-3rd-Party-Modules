@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Read data from a Pentair ScreenLogic pool system.",
+  "maintainer": "Parnic",
+  "name": "MMM-ScreenLogic",
+  "url": "https://github.com/parnic/MMM-ScreenLogic"
+}

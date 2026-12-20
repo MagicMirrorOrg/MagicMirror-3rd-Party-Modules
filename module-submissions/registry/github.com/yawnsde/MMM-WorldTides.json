@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays low and high water time predictions for a given tide station, derived from worldtides.info.",
+  "maintainer": "yawns",
+  "name": "MMM-WorldTides",
+  "url": "https://github.com/yawnsde/MMM-WorldTides"
+}

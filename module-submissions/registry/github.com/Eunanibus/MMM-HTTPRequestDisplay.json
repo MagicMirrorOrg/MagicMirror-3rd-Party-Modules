@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display XML data from a HTTP response.",
+  "maintainer": "Eunanibus",
+  "name": "MMM-HTTPRequestDisplay",
+  "url": "https://github.com/Eunanibus/MMM-HTTPRequestDisplay",
+  "outdated": "Abandoned. No reactions to issues since years. Seems not to work anymore."
+}

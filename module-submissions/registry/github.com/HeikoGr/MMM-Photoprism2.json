@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Show pictures from Photoprism (local photo gallery). Adds Thumbnail API support and optimized resource management, such as a suspend feature, for improved performance.",
+  "maintainer": "HeikoGr",
+  "name": "MMM-Photoprism2",
+  "url": "https://github.com/HeikoGr/MMM-Photoprism2"
+}

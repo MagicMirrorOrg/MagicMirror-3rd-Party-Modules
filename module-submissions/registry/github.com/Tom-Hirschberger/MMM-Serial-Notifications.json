@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Send notifications based on messages received via one/multiple serial devices.",
+  "maintainer": "Tom-Hirschberger",
+  "name": "MMM-Serial-Notifications",
+  "url": "https://github.com/Tom-Hirschberger/MMM-Serial-Notifications"
+}

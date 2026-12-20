@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays current flights in a defined area with a map containing the plane positions.",
+  "maintainer": "karsten13",
+  "name": "MMM-Flights",
+  "url": "https://gitlab.com/khassel/MMM-Flights"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display air quality and Pollen information using data from the ambee API.<br>**Note:** API key is only available with a business email address.",
+  "maintainer": "Pierre Gode",
+  "name": "MMM-airquality",
+  "url": "https://github.com/PierreGode/MMM-airquality"
+}

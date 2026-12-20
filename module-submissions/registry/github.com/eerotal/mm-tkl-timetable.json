@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display departures for public transport in Tampere region - Finland.",
+  "maintainer": "eerotal",
+  "name": "mm-tkl-timetable",
+  "url": "https://github.com/eerotal/mm-tkl-timetable"
+}

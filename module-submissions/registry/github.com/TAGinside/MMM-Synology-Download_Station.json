@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display Synology Download Station tasks. Auto-hide when no tasks.",
+  "maintainer": "TAGinside",
+  "name": "MMM-Synology-Download_Station",
+  "url": "https://github.com/TAGinside/MMM-Synology-Download_Station"
+}

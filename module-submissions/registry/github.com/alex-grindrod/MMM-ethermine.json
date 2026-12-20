@@ -1,0 +1,7 @@
+{
+  "category": "Cryptocurrency",
+  "description": "Displays Ethereum miner rig statistics for miners on the ethermine.org mining pool.",
+  "maintainer": "alex-grindrod",
+  "name": "MMM-Ethermine",
+  "url": "https://github.com/alex-grindrod/MMM-ethermine"
+}

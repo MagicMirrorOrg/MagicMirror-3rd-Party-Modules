@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Live public transport departures for Bavaria (AVV, MVV, VGN, ...) via the Bahnland Bayern EFA API.",
+  "maintainer": "meni555",
+  "name": "MMM-EFA-Bayern",
+  "url": "https://github.com/meni555/MMM-EFA-Bayern"
+}

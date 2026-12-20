@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Display a count down to the next event from [MMM-CalendarExt2](https://github.com/MagicMirrorModules/MMM-CalendarExt2).",
+  "maintainer": "cure",
+  "name": "MMM-NextEvent",
+  "url": "https://github.com/cure/MMM-NextEvent"
+}

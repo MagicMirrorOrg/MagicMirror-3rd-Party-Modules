@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display scottish premiere league standings.",
+  "maintainer": "fewieden",
+  "name": "MMM-ScottishPremierLeague",
+  "url": "https://github.com/fewieden/MMM-ScottishPremierLeague",
+  "outdated": "Abandoned. Repo has been archived at 2020-05-09. See [MMM-MyStandings](https://github.com/dathbe/MMM-MyStandings) instead."
+}

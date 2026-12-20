@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display CO2 readings from SCD-30 sensor.",
+  "maintainer": "Yours3lf",
+  "name": "MMM-SCD-30",
+  "url": "https://github.com/Yours3lf/MMM-SCD-30"
+}

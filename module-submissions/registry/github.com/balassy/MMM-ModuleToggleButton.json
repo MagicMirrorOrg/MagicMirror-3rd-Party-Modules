@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Shows or hides other modules when a momentary push button is pressed. Useful for development and maintenance after the module is deployed.",
+  "maintainer": "balassy",
+  "name": "MMM-ModuleToggleButton",
+  "url": "https://github.com/balassy/MMM-ModuleToggleButton"
+}

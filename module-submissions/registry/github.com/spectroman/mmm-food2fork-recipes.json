@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Fetches one recipe type per day from food2fork API and display as a small menu.",
+  "maintainer": "Spectroman",
+  "name": "mmm-food2fork-recipes",
+  "url": "https://github.com/spectroman/mmm-food2fork-recipes",
+  "outdated": "Deprecated. food2fork API isn't reachable anymore."
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays the Last.fm scrobble currently playing. Supports Spotify, YouTube, Tidal, SoundCloud, MixCloud and [many others](https://www.last.fm/about/trackmymusic).",
+  "maintainer": "RineshRamadhin",
+  "name": "MMM-Lastfm",
+  "url": "https://github.com/RineshRamadhin/MMM-Lastfm"
+}

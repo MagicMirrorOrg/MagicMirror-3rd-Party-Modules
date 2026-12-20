@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Screensaver module which shuts the screen off if USER_PRESENCE is not received within specified timeout. Can be used as PIR module in combination with [MMM-GPIO-Notifications](https://github.com/Tom-Hirschberger/MMM-GPIO-Notifications).",
+  "maintainer": "Tom-Hirschberger",
+  "name": "MMM-Screen-Powersave-Notification",
+  "url": "https://github.com/Tom-Hirschberger/MMM-Screen-Powersave-Notification"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Productivity",
+  "description": "Shows your open [Albert Heijn](https://www.ah.nl) (Dutch supermarket) order with its delivery day, or your shopping list when no order is open. Read-only; uses the unofficial API of the AH app.",
+  "maintainer": "nduijvelshoff",
+  "name": "MMM-AHBoodschappen",
+  "url": "https://github.com/nduijvelshoff/MMM-AHBoodschappen"
+}

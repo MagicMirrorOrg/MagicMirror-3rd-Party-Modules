@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays your [Nest](https://www.nest.com) cameras on your MagicMirror² and gives you the option to show either live streams or constantly-updated snapshots.",
+  "maintainer": "michael5r",
+  "name": "mmm-nest-cameras",
+  "url": "https://github.com/michael5r/mmm-nest-cameras"
+}

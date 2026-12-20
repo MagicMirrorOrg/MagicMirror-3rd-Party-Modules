@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays the number of available bikes at selected stations of the Boston public bike system (Bluebikes).",
+  "maintainer": "jschless",
+  "name": "MMM-Bluebikes",
+  "url": "https://github.com/jschless/MMM-Bluebikes"
+}

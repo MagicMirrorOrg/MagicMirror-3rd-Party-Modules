@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "CrowdSec dashboard with attacker map, timeline, top countries and attack types.",
+  "maintainer": "meni555",
+  "name": "MMM-Crowdsec",
+  "url": "https://github.com/meni555/MMM-Crowdsec"
+}

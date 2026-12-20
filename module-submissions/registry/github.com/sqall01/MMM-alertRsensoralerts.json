@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Displays alertR sensor alerts on the mirror.",
+  "maintainer": "sqall01",
+  "name": "MMM-alertRsensoralerts",
+  "url": "https://github.com/sqall01/MMM-alertRsensoralerts",
+  "outdated": "Abandoned. No updates since years. But may still work."
+}

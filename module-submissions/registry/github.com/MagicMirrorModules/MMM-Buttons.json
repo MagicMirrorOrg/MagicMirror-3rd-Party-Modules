@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Allows you to enhance your setup by integrating physical buttons via GPIO. This module supports multiple buttons, each of which can be individually configured to perform different actions based on short or long presses. With configurable notifications and versatile functionality, MMM-Buttons provides a powerful way to interact with your MagicMirror².",
+  "maintainer": "KristjanESPERANTO",
+  "name": "MMM-Buttons",
+  "url": "https://github.com/MagicMirrorModules/MMM-Buttons"
+}

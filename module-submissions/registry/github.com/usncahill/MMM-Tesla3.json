@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display Tesla data directly from Tesla API. Customizable GUI based on [MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate).",
+  "maintainer": "usncahill",
+  "name": "MMM-Tesla3",
+  "url": "https://github.com/usncahill/MMM-Tesla3"
+}

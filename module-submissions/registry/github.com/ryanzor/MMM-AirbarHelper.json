@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Add touch input to your mirror using a ~$50 USB plug and play sensor.",
+  "maintainer": "Ryan Cooke",
+  "name": "MMM-AirbarHelper",
+  "url": "https://github.com/ryanzor/MMM-AirbarHelper"
+}

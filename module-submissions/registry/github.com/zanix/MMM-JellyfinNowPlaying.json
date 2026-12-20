@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Shows what is currently playing on your [Jellyfin](https://jellyfin.org) server.",
+  "maintainer": "zanix",
+  "name": "MMM-JellyfinNowPlaying",
+  "url": "https://github.com/zanix/MMM-JellyfinNowPlaying"
+}

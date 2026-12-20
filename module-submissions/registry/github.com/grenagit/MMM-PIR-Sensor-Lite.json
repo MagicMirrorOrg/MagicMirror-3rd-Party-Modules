@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Managing monitor with PIR motion sensor (automatic standby when presence isn't detected).",
+  "maintainer": "Grena",
+  "name": "MMM-PIR-Sensor-Lite",
+  "url": "https://github.com/grenagit/MMM-PIR-Sensor-Lite",
+  "outdated": "Abandoned. Repo has been archived at 2024-01-10. There seems to be [an active fork](https://github.com/hervidero/MMM-PIR-Sensor-Lite), but the clone command has not yet been adapted."
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display monitor data (online/offline detection) from <https://uptimerobot.com/>. Fork of [MMM-uptimerobot](https://github.com/mrVragec/MMM-uptimerobot) using `fetch` instead of `request`",
+  "maintainer": "kaczmar986",
+  "name": "MMM-UptimeRobot-Modern",
+  "url": "https://github.com/kaczmar986/MMM-UptimeRobot-Modern"
+}

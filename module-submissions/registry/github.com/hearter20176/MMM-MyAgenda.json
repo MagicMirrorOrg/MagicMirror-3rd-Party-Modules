@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Displays a multi-day agenda list with a liquid-glass theme, color-coded calendars, and contextual icons. It can pull events either from the core calendar module's CALENDAR_EVENTS broadcast, or fetch .ics feeds directly via its own node_helper (using [node-ical](https://www.npmjs.com/package/node-ical)).",
+  "maintainer": "hearter20176",
+  "name": "MMM-MyAgenda",
+  "url": "https://github.com/hearter20176/MMM-MyAgenda"
+}

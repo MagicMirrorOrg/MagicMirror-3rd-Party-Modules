@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display weather based on forecast API (DarkSky).",
+  "maintainer": "dmcinnes",
+  "name": "MMM-forecast-io",
+  "url": "https://github.com/dmcinnes/MMM-forecast-io",
+  "outdated": "Deprecated. DarkSky API no longer works since 2023-03-31."
+}

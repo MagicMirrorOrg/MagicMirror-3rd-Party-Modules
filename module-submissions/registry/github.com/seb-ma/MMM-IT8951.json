@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "This module communicates with a IT8951 card to display MagicMirror² on a e-ink screen using IT8951 drivers.",
+  "maintainer": "seb-ma",
+  "name": "MMM-IT8951",
+  "url": "https://github.com/seb-ma/MMM-IT8951"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "This is a new version of the weather forecast module. This one does not come as a default module. This version has been edited to allow the days of the week to span left to right, each with its own weather icon and details. Uses openweathermap.org API Key.",
+  "maintainer": "jharttech",
+  "name": "MMM-weatherforecast",
+  "url": "https://github.com/jharttech/MMM-weatherforecast",
+  "outdated": "Abandoned. The author no longer maintains this module."
+}

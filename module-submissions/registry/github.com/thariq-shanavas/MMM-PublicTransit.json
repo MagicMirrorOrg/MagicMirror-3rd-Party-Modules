@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Public transit departure times from [Transit App](https://transitapp.com/), supporting 25 countries and 800+ cities.",
+  "maintainer": "thariq-shanavas",
+  "name": "MMM-PublicTransit",
+  "url": "https://github.com/thariq-shanavas/MMM-PublicTransit"
+}

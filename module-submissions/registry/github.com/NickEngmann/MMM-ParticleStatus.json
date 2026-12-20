@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display Particle.io device data.",
+  "maintainer": "NickEngmann & yummypasta",
+  "name": "MMM-ParticleStatus",
+  "url": "https://github.com/NickEngmann/MMM-ParticleStatus"
+}

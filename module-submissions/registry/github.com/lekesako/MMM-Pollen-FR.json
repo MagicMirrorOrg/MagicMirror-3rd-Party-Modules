@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display pollen.fr information for your FR region code.",
+  "maintainer": "lekesako",
+  "name": "MMM-Pollen-FR",
+  "url": "https://github.com/lekesako/MMM-Pollen-FR"
+}

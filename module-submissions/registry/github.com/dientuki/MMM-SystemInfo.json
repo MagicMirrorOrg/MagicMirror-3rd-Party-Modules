@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Get a lot of system stats from a PC board like CPU usage, ram usage, disk usage, CPU temperature, volume, internet status and private IP and status, beside that you can configure your WiFi network to create a QR code.",
+  "maintainer": "dientuki",
+  "name": "MMM-SystemInfo",
+  "url": "https://github.com/dientuki/MMM-SystemInfo"
+}

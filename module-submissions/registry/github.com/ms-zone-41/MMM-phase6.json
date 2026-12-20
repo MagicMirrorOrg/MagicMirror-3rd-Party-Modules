@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "Display [phase6](https://www.phase-6.de/) vocabulary learning statistics (last learned, due count, learning streak) for one or more family profiles.",
+  "maintainer": "ms-zone-41",
+  "name": "MMM-phase6",
+  "url": "https://github.com/ms-zone-41/MMM-phase6"
+}

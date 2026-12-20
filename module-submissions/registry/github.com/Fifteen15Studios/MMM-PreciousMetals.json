@@ -1,0 +1,7 @@
+{
+  "category": "Finance",
+  "description": "Displays prices of select precious metals and commodities, like gold and silver. Retrieves information from API provided by [api.metals.live](https://api.metals.live).",
+  "maintainer": "Fifteen15Studios",
+  "name": "MMM-PreciousMetals",
+  "url": "https://github.com/Fifteen15Studios/MMM-PreciousMetals"
+}

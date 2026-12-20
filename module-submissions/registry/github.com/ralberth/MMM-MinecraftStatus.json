@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Player status of Minecraft server.",
+  "maintainer": "ralberth",
+  "name": "MMM-MinecraftStatus",
+  "url": "https://github.com/ralberth/MMM-MinecraftStatus",
+  "outdated": "Abandoned. No reactions to issues since years. Seems not to work anymore."
+}

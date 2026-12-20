@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Check if a YouTube channel if streaming. If it is, it plays the live stream.",
+  "maintainer": "ngnijland",
+  "name": "MMM-YouTube-Live-Stream",
+  "url": "https://github.com/ngnijland/MMM-YouTube-Live-Stream"
+}

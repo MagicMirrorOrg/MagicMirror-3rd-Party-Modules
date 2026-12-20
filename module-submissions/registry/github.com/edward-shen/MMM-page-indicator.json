@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "A helper module to display what page you're on. Intended to be used with other modules that rotate out modules.",
+  "maintainer": "edward-shen & KristjanESPERANTO",
+  "name": "MMM-page-indicator",
+  "url": "https://github.com/edward-shen/MMM-page-indicator"
+}

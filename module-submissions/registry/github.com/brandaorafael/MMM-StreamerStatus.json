@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show which streamers from your list are currently live on Twitch, Kick, and YouTube. Displays name, platform, current game/category, and live viewer count. List and card display styles.",
+  "maintainer": "brandaorafael",
+  "name": "MMM-StreamerStatus",
+  "url": "https://github.com/brandaorafael/MMM-StreamerStatus"
+}

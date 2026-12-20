@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "STIB waiting times. Re-write of danito's MMM-stib, using the official STIB API and no XML parsing.",
+  "maintainer": "bendardenne",
+  "name": "MMM-stib2",
+  "url": "https://github.com/bendardenne/MMM-stib2"
+}

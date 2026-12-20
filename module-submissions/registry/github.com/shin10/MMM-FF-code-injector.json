@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Multi purpose module to inject code and mess around with your mirror without developing a complete new module.",
+  "maintainer": "shin10",
+  "name": "MMM-FF-code-injector",
+  "url": "https://github.com/shin10/MMM-FF-code-injector"
+}

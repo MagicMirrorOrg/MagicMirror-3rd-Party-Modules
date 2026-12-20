@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display live snapshot of Netatmo Presence and Welcome cameras and an events timeline of all your Netatmo Presence cameras.",
+  "maintainer": "AgP42",
+  "name": "MMM-Netatmo-Presence",
+  "url": "https://github.com/AgP42/MMM-Netatmo-Presence"
+}

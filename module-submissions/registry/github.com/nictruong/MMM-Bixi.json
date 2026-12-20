@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays the number of available bikes and electric bikes on any Bixi stations in Montreal.",
+  "maintainer": "Nicolas Truong",
+  "name": "MMM-Bixi",
+  "url": "https://github.com/nictruong/MMM-Bixi"
+}

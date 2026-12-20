@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display information published by the FAA on delays and weather conditions at some US airports.",
+  "maintainer": "nigel-daniels",
+  "name": "MMM-FAA-Delay",
+  "url": "https://github.com/nigel-daniels/MMM-FAA-Delay",
+  "outdated": "Deprecated. API changed (look at issue 3)."
+}

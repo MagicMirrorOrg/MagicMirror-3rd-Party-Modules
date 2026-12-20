@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display the status of groups or lights in your Philips Hue setup.",
+  "maintainer": "MitchSS",
+  "name": "MMM-Hue",
+  "url": "https://github.com/MitchSS/MMM-Hue"
+}

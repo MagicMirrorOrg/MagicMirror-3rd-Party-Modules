@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Amazon Alexa integration with using JavaScript only.",
+  "maintainer": "sakirtemel",
+  "name": "MMM-alexa",
+  "url": "https://github.com/sakirtemel/MMM-alexa",
+  "outdated": "Abandoned. No longer works, no reactions to issues and no updates since years."
+}

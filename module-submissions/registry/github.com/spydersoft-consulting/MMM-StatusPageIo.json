@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display incidents and component status from a StatusPage.io site.",
+  "maintainer": "Spydersoft Consulting",
+  "name": "MMM-StatusPageIo",
+  "url": "https://github.com/spydersoft-consulting/MMM-StatusPageIo"
+}

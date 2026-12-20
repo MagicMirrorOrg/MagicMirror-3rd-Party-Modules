@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays a grid simulating the [Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life).",
+  "maintainer": "raywo",
+  "name": "MMM-GameOfLife",
+  "url": "https://github.com/raywo/MMM-GameOfLife"
+}

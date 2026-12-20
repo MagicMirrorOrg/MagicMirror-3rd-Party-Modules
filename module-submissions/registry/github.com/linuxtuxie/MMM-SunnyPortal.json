@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display the current, monthly and yearly power output of your SunnyPortal Solar Panels.(<https://www.sunnyportal.com>).",
+  "maintainer": "linuxtuxie",
+  "name": "MMM-SunnyPortal",
+  "url": "https://github.com/linuxtuxie/MMM-SunnyPortal"
+}

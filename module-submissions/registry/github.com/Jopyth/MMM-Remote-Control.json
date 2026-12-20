@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Cleanly shutdown or reboot your mirror, install and configure modules, and turn your monitor on and off from a simple web page, i.e. from your smartphone.",
+  "maintainer": "Jopyth & KristjanESPERANTO",
+  "name": "MMM-Remote-Control",
+  "url": "https://github.com/Jopyth/MMM-Remote-Control"
+}

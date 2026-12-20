@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "A simple module to run a bash/terminal command on a loop, displaying stdout/stderr to screen.",
+  "maintainer": "draxiom",
+  "name": "MMM-Bash",
+  "url": "https://github.com/mathew-fleisch/MMM-Bash"
+}

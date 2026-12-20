@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays the pollen information (in table or map form) for your location based on the Google API.",
+  "maintainer": "martijndoes",
+  "name": "MMM-GPollen",
+  "url": "https://github.com/martijndoes/MMM-GPollen"
+}

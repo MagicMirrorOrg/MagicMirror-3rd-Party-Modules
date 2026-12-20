@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Display historical events from Wikipedia based on the current date using the Wikimedia API. Can display as list or newsfeed style.",
+  "maintainer": "slugmuffin",
+  "name": "MMM-OnThisDayWikiApi",
+  "url": "https://github.com/slugmuffin/MMM-OnThisDayWikiApi"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Display near-real-time Meteosat Third Generation (MTG) satellite imagery from the official EUMETView service.",
+  "maintainer": "FHFH2025",
+  "name": "MMM-Meteosat",
+  "url": "https://github.com/FHFH2025/MMM-Meteosat"
+}

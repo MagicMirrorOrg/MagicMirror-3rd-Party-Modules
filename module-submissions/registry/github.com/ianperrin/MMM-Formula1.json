@@ -1,0 +1,7 @@
+{
+  "category": "Sports",
+  "description": "Display the driver standings from the current Formula 1 season.",
+  "maintainer": "ian",
+  "name": "MMM-Formula1",
+  "url": "https://github.com/ianperrin/MMM-Formula1"
+}

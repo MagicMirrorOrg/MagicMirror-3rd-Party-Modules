@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays Hungarian public train departure times using real-time data from the \"Elvira\" service provided by the Hungarian national railway company (MÁV).",
+  "maintainer": "balassy",
+  "name": "MMM-Elvira",
+  "url": "https://github.com/balassy/MMM-Elvira"
+}

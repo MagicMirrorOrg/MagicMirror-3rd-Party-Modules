@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Grafana home-trends dashboard (Home Assistant + InfluxDB) that follows the mirror's day/night theme.",
+  "maintainer": "hearter20176",
+  "name": "MMM-GrafanaTrends",
+  "url": "https://github.com/hearter20176/MMM-GrafanaTrends"
+}

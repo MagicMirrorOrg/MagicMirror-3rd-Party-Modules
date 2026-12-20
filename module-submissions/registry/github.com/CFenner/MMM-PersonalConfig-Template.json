@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Module to version your personal config in a separate repository.",
+  "maintainer": "CFenner",
+  "name": "MMM-PersonalConfig-Template",
+  "url": "https://github.com/CFenner/MMM-PersonalConfig-Template"
+}

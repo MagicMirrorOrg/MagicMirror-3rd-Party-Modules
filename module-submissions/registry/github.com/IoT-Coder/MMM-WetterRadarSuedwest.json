@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Showing rain-radar, lightning, stormcells and warnings in a map-area of interest.",
+  "maintainer": "IoT-Coder",
+  "name": "MMM-WetterRadarSuedwest",
+  "url": "https://github.com/IoT-Coder/MMM-WetterRadarSuedwest"
+}

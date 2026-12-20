@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays HTTP POST webhook notifications on screen and supports templates for alert message formatting.",
+  "maintainer": "PJTewkesbury-GitHub",
+  "name": "MMM-WebHookAlerts",
+  "url": "https://github.com/PjTewkesbury/MMM-WebHookAlerts"
+}

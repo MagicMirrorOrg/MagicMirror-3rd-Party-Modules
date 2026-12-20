@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays information about a Massachusetts Bay Transportation Authority (MBTA) station, including upcoming arrivals and alerts and warnings.",
+  "maintainer": "edward-shen",
+  "name": "MMM-MBTA",
+  "url": "https://github.com/edward-shen/MMM-MBTA"
+}

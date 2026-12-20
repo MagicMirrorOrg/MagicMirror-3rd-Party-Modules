@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "The module connects to the API of the KOSTAL Plenticore inverter and reads the current data and brings it to the output.",
+  "maintainer": "eckonator",
+  "name": "MMM-Plenticore",
+  "url": "https://github.com/eckonator/MMM-Plenticore"
+}

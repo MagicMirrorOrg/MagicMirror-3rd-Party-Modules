@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Shows live bus and trolleybus arrival times for Athens public transport, powered by the [OASA Telematics API](https://oasa-telematics-api.readthedocs.io/en/latest/).",
+  "maintainer": "MSg",
+  "name": "MMM-OASABus",
+  "url": "https://github.com/mariosgouros/MMM-OASABus"
+}

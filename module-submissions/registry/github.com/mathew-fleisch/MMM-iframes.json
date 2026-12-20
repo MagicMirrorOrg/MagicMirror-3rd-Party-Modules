@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "A simple way to cycle through a list of iframe sources. Example shows live video sources from YouTube and other webcam sources.",
+  "maintainer": "draxiom",
+  "name": "MMM-iframes",
+  "url": "https://github.com/mathew-fleisch/MMM-iframes"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Productivity",
+  "description": "Displays ToDo list(s) from NextCloud Tasks app and other ical / CalDav sources. Task can be toggled and sent back to the server, styling options and more filter options. Formerly this module was called MMM-Nextcloud-Tasks.",
+  "maintainer": "Coernel82",
+  "name": "MMM-CalDAV-Tasks",
+  "url": "https://github.com/Coernel82/MMM-CalDAV-Tasks"
+}

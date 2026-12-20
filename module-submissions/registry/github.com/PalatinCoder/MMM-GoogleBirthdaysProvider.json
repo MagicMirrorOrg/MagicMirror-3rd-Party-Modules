@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Integrate your Google Contact's birthdays in the MagicMirror² calendar.",
+  "maintainer": "PalatinCoder",
+  "name": "MMM-GoogleBirthdaysProvider",
+  "url": "https://github.com/PalatinCoder/MMM-GoogleBirthdaysProvider"
+}

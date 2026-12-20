@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display the medals for the summer olympics 2016.",
+  "maintainer": "ghlasse",
+  "name": "MagicMirror-Olympia-Module",
+  "url": "https://github.com/GHLasse/MagicMirror-Olympia-Module",
+  "outdated": "Outdated: Only works for Rio 2016 Summer Olympics."
+}

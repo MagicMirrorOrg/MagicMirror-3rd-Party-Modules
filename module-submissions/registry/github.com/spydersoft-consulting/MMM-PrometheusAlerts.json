@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display Prometheus Alerts.",
+  "maintainer": "SpyderSoft Consulting",
+  "name": "MMM-PrometheusAlerts",
+  "url": "https://github.com/spydersoft-consulting/MMM-PrometheusAlerts"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "An unofficial MagicMirror² 3rd Party Package Manager. Automates searching, installation, removal, updating, and upgrading of MagicMirror² modules.",
+  "maintainer": "Bee-Mar",
+  "name": "mmpm",
+  "url": "https://github.com/Bee-Mar/mmpm"
+}

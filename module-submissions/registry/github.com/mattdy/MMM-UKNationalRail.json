@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays LIVE UK National Rail train arrivals & departures from a specified station.",
+  "maintainer": "mattdy",
+  "name": "MMM-UKNationalRail",
+  "url": "https://github.com/mattdy/MMM-UKNationalRail"
+}

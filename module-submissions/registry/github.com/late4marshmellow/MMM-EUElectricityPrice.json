@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display the electricity prices of your region from Nord Pool.",
+  "maintainer": "late4marshmellow",
+  "name": "MMM-EUElectricityPrice",
+  "url": "https://github.com/late4marshmellow/MMM-EUElectricityPrice"
+}

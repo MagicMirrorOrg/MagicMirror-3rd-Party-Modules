@@ -1,0 +1,7 @@
+{
+  "category": "Voice Control",
+  "description": "Alexa voice control to show/hide modules, search for images or Youtube video, and display them with the search term on the mirror.",
+  "maintainer": "joanaz",
+  "name": "MMM-MirrorMirrorOnTheWall",
+  "url": "https://github.com/joanaz/MMM-MirrorMirrorOnTheWall"
+}

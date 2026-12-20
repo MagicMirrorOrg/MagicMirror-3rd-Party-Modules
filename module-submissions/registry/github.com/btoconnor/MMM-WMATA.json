@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display WMATA Bus and Train arrival times. Rewritten version from MMM-DCMetroTimes and MMM-DCMetroTrainTimes.",
+  "maintainer": "btoconnor",
+  "name": "MMM-WMATA",
+  "url": "https://github.com/btoconnor/MMM-WMATA"
+}

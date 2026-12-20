@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Tracks Antarctica’s largest monitored icebergs using US National Ice Center data. Features rotating iceberg profiles, a polar map, dimensions, surface area, geographical coordinates, drift direction, estimated speed, historical area changes and size comparisons with familiar geographical locations.",
+  "maintainer": "TouaregWarrior",
+  "name": "MMM-AntarcticIcebergTracker",
+  "url": "https://github.com/TouaregWarrior/MMM-AntarcticIcebergTracker"
+}

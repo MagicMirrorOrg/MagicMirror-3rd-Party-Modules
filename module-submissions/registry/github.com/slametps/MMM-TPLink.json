@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display the status of TPLink lights/plugs in your local network.",
+  "maintainer": "Slamet PS",
+  "name": "MMM-TPLink",
+  "url": "https://github.com/slametps/MMM-TPLink"
+}

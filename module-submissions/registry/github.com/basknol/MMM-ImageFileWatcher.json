@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays an image for a period of time when added/uploaded to a directory.",
+  "maintainer": "basknol",
+  "name": "MMM-ImageFileWatcher",
+  "url": "https://github.com/basknol/MMM-ImageFileWatcher"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display public transport in Stockholm in Sweden. Updated to use latest API (mandatory from April 2024)!",
+  "maintainer": "ulrichwisser",
+  "name": "MMM-SL-PublicTransport",
+  "url": "https://github.com/ulrichwisser/MMM-SL-PublicTransport"
+}

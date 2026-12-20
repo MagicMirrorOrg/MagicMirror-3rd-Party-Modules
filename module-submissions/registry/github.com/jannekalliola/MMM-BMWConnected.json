@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Displays information about your BMW from the BMW Connected Drive API.",
+  "maintainer": "jannekalliola",
+  "name": "MMM-BMWConnected",
+  "url": "https://github.com/jannekalliola/MMM-BMWConnected",
+  "outdated": "Abandoned. No longer works. Successor is MMM-MyBMW. Repo has been archived at 2024-04-05."
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Module to help developers to start building their own modules for the MagicMirror².",
+  "maintainer": "roramirez",
+  "name": "MagicMirror-Module-Template",
+  "url": "https://github.com/roramirez/MagicMirror-Module-Template",
+  "outdated": "No changes since years. It's not a good start anymore. Use [MMM-Template](https://github.com/Dennis-Rosenbaum/MMM-Template) instead."
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display UniFi Hotspot Vouchers for UniFi Hotspot Portal Access.",
+  "maintainer": "Rickey Roach",
+  "name": "MMM-UniFiHotspotVouchers",
+  "url": "https://github.com/rroach3753/MMM-UniFiHotspotVouchers"
+}

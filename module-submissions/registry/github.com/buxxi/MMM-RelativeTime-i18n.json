@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Customize all the relative times in the default module (and others) that depend on moment.js",
+  "maintainer": "buxxi",
+  "name": "MMM-RelativeTime-i18n",
+  "url": "https://github.com/buxxi/MMM-RelativeTime-i18n"
+}

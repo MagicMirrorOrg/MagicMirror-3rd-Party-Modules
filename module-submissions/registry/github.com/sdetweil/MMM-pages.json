@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Rotate out pages of modules. This is a MMM-pages fork with a different approach of handling individual rotation times than the original project.",
+  "maintainer": "sdetweil",
+  "name": "MMM-pages",
+  "url": "https://github.com/sdetweil/MMM-pages"
+}

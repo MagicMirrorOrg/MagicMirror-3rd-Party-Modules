@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Google Assistant integration using python library. Activated using hotword 'Ok Google'.",
+  "maintainer": "gauravsacc",
+  "name": "MMM-GoogleAssistant",
+  "url": "https://github.com/gauravsacc/MMM-GoogleAssistant",
+  "outdated": "Abandoned. No reactions to issues since years. Seems not to work anymore."
+}

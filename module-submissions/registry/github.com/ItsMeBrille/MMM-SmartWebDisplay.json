@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "An iFrame module to display web content (including YouTube, IP cameras, etc.). Several rotating URL, autorefresh and remote control of the URL to display, Next/Prev/Play/Stop. [MMM-SmartWebDisplay forum](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm).",
+  "maintainer": "ItsMeBrille",
+  "name": "MMM-SmartWebDisplay",
+  "url": "https://github.com/ItsMeBrille/MMM-SmartWebDisplay"
+}

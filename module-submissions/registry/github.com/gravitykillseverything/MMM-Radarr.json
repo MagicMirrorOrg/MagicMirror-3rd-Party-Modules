@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays recent downloads and upcoming monitored movies from Radarr.",
+  "maintainer": "gravitykillseverything",
+  "name": "MMM-Radarr",
+  "url": "https://github.com/gravitykillseverything/MMM-Radarr"
+}

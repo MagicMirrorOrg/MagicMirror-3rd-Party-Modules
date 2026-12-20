@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display simple statistics from your SolarEdge (based on bertieuk).",
+  "maintainer": "jeroenpeters1986",
+  "name": "MMM-SolarEdgeLite",
+  "url": "https://github.com/jeroenpeters1986/MMM-SolarEdgeLite"
+}

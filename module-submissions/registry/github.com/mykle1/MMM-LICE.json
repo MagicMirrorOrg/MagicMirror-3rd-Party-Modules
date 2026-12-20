@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Live International Currency Exchange.",
+  "maintainer": "Mykle1",
+  "name": "MMM-LICE",
+  "url": "https://github.com/mykle1/MMM-LICE",
+  "outdated": "Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'."
+}

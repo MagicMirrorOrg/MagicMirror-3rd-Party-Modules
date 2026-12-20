@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Get system stats from a PC board. Supports multiple core CPU's.",
+  "maintainer": "mykle1",
+  "name": "MMM-PC-Stats",
+  "url": "https://github.com/mykle1/MMM-PC-Stats"
+}

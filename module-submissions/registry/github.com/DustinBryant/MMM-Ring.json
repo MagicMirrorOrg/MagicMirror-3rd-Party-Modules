@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Displays a video stream of your Ring doorbell when someone rings your doorbell.",
+  "maintainer": "DustinBryant",
+  "name": "MMM-Ring",
+  "url": "https://github.com/DustinBryant/MMM-Ring",
+  "outdated": "Abandoned. Repo has been archived at 2022-08-25."
+}

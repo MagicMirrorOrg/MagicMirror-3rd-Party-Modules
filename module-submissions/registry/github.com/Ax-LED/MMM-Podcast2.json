@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "This module can stream the video of 100 Sekunden Tagesschau by using omxplayer. It can be controlled by MM notification system.",
+  "maintainer": "Ax-LED",
+  "name": "MMM-Podcast2",
+  "url": "https://github.com/Ax-LED/MMM-Podcast2",
+  "outdated": "omxplayer has been deprecated since 2020."
+}

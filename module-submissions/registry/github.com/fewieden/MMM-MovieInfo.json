@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display information about upcoming movies (title, cover, genre, rating, plot) or discover movies with custom filters.",
+  "maintainer": "fewieden",
+  "name": "MMM-MovieInfo",
+  "url": "https://github.com/fewieden/MMM-MovieInfo"
+}

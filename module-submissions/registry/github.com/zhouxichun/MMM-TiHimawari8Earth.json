@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Fetch earth live image form Himawari #8 geostationary satellite and display images on screen.",
+  "maintainer": "Zhouxichun",
+  "name": "MMM-TiHimawari8Earth",
+  "url": "https://github.com/zhouxichun/MMM-TiHimawari8Earth",
+  "outdated": "Abandoned. No reactions to issues. Seems not to work anymore."
+}

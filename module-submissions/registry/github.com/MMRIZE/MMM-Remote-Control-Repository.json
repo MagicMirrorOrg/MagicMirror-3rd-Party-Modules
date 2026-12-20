@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Plugin for `MMM-Remote-Control` to update installable modules automatically.",
+  "maintainer": "MMRIZE",
+  "name": "MMM-Remote-Control-Repository",
+  "url": "https://github.com/MMRIZE/MMM-Remote-Control-Repository",
+  "outdated": "Obsolete. MMM-Remote-Control now updates it's modules.json itself."
+}

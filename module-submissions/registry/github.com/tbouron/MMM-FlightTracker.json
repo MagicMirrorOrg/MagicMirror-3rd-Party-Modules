@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Use ADS-B systems to track and display nearby planes.",
+  "maintainer": "tbouron",
+  "name": "MMM-FlightTracker",
+  "url": "https://github.com/tbouron/MMM-FlightTracker"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Publish USER_PRESENCE from PIR or motion detector modules to MQTT, allowing to use the mirror as a smart home presence sensor.",
+  "maintainer": "olexs",
+  "name": "MMM-UserPresenceToMQTT",
+  "url": "https://github.com/olexs/MMM-UserPresenceToMQTT"
+}

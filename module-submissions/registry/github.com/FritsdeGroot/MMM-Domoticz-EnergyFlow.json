@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Animated energy flow (solar, grid, battery, house) configured automatically from the Domoticz Energy Dashboard. Optional MQTT source.",
+  "maintainer": "FritsdeGroot",
+  "name": "MMM-Domoticz-EnergyFlow",
+  "url": "https://github.com/FritsdeGroot/MMM-Domoticz-EnergyFlow"
+}

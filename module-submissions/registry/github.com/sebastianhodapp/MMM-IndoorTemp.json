@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "The module emits the notification \"INDOOR_TEMPERATURE\" to display the indoor temperature received via a subscribed MQTT topic in the default [Current Weather module](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/modules/default/currentweather).",
+  "maintainer": "sebastianhodapp",
+  "name": "MMM-IndoorTemp",
+  "url": "https://github.com/sebastianhodapp/MMM-IndoorTemp"
+}

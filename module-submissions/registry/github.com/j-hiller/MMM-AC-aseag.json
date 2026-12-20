@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Displays departures for ASEAG busses in Aachen, Germany.",
+  "maintainer": "j-hiller",
+  "name": "MMM-AC-aseag",
+  "url": "https://github.com/j-hiller/MMM-AC-aseag",
+  "outdated": "Deprecated. API seems not to work anymore, repository is unmaintained, old `request` dependency."
+}

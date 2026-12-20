@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Departure Monitor for stations in the Rhein-Neckar-Verkehr (RNV) public traffic network.",
+  "maintainer": "jupadin",
+  "name": "MMM-RNV",
+  "url": "https://github.com/jupadin/MMM-RNV"
+}

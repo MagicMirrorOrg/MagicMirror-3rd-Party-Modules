@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display your processor temperature. Optional: Shut down your system safely if the temperature is too high (using MMM-Remote-Control).",
+  "maintainer": "KristjanESPERANTO",
+  "name": "MMM-SystemTemperature",
+  "url": "https://github.com/MagicMirrorModules/MMM-SystemTemperature"
+}

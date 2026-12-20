@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Let [openHAB](https://www.openhab.org/) 4/5 control the mirror (display on/off e.g. by presence, pages, messages, brightness, reload); the mirror reports online state and last touch back to openHAB.",
+  "maintainer": "Michdo93",
+  "name": "MMM-openHAB-Remote",
+  "url": "https://github.com/Michdo93/MMM-openHAB-Remote"
+}

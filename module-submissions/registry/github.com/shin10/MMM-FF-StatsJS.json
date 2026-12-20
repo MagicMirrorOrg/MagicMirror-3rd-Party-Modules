@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Inject Ricardo Cabello's ([mrdoob](https://github.com/mrdoob)) [stats.js](https://github.com/mrdoob/stats.js) to display FPS, MS and MEM consumption.",
+  "maintainer": "shin10",
+  "name": "MMM-FF-StatsJS",
+  "url": "https://github.com/shin10/MMM-FF-StatsJS"
+}

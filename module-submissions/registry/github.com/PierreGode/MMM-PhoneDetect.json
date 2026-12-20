@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Automatically controls the screen's power based on the presence of specified phones or devices within the network.",
+  "maintainer": "Pierre Gode",
+  "name": "MMM-PhoneDetect",
+  "url": "https://github.com/PierreGode/MMM-PhoneDetect"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display the last Solar Dynamics Observatory (SDO) picture.",
+  "maintainer": "Grena",
+  "name": "MMM-SolarPicture",
+  "url": "https://github.com/grenagit/MMM-SolarPicture"
+}

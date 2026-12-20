@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Use Gamepad to send event of exec a command.",
+  "maintainer": "victor-paumier",
+  "name": "MMM-GamepadEvents",
+  "url": "https://github.com/victor-paumier/MMM-GamepadEvents"
+}

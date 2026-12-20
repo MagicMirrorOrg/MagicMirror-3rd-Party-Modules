@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Compliment clone - allows to define when (at which hour) the used kudo(compliment) subset will change and you can define further subsets - up to one for each hour.",
+  "maintainer": "thomo",
+  "name": "MMM-kudos",
+  "url": "https://github.com/thomo/MMM-kudos"
+}

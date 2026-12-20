@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Viewing IP cameras RTSP stream in real time using WebRTC technology.",
+  "maintainer": "shbatm",
+  "name": "MMM-RTSPtoWeb",
+  "url": "https://github.com/shbatm/MMM-RTSPtoWeb"
+}

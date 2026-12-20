@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Full-screen slideshow of photos you pick in Google Photos, cached on the mirror. Uses Google's Picker API, so it still works after the 2025 Google Photos API changes.",
+  "maintainer": "Justin-Shultz",
+  "name": "MMM-GooglePhotosPicker",
+  "url": "https://github.com/Justin-Shultz/MMM-GooglePhotosPicker"
+}

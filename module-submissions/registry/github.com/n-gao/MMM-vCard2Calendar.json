@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Enables you to display birthdays from a contacts via a vCard.",
+  "maintainer": "n-gao",
+  "name": "MMM-vCard2Calendar",
+  "url": "https://github.com/n-gao/MMM-vCard2Calendar"
+}

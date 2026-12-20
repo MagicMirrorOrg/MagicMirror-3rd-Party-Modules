@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays the currently playing Plex stream activity from [Tautulli](https://tautulli.com).",
+  "maintainer": "derekn",
+  "name": "MMM-TautulliActivity",
+  "url": "https://github.com/derekn/MMM-TautulliActivity"
+}

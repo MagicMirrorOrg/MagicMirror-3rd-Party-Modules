@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "Weekly school timetable — active day shown in full (colour blocks, times, breaks as gaps), other days compact. Configurable subjects/days/locale.",
+  "maintainer": "ago1776",
+  "name": "MMM-SchoolWeek",
+  "url": "https://github.com/ago1776/MMM-SchoolWeek"
+}

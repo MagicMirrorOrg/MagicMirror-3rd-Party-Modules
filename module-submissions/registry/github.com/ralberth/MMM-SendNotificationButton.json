@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Web form to send arbitrary messages via `this.sendNotification()`.",
+  "maintainer": "ralberth",
+  "name": "MMM-SendNotificationButton",
+  "url": "https://github.com/ralberth/MMM-SendNotificationButton"
+}

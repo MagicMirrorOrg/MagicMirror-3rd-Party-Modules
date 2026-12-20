@@ -1,0 +1,7 @@
+{
+  "category": "Cryptocurrency",
+  "description": "Display cryptocurrency information from the Coin Market Cap website. Ticker Price, Logos, Sparkline Graphs, etc.",
+  "maintainer": "glitch452",
+  "name": "MMM-CoinMarketCap",
+  "url": "https://github.com/glitch452/MMM-CoinMarketCap"
+}

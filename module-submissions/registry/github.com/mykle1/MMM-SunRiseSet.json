@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "More information than you ever wanted to know about the rising and setting of the sun.",
+  "maintainer": "Mykle1",
+  "name": "MMM-SunRiseSet",
+  "url": "https://github.com/mykle1/MMM-SunRiseSet",
+  "outdated": "Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. Also, source has altered API."
+}

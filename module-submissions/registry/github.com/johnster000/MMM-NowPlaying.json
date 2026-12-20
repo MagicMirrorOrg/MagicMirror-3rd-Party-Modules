@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows what's currently playing on your Google Nest / Chromecast speakers. It discovers speakers automatically on your local network and displays album art, song title, artist, and the speaker name — with play/pause/skip controls right on the mirror.",
+  "maintainer": "johnster000",
+  "name": "MMM-NowPlaying",
+  "url": "https://github.com/johnster000/MMM-NowPlaying"
+}

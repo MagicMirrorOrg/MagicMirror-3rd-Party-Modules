@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Companion module for MMPM to enable hiding/showing of MagicMirror² modules.",
+  "maintainer": "Bee-Mar",
+  "name": "MMM-mmpm",
+  "url": "https://github.com/Bee-Mar/MMM-mmpm"
+}

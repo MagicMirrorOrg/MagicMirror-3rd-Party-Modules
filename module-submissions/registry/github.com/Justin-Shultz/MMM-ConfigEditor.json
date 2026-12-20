@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Settings page that edits config.js in place: only changes what you edit, keeps comments, validates before saving, backs up every change, and live-reloads custom.css.",
+  "maintainer": "Justin-Shultz",
+  "name": "MMM-ConfigEditor",
+  "url": "https://github.com/Justin-Shultz/MMM-ConfigEditor"
+}

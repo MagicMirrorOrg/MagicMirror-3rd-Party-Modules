@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display monitor data (online/offline detection) from selfhosted <https://github.com/louislam/uptime-kuma>.",
+  "maintainer": "MikeBishop",
+  "name": "MMM-uptimekuma",
+  "url": "https://github.com/MikeBishop/MMM-uptimekuma"
+}

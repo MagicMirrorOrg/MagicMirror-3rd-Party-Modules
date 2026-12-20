@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "US holidays and birthdays with day countdowns. No API key, no npm install.",
+  "maintainer": "Cowboysdude",
+  "name": "MMM-Cal",
+  "url": "https://github.com/cowboysdude/MMM-Cal"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Arrival times for Chicago Transit Authority buses and trains. Supports multiple bus and/or train stops.",
+  "maintainer": "JHWelch",
+  "name": "MMM-CTA",
+  "url": "https://github.com/JHWelch/MMM-CTA"
+}

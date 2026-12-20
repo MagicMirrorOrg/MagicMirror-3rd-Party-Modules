@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display next passing times and traffic information from the RATP for Metros, RERs, and Tramways of Paris, France. Fully featured.",
+  "maintainer": "closingin",
+  "name": "MMM-RATP",
+  "url": "https://gitlab.com/closingin/mmm-ratp"
+}

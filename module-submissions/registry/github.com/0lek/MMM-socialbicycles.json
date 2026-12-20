@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Station monitor for bicycle networks based on the Socialbicycles API/Infrastructure, e.g. Wavelo in Kraków, Poland.",
+  "maintainer": "0lek",
+  "name": "MMM-socialbicycles",
+  "url": "https://github.com/0lek/MMM-socialbicycles"
+}

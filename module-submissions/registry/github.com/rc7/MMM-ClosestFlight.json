@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays the closest aircraft's callsign and altitude using ADS-B data.",
+  "maintainer": "RC7",
+  "name": "MMM-ClosestFlight",
+  "url": "https://github.com/rc7/MMM-ClosestFlight"
+}

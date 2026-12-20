@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays the percentage chance of getting a snow day tomorrow for a provided postal code.",
+  "maintainer": "mat",
+  "name": "MMM-SnowDay",
+  "url": "https://github.com/matthew-burley/MMM-SnowDay"
+}

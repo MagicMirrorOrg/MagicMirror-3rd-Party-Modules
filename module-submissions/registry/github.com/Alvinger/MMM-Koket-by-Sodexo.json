@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Replaced by MMM-Mashie-Skolmat! Show school lunch menus from Köket by Sodexo (based on MMM-Skolmaten with different source for menus).",
+  "maintainer": "Alvinger",
+  "name": "MMM-Koket-by-Sodexo",
+  "url": "https://github.com/Alvinger/MMM-Koket-by-Sodexo",
+  "outdated": "Abandoned. Repo has been archived at 2020-12-10."
+}

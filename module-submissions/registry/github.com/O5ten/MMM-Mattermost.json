@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show specific messages from mattermost chat. (Similar to MMM-SlackAnnouncements, but not bound to a specific channel).",
+  "maintainer": "O5ten",
+  "name": "MMM-Mattermost",
+  "url": "https://github.com/O5ten/MMM-Mattermost"
+}

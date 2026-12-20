@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display values from Home automation software [JEEDOM](https://www.jeedom.com).",
+  "maintainer": "tttooommm56",
+  "name": "MMM-Jeedom",
+  "url": "https://github.com/tttooommm56/MMM-Jeedom"
+}

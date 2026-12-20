@@ -1,0 +1,7 @@
+{
+  "category": "Sports",
+  "description": "Shows the current standings of Allsvenskan (the top Swedish football league).",
+  "maintainer": "retroflex",
+  "name": "MMM-AllsvenskanStandings",
+  "url": "https://github.com/retroflex/MMM-AllsvenskanStandings"
+}

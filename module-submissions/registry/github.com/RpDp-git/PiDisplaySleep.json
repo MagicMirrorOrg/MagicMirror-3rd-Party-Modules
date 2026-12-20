@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network.",
+  "maintainer": "RpDp-git",
+  "name": "PiDisplaySleep",
+  "url": "https://github.com/RpDp-git/PiDisplaySleep"
+}

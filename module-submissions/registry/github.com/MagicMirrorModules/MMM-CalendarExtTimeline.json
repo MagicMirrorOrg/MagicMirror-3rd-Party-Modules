@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Display current timeline schedules. Works with the default `calendar` module or `MMM-CalendarExt2`.",
+  "maintainer": "klaernie",
+  "name": "MMM-CalendarExtTimeline",
+  "url": "https://github.com/MagicMirrorModules/MMM-CalendarExtTimeline"
+}

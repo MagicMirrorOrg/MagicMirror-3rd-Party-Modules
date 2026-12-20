@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays the temperature from [aare.guru](https://aare.guru) for the river Aare in Switzerland (in Brienz, Interlaken, Thun, Bern, Hagneck, Biel or Brugg).",
+  "maintainer": "buge",
+  "name": "MMM-AareGuru",
+  "url": "https://github.com/buge/MMM-AareGuru"
+}

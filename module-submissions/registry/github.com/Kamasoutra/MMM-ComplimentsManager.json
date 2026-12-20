@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Web UI to manage the built-in compliments module directly in config.js. Supports quote/plain text modes, pause (commented out in config), category management, and module settings.",
+  "maintainer": "Kamasoutra",
+  "name": "MMM-ComplimentsManager",
+  "url": "https://github.com/Kamasoutra/MMM-ComplimentsManager"
+}

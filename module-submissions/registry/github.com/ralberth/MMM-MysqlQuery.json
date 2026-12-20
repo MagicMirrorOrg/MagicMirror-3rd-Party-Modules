@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Run a SQL SELECT against a MySQL database and display the results in an HTML table.",
+  "maintainer": "ralberth",
+  "name": "MMM-MysqlQuery",
+  "url": "https://github.com/ralberth/MMM-MysqlQuery"
+}

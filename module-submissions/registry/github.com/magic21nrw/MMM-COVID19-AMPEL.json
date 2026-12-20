@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "German Ampel for Incidence Value for your City.",
+  "maintainer": "magic21nrw",
+  "name": "MMM-COVID19-AMPEL",
+  "url": "https://github.com/magic21nrw/MMM-COVID19-AMPEL",
+  "outdated": "Deprecated. API no longer works."
+}

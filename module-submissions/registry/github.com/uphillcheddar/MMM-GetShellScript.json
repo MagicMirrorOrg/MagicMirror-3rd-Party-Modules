@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Simple HTTP endpoint to your MagicMirror installation for executing predefined shell scripts.",
+  "maintainer": "uphillcheddar",
+  "name": "MMM-GetShellScript",
+  "url": "https://github.com/uphillcheddar/MMM-GetShellScript"
+}

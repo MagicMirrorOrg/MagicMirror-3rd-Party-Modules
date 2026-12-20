@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Daily AI token usage as stacked gradient bars (e.g. Claude + OpenAI) rendered from a data.json you feed it. No API key.",
+  "maintainer": "ago1776",
+  "name": "MMM-TokenUsage",
+  "url": "https://github.com/ago1776/MMM-TokenUsage"
+}

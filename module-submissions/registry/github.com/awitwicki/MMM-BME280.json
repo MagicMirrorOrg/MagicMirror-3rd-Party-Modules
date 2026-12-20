@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display temperature, humidity, and pressure readings from BME280 I2C sensor.",
+  "maintainer": "awitwicki",
+  "name": "MMM-BME280",
+  "url": "https://github.com/awitwicki/MMM-BME280"
+}

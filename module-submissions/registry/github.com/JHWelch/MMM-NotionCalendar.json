@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Create an iCalendar feed from a Notion Database for use in the `calendar` module.",
+  "maintainer": "JHWelch",
+  "name": "MMM-NotionCalendar",
+  "url": "https://github.com/JHWelch/MMM-NotionCalendar"
+}

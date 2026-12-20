@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "API for sending notifications to your mirror.",
+  "maintainer": "marcinomen",
+  "name": "MMM-syslog",
+  "url": "https://github.com/marcinomen/MMM-syslog"
+}

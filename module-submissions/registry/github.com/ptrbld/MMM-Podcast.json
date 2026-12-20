@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "This module can show/hide a video downloaded from a Podcast or a private server (needs static file path). At the moment you can only display the video by clicking a button (use the MMM-Button module).",
+  "maintainer": "PtrBld",
+  "name": "MMM-Podcast",
+  "url": "https://github.com/ptrbld/MMM-Podcast",
+  "outdated": "Deprecated. Doesn't work anymore."
+}

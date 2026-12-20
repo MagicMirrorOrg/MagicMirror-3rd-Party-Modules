@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Shows the different ranges of electricity prices in Spain during the day.",
+  "maintainer": "jirsis",
+  "name": "JIR-Tarifa-luz",
+  "url": "https://github.com/jirsis/JIR-tarifa-luz"
+}

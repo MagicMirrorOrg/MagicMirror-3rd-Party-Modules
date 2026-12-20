@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Pull charging and range data from your EV via Tronity Platform.",
+  "maintainer": "robotfishe",
+  "name": "MMM-Tronity",
+  "url": "https://github.com/robotfishe/MMM-Tronity"
+}

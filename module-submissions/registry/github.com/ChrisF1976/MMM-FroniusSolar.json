@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Visualize solar energy data from a Fronius solar system. It displays energy consumption using one compact gauge.",
+  "maintainer": "ChrisF1976",
+  "name": "MMM-FroniusSolar",
+  "url": "https://github.com/ChrisF1976/MMM-FroniusSolar"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Provides a simple UI with buttons to send customizable notifications to other modules.",
+  "maintainer": "ChrisF1976",
+  "name": "MMM-NotificationSender",
+  "url": "https://github.com/ChrisF1976/MMM-NotificationSender"
+}

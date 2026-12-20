@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Shows nearby CityBike stations in Oslo, and the number of bikes available at each.",
+  "maintainer": "TobbenTM",
+  "name": "MMM-OsloCityBike",
+  "url": "https://github.com/TobbenTM/MMM-OsloCityBike"
+}

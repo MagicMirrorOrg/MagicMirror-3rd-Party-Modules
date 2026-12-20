@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Customized module for displaying water temperature in Swiss lakes based on updated API.",
+  "maintainer": "lbartk",
+  "name": "MMM-SwissAlpLakes",
+  "url": "https://github.com/lbartk/MMM-SwissAlpLakes"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Local transport in IDF (STIF) module based on [MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG).",
+  "maintainer": "djey47",
+  "name": "MMM-IDF-LOCALTRANSPORT",
+  "url": "https://github.com/djey47/MMM-IDF-LOCALTRANSPORT"
+}

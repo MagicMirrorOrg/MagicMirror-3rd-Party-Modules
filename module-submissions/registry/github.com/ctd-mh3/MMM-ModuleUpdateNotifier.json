@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Provides notification if any module updates are available. Note: There is already a module (https://docs.magicmirror.builders/modules/updatenotification.html) for this functionality, which is included in the MagicMirror core.",
+  "maintainer": "ctd-mh3",
+  "name": "MMM-ModuleUpdateNotifier",
+  "url": "https://github.com/ctd-mh3/MMM-ModuleUpdateNotifier"
+}

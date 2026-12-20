@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays current playing media on a remote machine with a MPRIS2 capable player.",
+  "maintainer": "buxxi",
+  "name": "MMM-MPRIS2-WebSocket",
+  "url": "https://github.com/buxxi/MMM-MPRIS2-WebSocket"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Uses MPD to show the state and playlist of your music player. Fork of MMM-MPD but restyled and additional with volume level and played time.",
+  "maintainer": "c0d3rpu55y",
+  "name": "MMM-Mopidy-MPD",
+  "url": "https://github.com/coderpussy/MMM-Mopidy-MPD"
+}

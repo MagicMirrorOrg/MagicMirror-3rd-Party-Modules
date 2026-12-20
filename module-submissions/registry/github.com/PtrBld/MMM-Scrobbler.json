@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display the current playing song from Spotify, ITunes and Co.",
+  "maintainer": "PtrBld",
+  "name": "MMM-Scrobbler",
+  "url": "https://github.com/PtrBld/MMM-Scrobbler"
+}

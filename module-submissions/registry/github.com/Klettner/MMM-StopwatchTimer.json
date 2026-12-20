@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display an alert-style timer or stopwatch. Controllable via notifications or the [MM-Remote](https://github.com/Klettner/MM-Remote) android app.",
+  "maintainer": "Klettner",
+  "name": "MMM-StopwatchTimer",
+  "url": "https://github.com/Klettner/MMM-StopwatchTimer"
+}

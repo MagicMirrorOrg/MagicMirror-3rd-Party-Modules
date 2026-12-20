@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays information from HomeAssistant via Rest API. Litens for State changes with Websockets. Touch control for Entities.",
+  "maintainer": "mathewmeconry",
+  "name": "MMM-HomeAssistant-Touch",
+  "url": "https://github.com/mathewmeconry/MMM-HomeAssistant-Touch"
+}

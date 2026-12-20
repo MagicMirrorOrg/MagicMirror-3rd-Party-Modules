@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "Displays a simple timetable. Configuration exclusively via config.js. Supports iCal holiday calendars, multiple children, colors, times, and rooms.",
+  "maintainer": "AJocham",
+  "name": "MMM-Stundenplan",
+  "url": "https://github.com/AJOCHAM/MMM-Stundenplan"
+}

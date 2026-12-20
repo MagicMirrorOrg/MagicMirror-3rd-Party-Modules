@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Parses a Google Calendar iCal feed for events tagged with people's initials (e.g. [A], [M], [A&M]) to display upcoming days off. Makes it easy to see shared vs individual days off for household planning.",
+  "maintainer": "AliceNewsum",
+  "name": "MMM-DaysOff",
+  "url": "https://github.com/AliceNewsum/MMM-DaysOff"
+}

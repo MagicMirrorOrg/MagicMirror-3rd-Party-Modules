@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Display historical events from Wikipedia based on the current date.",
+  "maintainer": "nkl-kst",
+  "name": "MMM-OnThisDay",
+  "url": "https://github.com/nkl-kst/MMM-OnThisDay"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Determine the status of devices on the network based on their MAC address. It can also look up devices by IP addresses or hostnames. This module is an enhanced clone of the excellent MMM-NetworkScanner module by [Ian Perrin](https://github.com/ianperrin).",
+  "maintainer": "doctorfree",
+  "name": "MMM-MacAddressScan",
+  "url": "https://github.com/doctorfree/MMM-MacAddressScan"
+}

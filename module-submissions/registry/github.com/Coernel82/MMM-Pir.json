@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "PIR module. No support. Try [MMM-Universal-Pir](https://gitlab.com/khassel/MMM-Universal-Pir) if you have any issues.",
+  "maintainer": "Coernel82",
+  "name": "MMM-Pir",
+  "url": "https://github.com/Coernel82/MMM-Pir",
+  "outdated": "Abandoned. Repo has been archived at 2026-03-18."
+}

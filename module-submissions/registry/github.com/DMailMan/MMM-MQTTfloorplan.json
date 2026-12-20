@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Subscribe to topics from MQTT message queues, and display the sensor results on a floor plan of your house.",
+  "maintainer": "DMailMan",
+  "name": "MMM-MQTTfloorplan",
+  "url": "https://github.com/DMailMan/MMM-MQTTfloorplan"
+}

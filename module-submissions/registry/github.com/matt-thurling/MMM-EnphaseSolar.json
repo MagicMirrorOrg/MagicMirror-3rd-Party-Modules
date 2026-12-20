@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display live data and cumulative daily totals of energy produced from an Enphase Solar system by reading data from the local Enphase gateway (firmware 7.0+).",
+  "maintainer": "matt-thurling",
+  "name": "MMM-EnphaseSolar",
+  "url": "https://github.com/matt-thurling/MMM-EnphaseSolar"
+}

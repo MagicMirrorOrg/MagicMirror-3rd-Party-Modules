@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "A MagicMirror² Module for Nagios.",
+  "maintainer": "qistoph",
+  "name": "MMM-nagios",
+  "url": "https://github.com/qistoph/MMM-nagios",
+  "outdated": "Abandoned. Repo has been archived at 2023-03-09."
+}

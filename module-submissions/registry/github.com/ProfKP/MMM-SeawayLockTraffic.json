@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display order of turn information for ships transiting the St Lawrence Seaway Locks.",
+  "maintainer": "ProfKP",
+  "name": "MMM-SeawayLockTraffic",
+  "url": "https://github.com/ProfKP/MMM-SeawayLockTraffic"
+}

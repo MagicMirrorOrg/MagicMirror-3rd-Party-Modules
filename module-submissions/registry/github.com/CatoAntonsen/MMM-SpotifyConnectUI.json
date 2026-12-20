@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display information from Spotify Connect e.g. cover, artist and track information.",
+  "maintainer": "CatoAntonsen",
+  "name": "MMM-SpotifyConnectUI",
+  "url": "https://github.com/CatoAntonsen/MMM-SpotifyConnectUI"
+}

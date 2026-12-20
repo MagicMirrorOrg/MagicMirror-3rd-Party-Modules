@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "RKI-Covid19 data for German counties.",
+  "maintainer": "fhinder",
+  "name": "MMM-RKI-Covid19",
+  "url": "https://github.com/fhinder/MMM-RKI-Covid19",
+  "outdated": "Obsolete, no new data."
+}

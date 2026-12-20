@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Weather designed for bottom bar position.",
+  "maintainer": "Mykle1",
+  "name": "MMM-BMW-DS",
+  "url": "https://github.com/mykle1/MMM-BMW-DS",
+  "outdated": "Deprecated. DarkSky API no longer works since 2023-03-31."
+}

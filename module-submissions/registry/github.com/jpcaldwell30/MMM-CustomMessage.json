@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Post a message to your mirror either by MagicMirror API post or manual update (entering text onscreen).",
+  "maintainer": "jpcaldwell30",
+  "name": "MMM-CustomMessage",
+  "url": "https://github.com/jpcaldwell30/MMM-CustomMessage"
+}

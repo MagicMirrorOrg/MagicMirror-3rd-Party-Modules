@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays your local connection of your starlink in a graph.",
+  "maintainer": "jboucly",
+  "name": "MMM-Local-Starlink-Status-Graph",
+  "url": "https://github.com/jboucly/MMM-Local-Starlink-Status-Graph"
+}

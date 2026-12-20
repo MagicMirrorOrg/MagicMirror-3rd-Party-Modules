@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Find My iPhone tells you the location of your iPhone and sends loud, beeping tones, even when muted.",
+  "maintainer": "Mykle1",
+  "name": "MMM-FMI",
+  "url": "https://github.com/mykle1/MMM-FMI",
+  "outdated": "Deprecated and abandoned. Doesn't work with currunt devices and maintainer isn't active anymore."
+}

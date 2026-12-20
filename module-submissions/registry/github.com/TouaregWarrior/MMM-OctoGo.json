@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "A highly modified version of Chris Thomas (christopherpthomas)'s Octopus Energy module. This version has added functionality to support the Octopus Go import, Solar Export and Fixed Gas Tariffs.",
+  "maintainer": "TouaregWarrior",
+  "name": "MMM-OctoGo",
+  "url": "https://github.com/TouaregWarrior/MMM-OctoGo"
+}

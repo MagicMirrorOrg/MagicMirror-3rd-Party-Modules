@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays all Bonjour/Avahi services on your local network in a readable format, also allowing some interaction with the services, works well with [XMMM-Xdg-Open](https://github.com/cybex-dev/MMM-XDG-OPEN).",
+  "maintainer": "cybex-dev",
+  "name": "MMM-ServiceViewer",
+  "url": "https://github.com/cybex-dev/MMM-ServiceViewer"
+}

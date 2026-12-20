@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic.",
+  "maintainer": "AdamMoses-GitHub",
+  "name": "MMM-TwitterTrendsByPlace",
+  "url": "https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace"
+}

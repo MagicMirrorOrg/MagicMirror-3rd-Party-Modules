@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Informational module to display mirror information like Raspberry Pi model, unique serial number, network information, IPv4, IPv6, MAC address, OS information, CPU information, and more.",
+  "maintainer": "Salekur Rahaman",
+  "name": "MMM-Pinfo",
+  "url": "https://github.com/SalekurPolas/MMM-Pinfo"
+}

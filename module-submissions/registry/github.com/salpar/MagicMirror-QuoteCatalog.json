@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Displays a random quote from various movies, books, and people.",
+  "maintainer": "salpar",
+  "name": "MagicMirror-QuoteCatalog",
+  "url": "https://github.com/salpar/MagicMirror-QuoteCatalog"
+}

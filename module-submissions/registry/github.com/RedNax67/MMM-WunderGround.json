@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display weather based on wunderground API.",
+  "maintainer": "RedNax67",
+  "name": "MMM-WunderGround",
+  "url": "https://github.com/RedNax67/MMM-WunderGround",
+  "outdated": "Deprecated. Wunderground API isn't working anymore. Check out MMM-MyWeather which is a fork with another API."
+}

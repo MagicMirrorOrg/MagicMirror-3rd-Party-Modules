@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show user notifications of a site that runs on [Discourse](https://www.discourse.org).",
+  "maintainer": "jordy-u & OsinixXx",
+  "name": "MMM-Discourse-notifications",
+  "url": "https://github.com/jordy-u/MMM-Discourse-notifications"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Connect a Dreambox or a Enigma2 Receiver (like VU or VU+) to MagicMirror² and stream stations via omxplayer.",
+  "maintainer": "Ax-LED",
+  "name": "MMM-Dreambox",
+  "url": "https://github.com/Ax-LED/MMM-Dreambox",
+  "outdated": "omxplayer has been deprecated since 2020."
+}

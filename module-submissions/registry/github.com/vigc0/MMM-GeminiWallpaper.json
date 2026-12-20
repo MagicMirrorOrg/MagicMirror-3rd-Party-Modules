@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Automatically generates unique, photorealistic sports-themed wallpapers using Google Gemini AI (Model 2.5 Flash Image).",
+  "maintainer": "vigc0",
+  "name": "MMM-GeminiWallpaper",
+  "url": "https://github.com/vigc0/MMM-GeminiWallpaper"
+}

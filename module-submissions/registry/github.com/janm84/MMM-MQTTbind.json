@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Subscribe to MQTT topics and forward the payload (as it is) as notification and vice versa. Features QoS, Clean Session, Retained Messages and Shortcuts.",
+  "maintainer": "Janm84",
+  "name": "MMM-MQTTbind",
+  "url": "https://github.com/janm84/MMM-MQTTbind"
+}

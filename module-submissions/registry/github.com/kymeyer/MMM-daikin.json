@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays information retreived from a Daikin Air Conditioner Unit.",
+  "maintainer": "KyMeyer",
+  "name": "MMM-Daikin",
+  "url": "https://github.com/kymeyer/MMM-daikin"
+}

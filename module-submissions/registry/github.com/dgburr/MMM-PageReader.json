@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Loads a website and highlights each sentence in turn (timer or event-driven).",
+  "maintainer": "dgburr",
+  "name": "MMM-PageReader",
+  "url": "https://github.com/dgburr/MMM-PageReader"
+}

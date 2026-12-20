@@ -1,0 +1,7 @@
+{
+  "category": "Religion",
+  "description": "This module loads the latest Hukamnama from Sri Harmandir Sahib powered by the GurbaniNow API: <https://github.com/GurbaniNow/api>.",
+  "maintainer": "harv-singh",
+  "name": "MMM-hukamnama",
+  "url": "https://github.com/harv-singh/MMM-hukamnama"
+}

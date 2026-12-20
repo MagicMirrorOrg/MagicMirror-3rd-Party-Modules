@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Pig Latin On Weather! Multiple views in a single module. Driven by Darksky API.",
+  "maintainer": "Mykle1",
+  "name": "MMM-PLOW",
+  "url": "https://github.com/mykle1/MMM-PLOW",
+  "outdated": "Deprecated. DarkSky API no longer works since 2023-03-31."
+}

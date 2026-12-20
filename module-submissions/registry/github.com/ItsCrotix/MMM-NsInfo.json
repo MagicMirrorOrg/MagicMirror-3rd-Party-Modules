@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Shows Dutch train departures from the NS (Dutch railways), based on a configurable train station.",
+  "maintainer": "ItsCrotix",
+  "name": "MMM-NsInfo",
+  "url": "https://github.com/ItsCrotix/MMM-NsInfo"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "The live globe from [livex.earth](https://livex.earth/), lit by the real Sun: day and night, city lights, hourly clouds, radar, the aurora, satellites, launches and hazards. No API key required.",
+  "maintainer": "rdmiller",
+  "name": "MMM-LiveX",
+  "url": "https://github.com/rdmiller/MMM-LiveX"
+}

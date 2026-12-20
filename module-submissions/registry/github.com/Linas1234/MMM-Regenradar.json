@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Rain radar for locations in Germany. The weather dates were provided by [Morgenwirdes](https://morgenwirdes.de).",
+  "maintainer": "Linas1234",
+  "name": "MMM-Regenradar",
+  "url": "https://github.com/Linas1234/MMM-Regenradar"
+}

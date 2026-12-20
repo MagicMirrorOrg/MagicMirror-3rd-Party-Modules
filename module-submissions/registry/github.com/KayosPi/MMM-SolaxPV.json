@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Monitor a Solax inverter using the API. Text and graphical layouts available.",
+  "maintainer": "KayosPi",
+  "name": "MMM-SolaxPV",
+  "url": "https://github.com/KayosPi/MMM-SolaxPV"
+}

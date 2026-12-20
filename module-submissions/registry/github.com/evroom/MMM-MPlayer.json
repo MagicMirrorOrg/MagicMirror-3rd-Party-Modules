@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Uses MPlayer to display various video files and RTSP streams.",
+  "maintainer": "evroom",
+  "name": "MMM-MPlayer",
+  "url": "https://github.com/evroom/MMM-MPlayer"
+}

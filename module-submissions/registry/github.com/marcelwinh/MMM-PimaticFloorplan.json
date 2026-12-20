@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show lights and window states on a floorplan given from a pimatic server.",
+  "maintainer": "marcelwinh",
+  "name": "MMM-PimaticFloorplan",
+  "url": "https://github.com/marcelwinh/MMM-PimaticFloorplan"
+}

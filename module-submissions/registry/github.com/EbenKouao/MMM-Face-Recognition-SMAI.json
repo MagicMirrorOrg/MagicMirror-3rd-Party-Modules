@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, or lights based on an individual's face profile being recognized.",
+  "maintainer": "EbenKouao",
+  "name": "MMM-Face-Recognition-SMAI",
+  "url": "https://github.com/EbenKouao/MMM-Face-Recognition-SMAI"
+}

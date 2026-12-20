@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows Raspberry Pi system stats like CPU temperature, free Ram, System load, and Uptime. This is an active fork, the original module was abandoned.",
+  "maintainer": "fry0815",
+  "name": "MMM-SystemStats",
+  "url": "https://github.com/fry0815/MMM-SystemStats"
+}

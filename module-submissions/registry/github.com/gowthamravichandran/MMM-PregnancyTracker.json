@@ -1,0 +1,7 @@
+{
+  "category": "Health",
+  "description": "Tracks pregnancy progress and displays fetus images based on the current week of pregnancy.",
+  "maintainer": "gowthamravichandran",
+  "name": "MMM-PregnancyTracker",
+  "url": "https://github.com/gowthamravichandran/MMM-PregnancyTracker"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display Readings/Values from your FHEM device like temperature or humidity.",
+  "maintainer": "BenRoe",
+  "name": "MMM-FHEM",
+  "url": "https://github.com/BenRoe/MMM-FHEM"
+}

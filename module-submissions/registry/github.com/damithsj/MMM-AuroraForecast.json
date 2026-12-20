@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Displays aurora viewing probability for your location along with the 3-day Kp index forecast from NOAA.",
+  "maintainer": "damithsj",
+  "name": "MMM-AuroraForecast",
+  "url": "https://github.com/damithsj/MMM-AuroraForecast"
+}

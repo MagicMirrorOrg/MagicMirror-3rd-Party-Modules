@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays car routes on the map, using Yandex.Maps API.",
+  "maintainer": "DimmanT",
+  "name": "MMM-yandex-route",
+  "url": "https://github.com/DimmanT/MMM-yandex-route"
+}

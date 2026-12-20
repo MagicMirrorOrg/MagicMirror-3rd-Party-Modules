@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "🍺 Display beer fermentation log from [LittleBock](https://www.littlebock.fr) API.",
+  "maintainer": "SBrendan",
+  "name": "MMM-LittleBockFermentationLog",
+  "url": "https://github.com/SBrendan/MMM-LittleBockFermentationLog"
+}

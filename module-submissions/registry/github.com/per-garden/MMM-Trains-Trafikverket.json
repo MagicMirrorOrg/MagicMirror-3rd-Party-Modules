@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display train departure times for railway stations within Sweden, as supplied by the Swedish Transport Administration (Trafikverket).",
+  "maintainer": "per-garden",
+  "name": "MMM-Trains-Trafikverket",
+  "url": "https://github.com/per-garden/MMM-Trains-Trafikverket"
+}

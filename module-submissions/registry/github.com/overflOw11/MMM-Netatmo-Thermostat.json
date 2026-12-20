@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Netatmo thermostat module.",
+  "maintainer": "overflOw11",
+  "name": "MMM-Netatmo-Thermostat",
+  "url": "https://github.com/overflOw11/MMM-Netatmo-Thermostat",
+  "outdated": "Abandoned. No reactions to issues since years. API change and the author no longer has a Netatmo thermostat."
+}

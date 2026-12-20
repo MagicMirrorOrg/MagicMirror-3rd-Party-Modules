@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays live solar, grid, home, battery and electric vehicle energy flows from [evcc](https://evcc.io/) with source-colored arrows, battery/vehicle SoC and English/German translations.",
+  "maintainer": "MagGyver-Ulm",
+  "name": "MMM-EvccFlow",
+  "url": "https://github.com/MagGyver-Ulm/MMM-EvccFlow"
+}

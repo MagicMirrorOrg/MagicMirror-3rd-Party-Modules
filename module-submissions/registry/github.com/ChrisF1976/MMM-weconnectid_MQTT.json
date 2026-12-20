@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays live vehicle data from Volkswagen Group cars (VW, Audi, SEAT, Škoda, Cupra) using the EU Data Act portal as data source.",
+  "maintainer": "ChrisF1976",
+  "name": "MMM-weconnectid_MQTT",
+  "url": "https://github.com/ChrisF1976/MMM-weconnectid_MQTT"
+}

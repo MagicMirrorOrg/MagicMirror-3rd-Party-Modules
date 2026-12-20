@@ -1,0 +1,7 @@
+{
+  "category": "Voice Control",
+  "description": "Machine learning AI to take input and pass it through the AI to get an answer, best use is when combined with other modules to have full control over MagicMirror² with voice.",
+  "maintainer": "RaxoCoding",
+  "name": "MMM-OTIS",
+  "url": "https://github.com/RaxoCoding/MMM-OTIS"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Show the temperature and humidity from a DHT22 sensor. This module uses the loldht_22 library and can work inside a docker container, i.e., when your Magicmirror² is inside a docker. Lot of settings can be made for how the temperature/humidity data are shown. Change colors, icons, layout, as well as, define threshold values when icons/colors should change according to the temperature.",
+  "maintainer": "cslev",
+  "name": "MMM-loldht22",
+  "url": "https://github.com/cslev/MMM-loldht22"
+}

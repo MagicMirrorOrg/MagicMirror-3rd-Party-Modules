@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Display a solid wifi logo as network signal based on ping speed.",
+  "maintainer": "PoOwAa",
+  "name": "MMM-network-signal",
+  "url": "https://github.com/PoOwAa/MMM-network-signal"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Health",
+  "description": "Display google fit daily step count and weights.",
+  "maintainer": "fry0815",
+  "name": "MMM-GoogleFit",
+  "url": "https://github.com/fry0815/MMM-GoogleFit"
+}

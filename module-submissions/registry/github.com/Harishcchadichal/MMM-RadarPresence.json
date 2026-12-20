@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Uses a radar sensor to detect presence and control your MagicMirror's display accordingly.",
+  "maintainer": "Harish",
+  "name": "MMM-RadarPresence",
+  "url": "https://github.com/Harishcchadichal/MMM-RadarPresence"
+}

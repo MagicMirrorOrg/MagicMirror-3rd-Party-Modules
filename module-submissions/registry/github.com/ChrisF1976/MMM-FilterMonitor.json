@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Monitors filter status via Shelly device power consumption.",
+  "maintainer": "ChrisF1976",
+  "name": "MMM-FilterMonitor",
+  "url": "https://github.com/ChrisF1976/MMM-FilterMonitor"
+}

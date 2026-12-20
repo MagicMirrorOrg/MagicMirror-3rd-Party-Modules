@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows the map of your last public activity uploaded to [Strava](https://www.strava.com) along with the title, date, distance and time.",
+  "maintainer": "tylerstambaugh",
+  "name": "MMM-Strava-Last-Activity-Map",
+  "url": "https://github.com/tylerstambaugh/MMM-Strava-Last-Activity-Map"
+}

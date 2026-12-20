@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows output of commands executed on the host.",
+  "maintainer": "karsten13",
+  "name": "MMM-Shell-Output",
+  "url": "https://gitlab.com/khassel/MMM-Shell-Output"
+}

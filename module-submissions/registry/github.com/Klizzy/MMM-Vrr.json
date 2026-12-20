@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Easy configuration module to display bus and train arrivals/departures with different display types for Germany (VRR and more EFA).",
+  "maintainer": "Klizzy",
+  "name": "MMM-Vrr",
+  "url": "https://github.com/Klizzy/MMM-Vrr"
+}

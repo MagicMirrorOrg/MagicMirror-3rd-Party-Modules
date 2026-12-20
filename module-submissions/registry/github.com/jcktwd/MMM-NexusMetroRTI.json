@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Shows live estimates of train arrival times at stations along the Nexus Tyne and Wear Metro, located in the North-East of the UK.",
+  "maintainer": "jcktwd",
+  "name": "MMM-NexusMetroRTI",
+  "url": "https://github.com/jcktwd/MMM-NexusMetroRTI"
+}

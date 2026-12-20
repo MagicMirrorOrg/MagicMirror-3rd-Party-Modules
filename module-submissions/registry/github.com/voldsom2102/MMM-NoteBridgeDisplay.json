@@ -1,0 +1,7 @@
+{
+  "category": "Productivity",
+  "description": "Display notes from your Note Bridge Android app directly on your MagicMirror, with automatic syncing and customizable display options.",
+  "maintainer": "voldsom2102",
+  "name": "MMM-NoteBridgeDisplay",
+  "url": "https://github.com/voldsom2102/MMM-NoteBridgeDisplay"
+}

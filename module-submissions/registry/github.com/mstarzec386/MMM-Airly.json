@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Air pollution in Polish cities. Data from [airly](https://airly.eu).",
+  "maintainer": "mstarzec386",
+  "name": "MMM-Airly",
+  "url": "https://github.com/mstarzec386/MMM-Airly"
+}

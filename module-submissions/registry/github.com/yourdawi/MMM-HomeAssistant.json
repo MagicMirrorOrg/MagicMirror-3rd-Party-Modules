@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display information out of HomeAssistant.",
+  "maintainer": "Dawi",
+  "name": "MMM-HomeAssistant",
+  "url": "https://github.com/yourdawi/MMM-HomeAssistant"
+}

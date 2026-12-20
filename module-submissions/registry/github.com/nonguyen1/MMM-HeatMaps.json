@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Visualize data as heatmaps, charts, and more. A lightweight wrapper over Heat.js with live file updates.",
+  "maintainer": "nonguyen1",
+  "name": "MMM-HeatMaps",
+  "url": "https://github.com/nonguyen1/MMM-HeatMaps"
+}

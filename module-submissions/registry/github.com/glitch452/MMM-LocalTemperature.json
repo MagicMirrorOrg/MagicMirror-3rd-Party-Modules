@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Show the temperature and/or humidity from a DHT11, DHT22, or AM2302 sensor.",
+  "maintainer": "glitch452",
+  "name": "MMM-LocalTemperature",
+  "url": "https://github.com/glitch452/MMM-LocalTemperature"
+}

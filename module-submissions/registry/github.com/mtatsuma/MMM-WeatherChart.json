@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display a weather forecast chart using [OpenWeather](https://openweathermap.org) API and [Chart.js](https://www.chartjs.org), an open-source library to plot data on charts.",
+  "maintainer": "mtatsuma",
+  "name": "MMM-WeatherChart",
+  "url": "https://github.com/mtatsuma/MMM-WeatherChart"
+}

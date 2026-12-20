@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Detecting 3D gesture with GestIC Sensor (MGC3130).",
+  "maintainer": "jancalve",
+  "name": "MMM-Flick-Gestures",
+  "url": "https://github.com/jancalve/MMM-flick-gestures"
+}

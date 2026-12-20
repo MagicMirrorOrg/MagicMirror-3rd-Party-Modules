@@ -1,0 +1,7 @@
+{
+  "category": "Health",
+  "description": "Displays last reading from your Dexcom G6 via the share API.",
+  "maintainer": "balharrie",
+  "name": "MMM-SugarValue",
+  "url": "https://github.com/balharrie/MMM-SugarValue"
+}

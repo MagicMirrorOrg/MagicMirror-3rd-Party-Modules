@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Load the images from a users Instagram feed. The images are displayed on the mirror and animated. API key required.",
+  "maintainer": "kapsolas",
+  "name": "MMM-Instagram",
+  "url": "https://github.com/kapsolas/MMM-Instagram",
+  "outdated": "Deprecated. Doesn't work anymore. Checkout issue 17."
+}

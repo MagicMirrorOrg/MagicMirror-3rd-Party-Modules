@@ -201,6 +201,7 @@
     "Menturan": 2,
     "MichMich": 3,
     "Michael Scharl": 2,
+    "Michdo93": 6,
     "MichiMich": 1,
     "MikeBishop": 2,
     "MitchSS": 1,
@@ -309,7 +310,7 @@
     "Tom Dierckx": 1,
     "Tom-Hirschberger": 15,
     "Tomadelostacos": 1,
-    "TouaregWarrior": 16,
+    "TouaregWarrior": 21,
     "Tueti": 1,
     "Txukie": 2,
     "Tydyrium": 1,
@@ -526,6 +527,7 @@
     "grabenhenrich": 2,
     "gravitykillseverything": 2,
     "gueguet": 2,
+    "guffisk7": 1,
     "hakanmhmd": 1,
     "hamsil": 1,
     "hannic": 1,
@@ -886,13 +888,13 @@
     "zuo000": 1,
     "zzflops": 1
   },
-  "moduleCounter": 1566,
-  "modulesWithImageCounter": 930,
-  "modulesWithIssuesCounter": 1531,
+  "moduleCounter": 1578,
+  "modulesWithImageCounter": 956,
+  "modulesWithIssuesCounter": 1554,
   "repositoryHoster": {
     "bitbucket": 1,
     "codeberg": 1,
-    "github": 1553,
+    "github": 1565,
     "gitlab": 11
   }
 }

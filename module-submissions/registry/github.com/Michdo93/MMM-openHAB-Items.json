@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show and control [openHAB](https://www.openhab.org/) 4/5 items with real-time updates and token authentication: switches, dimmers, color lights, rollershutters and players by touch, values in their openHAB format. Modernized successor of MMM-OpenHAB-Items.",
+  "maintainer": "Michdo93",
+  "name": "MMM-openHAB-Items",
+  "url": "https://github.com/Michdo93/MMM-openHAB-Items"
+}

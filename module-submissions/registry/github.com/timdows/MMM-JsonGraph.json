@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Creates a SVG bar chart based on a list gathered from a JSON request.",
+  "maintainer": "Timdows",
+  "name": "MMM-JsonGraph",
+  "url": "https://github.com/timdows/MMM-JsonGraph"
+}

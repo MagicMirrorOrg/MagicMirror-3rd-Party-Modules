@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Rewrite of MMM-Brewdog, using new API and more info.",
+  "maintainer": "phpwun",
+  "name": "MMM-DogBrew",
+  "url": "https://github.com/phpwun/MMM-Dogbrew"
+}

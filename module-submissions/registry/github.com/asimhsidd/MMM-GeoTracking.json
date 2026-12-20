@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Geo-track a moving object on the map by continuously listening to a pubnub channel where the publisher (example file attached) has to publish the new location (lat, lon) as and when moves.",
+  "maintainer": "asimhsidd",
+  "name": "MMM-GeoTracking",
+  "url": "https://github.com/asimhsidd/MMM-GeoTracking"
+}

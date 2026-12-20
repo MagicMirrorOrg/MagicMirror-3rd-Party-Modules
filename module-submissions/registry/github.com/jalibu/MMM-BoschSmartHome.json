@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "A client interface for the Bosch Smart Home System. Supports rooms, Window/Door contacts, Room Climate Controls, Thermostats, Twinguards, Visualization of Temperature, Humidity and Purity, Bosch Home Connect Dishwashers, Philips Hue Bridge.",
+  "maintainer": "jalibu",
+  "name": "MMM-BoschSmartHome",
+  "url": "https://github.com/jalibu/MMM-BoschSmartHome",
+  "outdated": "Unmaintained. Developer is no longer active."
+}

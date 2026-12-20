@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display images fullscreen, one at a time on a fixed interval, from [Immich](https://immich.app/).",
+  "maintainer": "pelaxa",
+  "name": "MMM-ImmichSlideShow",
+  "url": "https://github.com/pelaxa/MMM-ImmichSlideShow"
+}

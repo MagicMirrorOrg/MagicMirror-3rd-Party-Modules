@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Unofficial module showing departure times from given stops for the public transport service in Trøndelag, Norway - AtB.",
+  "maintainer": "Springvar",
+  "name": "MMM-AtbSanntid",
+  "url": "https://github.com/Springvar/MMM-AtbSanntid"
+}

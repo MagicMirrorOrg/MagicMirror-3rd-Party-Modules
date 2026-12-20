@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Hourly weather designed for bottom bar position using the Climacell API.",
+  "maintainer": "Mykle1",
+  "name": "MMM-Climacell-Hourly",
+  "url": "https://github.com/mykle1/MMM-Climacell-Hourly",
+  "outdated": "Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'."
+}

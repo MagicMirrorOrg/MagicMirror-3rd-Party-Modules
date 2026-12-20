@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Show rain forecast weather maps based on OpenStreeMap. Highlight multiple points of interest with colored markers.",
+  "maintainer": "jupadin",
+  "name": "MMM-RainForecast",
+  "url": "https://github.com/jupadin/MMM-RainForecast"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it.",
+  "maintainer": "MarcLandis",
+  "name": "MMM-PIR-Sensor",
+  "url": "https://github.com/MarcLandis/MMM-PIR-Sensor",
+  "outdated": "Deprecated. The author no longer works on it. Try [MMM-Universal-Pir](https://gitlab.com/khassel/MMM-Universal-Pir) instead."
+}

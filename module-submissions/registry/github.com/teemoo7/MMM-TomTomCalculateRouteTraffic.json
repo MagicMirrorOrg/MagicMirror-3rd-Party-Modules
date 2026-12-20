@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Calculate routes with TomTom API (free), and display travel time with traffic delays.",
+  "maintainer": "teemoo7",
+  "name": "MMM-TomTomCalculateRouteTraffic",
+  "url": "https://github.com/teemoo7/MMM-TomTomCalculateRouteTraffic"
+}

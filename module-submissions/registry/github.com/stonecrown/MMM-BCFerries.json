@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays the current info for scheduled sailings of specified BC Ferries route.",
+  "maintainer": "stonecrown",
+  "name": "MMM-BCFerries",
+  "url": "https://github.com/stonecrown/MMM-BCFerries"
+}

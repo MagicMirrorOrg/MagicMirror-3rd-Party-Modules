@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display live info from your 3D printer running [RepRapFirmware](https://github.com/dc42/RepRapFirmware). This firmware is mainly used on [Duet3D control boards (Duet Wifi & Ethernet)](https://www.duet3d.com).",
+  "maintainer": "arirobinson",
+  "name": "MMM-RepRapFirmware",
+  "url": "https://github.com/arirobinson/MMM-RepRapFirmware"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows a random Arla recipe with QR code and cooking time.",
+  "maintainer": "dentrass",
+  "name": "MMM-ArlaRandomMeal",
+  "url": "https://github.com/dentrass/MMM-ArlaRandomMeal"
+}

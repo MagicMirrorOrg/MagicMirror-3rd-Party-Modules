@@ -1,0 +1,7 @@
+{
+  "category": "Voice Control",
+  "description": "Hotword detector / Voice Commander / Utterance recorder with Picovoice.",
+  "maintainer": "MMRIZE",
+  "name": "MMM-Hotword2",
+  "url": "https://github.com/MMRIZE/MMM-Hotword2"
+}

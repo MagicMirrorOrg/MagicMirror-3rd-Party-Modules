@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "A simple module to display user karma from Reddit.com.",
+  "maintainer": "rcberg3",
+  "name": "MMM-RedditKarma",
+  "url": "https://github.com/rcberg3/MMM-RedditKarma"
+}

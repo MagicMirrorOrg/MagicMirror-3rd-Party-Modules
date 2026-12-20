@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Use the keyboard to open and close a popupwindow in the MagicMirror². Like lets say using the \"q\" key will open a popupwindow on MagicMirror's webpage. Using the iFrame to display web content.",
+  "maintainer": "MJØD",
+  "name": "KeyDisplayed",
+  "url": "https://github.com/l0b5ter/KeyDisplayed"
+}

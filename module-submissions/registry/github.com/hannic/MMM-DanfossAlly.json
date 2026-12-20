@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays your Danfoss Ally thermostat data.",
+  "maintainer": "hannic",
+  "name": "MMM-DanfossAlly",
+  "url": "https://github.com/hannic/MMM-DanfossAlly"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display CO2 readings from MH-Z19 sensor.",
+  "maintainer": "awitwicki",
+  "name": "MMM-MHZ19",
+  "url": "https://github.com/awitwicki/MMM-MHZ19"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Keep track of the covid19 vaccination progress for Germany/German states.",
+  "maintainer": "fhinder",
+  "name": "MMM-Covid19-Vaccination",
+  "url": "https://github.com/fhinder/MMM-Covid19-Vaccination",
+  "outdated": "Obsolete, no new data since 2022-04-27."
+}

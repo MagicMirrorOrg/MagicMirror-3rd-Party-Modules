@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Run shell commands based on notifications and use the name and/or payload of the notification as arguments (optional).",
+  "maintainer": "Tom-Hirschberger",
+  "name": "MMM-Notification-To-Command",
+  "url": "https://github.com/Tom-Hirschberger/MMM-Notification-To-Command"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Finance",
+  "description": "Display current electrical spot prices in northern Europe (also works in Germany).",
+  "maintainer": "cSharpBastard",
+  "name": "MMM-Nordic-Electrical-Spot-Prices",
+  "url": "https://github.com/cSharpBastard/mmm-nordic-electrical-spot-prices"
+}

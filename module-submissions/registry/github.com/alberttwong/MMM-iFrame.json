@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "A simple way to add an iFrame of any web content. Supports multiple URLs and will rotate between them. Works with static pages or streams like Nest Cam, D-Link Cameras, Twitch.tv, YouTube and more.",
+  "maintainer": "alberttwong",
+  "name": "MMM-iFrame",
+  "url": "https://github.com/alberttwong/MMM-iFrame",
+  "outdated": "Abandoned. Repo has been archived at 2024-18-24."
+}

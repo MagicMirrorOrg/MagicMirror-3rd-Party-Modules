@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Displays live system statistics from your unRAID server using its GraphQL API.",
+  "maintainer": "artificialai223",
+  "name": "unRAID-MMM",
+  "url": "https://github.com/artificialai223/unRAID-MMM"
+}

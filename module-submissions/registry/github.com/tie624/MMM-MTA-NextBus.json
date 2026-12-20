@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays the arrival time of the next few buses for a particular bus stop. This is for the Metropolitan Transit Authority (MTA) in New York City.",
+  "maintainer": "Tie",
+  "name": "MMM-MTA-NextBus",
+  "url": "https://github.com/tie624/MMM-MTA-NextBus"
+}

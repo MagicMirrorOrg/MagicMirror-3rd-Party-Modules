@@ -3,7 +3,7 @@
     {
       "category": "Transport / Travel",
       "description": "Station monitor for bicycle networks based on the Socialbicycles API/Infrastructure, e.g. Wavelo in Kraków, Poland.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": false,
       "id": "0lek/MMM-socialbicycles",
       "image": "MMM-socialbicycles---0lek.webp",
       "isArchived": false,
@@ -20,7 +20,7 @@
     {
       "category": "Outdated Modules",
       "description": "Live covid19 numbers provided via <https://covid19api.com/>.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "0m4r/MMM-covid19",
       "isArchived": false,
       "maintainer": "0m4r",
@@ -37,7 +37,7 @@
     {
       "category": "Sports",
       "description": "Display live scores of Euro 2024 football games.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "0m4r/MMM-euro2024",
       "image": "MMM-euro2024---0m4r.webp",
       "isArchived": false,
@@ -50,7 +50,7 @@
     {
       "category": "Sports",
       "description": "Display live scores of your favorite football leagues/competitions.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "0m4r/MMM-SoccerLiveScore",
       "image": "MMM-SoccerLiveScore---0m4r.webp",
       "isArchived": false,
@@ -68,7 +68,7 @@
     {
       "category": "Sports",
       "description": "Displays biathlon race results and upcoming events. It relies on the official biathlon API to provide up-to-date information.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "2hdlockness/MMM-Biathlon",
       "image": "MMM-Biathlon---2hdlockness.webp",
       "isArchived": false,
@@ -85,7 +85,7 @@
     {
       "category": "Entertainment / Misc",
       "description": "Nice gifs on the theme of \"IronMan\".",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "2hdlockness/MMM-IronManGIF",
       "image": "MMM-IronManGIF---2hdlockness.webp",
       "isArchived": false,
@@ -98,7 +98,7 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "A module to retrieve and display Linky consumption data using CONSO API. Intended for French users.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "2hdlockness/MMM-Linky",
       "image": "MMM-Linky---2hdlockness.webp",
       "isArchived": false,
@@ -119,7 +119,7 @@
     {
       "category": "Transport / Travel",
       "description": "Display Dutch bus and some other public transports for a targeted set of bus stops.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "73cirdan/MMM-bustimes",
       "image": "MMM-bustimes---cirdan.webp",
       "isArchived": false,
@@ -137,7 +137,7 @@
     {
       "category": "Weather",
       "description": "2 hour Dutch rain forecast graph based on Buienradar.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "73cirdan/MMM-rainfc",
       "image": "MMM-rainfc---cirdan.webp",
       "isArchived": false,
@@ -154,7 +154,7 @@
     {
       "category": "Entertainment / Misc",
       "description": "Show exhibits of the Rijks Museum.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "73cirdan/MMM-Rijks",
       "image": "MMM-Rijks---73cirdan.webp",
       "isArchived": false,
@@ -182,7 +182,7 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Displays Woot! featured daily deals in a carousel like grid.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AdamKogut/MMM-WootDeals",
       "image": "MMM-WootDeals---AdamKogut.webp",
       "isArchived": false,
@@ -198,9 +198,11 @@
     {
       "category": "Sports",
       "description": "Displays the Top 25 College Football Teams (USA) based on the Associated Press Polling.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AdamMoses-GitHub/MMM-CollegeFootballTop25",
+      "image": "MMM-CollegeFootballTop25---AdamMoses-GitHub.webp",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "AdamMoses-GitHub",
       "maintainerURL": "https://github.com/AdamMoses-GitHub",
       "name": "MMM-CollegeFootballTop25",
@@ -209,9 +211,11 @@
     {
       "category": "Transport / Travel",
       "description": "Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AdamMoses-GitHub/MMM-DCMetroTrainTimes",
+      "image": "MMM-DCMetroTrainTimes---AdamMoses-GitHub.webp",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "AdamMoses-GitHub",
       "maintainerURL": "https://github.com/AdamMoses-GitHub",
       "name": "MMM-DCMetroTrainTimes",
@@ -220,9 +224,11 @@
     {
       "category": "Entertainment / Misc",
       "description": "Displays the Rotten Tomatoes meter score for the current box office and movies coming soon.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AdamMoses-GitHub/MMM-RottenTomatoes",
+      "image": "MMM-RottenTomatoes---AdamMoses-GitHub.webp",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "AdamMoses-GitHub",
       "maintainerURL": "https://github.com/AdamMoses-GitHub",
       "name": "MMM-RottenTomatoes",
@@ -231,9 +237,11 @@
     {
       "category": "Entertainment / Misc",
       "description": "Displays tweets a few at a time from a user's home timeline or list.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AdamMoses-GitHub/MMM-TweetsByTimelineOrList",
+      "image": "MMM-TweetsByTimelineOrList---AdamMoses-GitHub.webp",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "AdamMoses-GitHub",
       "maintainerURL": "https://github.com/AdamMoses-GitHub",
       "name": "MMM-TweetsByTimelineOrList",
@@ -242,7 +250,7 @@
     {
       "category": "Entertainment / Misc",
       "description": "Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AdamMoses-GitHub/MMM-TwitterTrendsByPlace",
       "image": "MMM-TwitterTrendsByPlace---AdamMoses-GitHub.webp",
       "isArchived": false,
@@ -262,7 +270,7 @@
     {
       "category": "Transport / Travel",
       "description": "Display real-time estimations for public transport stops in Bratislava, Slovakia.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Adman/MMM-imhdsk",
       "image": "MMM-imhdsk---Adman.webp",
       "isArchived": false,
@@ -498,9 +506,11 @@
     {
       "category": "Weather",
       "description": "Weather aware background image generator using a free AI service, which is highly configureable",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AJOCHAM/MMM-AIWallpaper",
+      "image": "MMM-AIWallpaper---ajocham.webp",
       "isArchived": false,
+      "license": "Apache-2.0",
       "maintainer": "ajocham",
       "maintainerURL": "https://github.com/AJOCHAM",
       "name": "MMM-AIWallpaper",
@@ -509,10 +519,11 @@
     {
       "category": "Education",
       "description": "Displays a simple timetable. Configuration exclusively via config.js. Supports iCal holiday calendars, multiple children, colors, times, and rooms.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "AJOCHAM/MMM-Stundenplan",
       "isArchived": false,
-      "license": "ISC",
+      "license": "MIT",
+      "licenseStatus": "mismatch",
       "maintainer": "AJocham",
       "maintainerURL": "https://github.com/AJOCHAM",
       "name": "MMM-Stundenplan",
@@ -1249,7 +1260,7 @@
     {
       "category": "Cryptocurrency",
       "description": "Display the current status of a BitAXE OS open source bitcoin miner.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "ASteinsdoerfer/MMM-Gamma601",
       "image": "MMM-Gamma601---ASteinsdoerfer.webp",
       "isArchived": false,
@@ -1270,9 +1281,11 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Displays the current status of a Husqvarna Automower.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "ASteinsdoerfer/MMM-HusqvarnaAutomower",
+      "image": "MMM-HusqvarnaAutomower---ASteinsdoerfer.webp",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "ASteinsdoerfer",
       "maintainerURL": "https://github.com/ASteinsdoerfer",
       "name": "MMM-HusqvarnaAutomower",
@@ -1281,7 +1294,7 @@
     {
       "category": "Development / Core MagicMirror²",
       "description": "Basic template how to open a local textfile, extract data and display on screen.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "ASteinsdoerfer/MMM-Photovoltaik",
       "image": "MMM-Phototvoltaik---ASteinsdoerfer.webp",
       "isArchived": false,
@@ -8502,6 +8515,32 @@
       "url": "https://github.com/gueguet/MMM-Hue-Controller"
     },
     {
+      "category": "Entertainment / Misc",
+      "description": "Personal AI stylist: the mirror's camera takes a photo and a vision AI compliments your outfit and answers follow-up questions by voice or tap. Runs fully locally with Ollama and Whisper, no cloud and no API key.",
+      "hasGithubIssues": null,
+      "id": "guffisk7/MMM-OutfitCoach",
+      "image": "MMM-OutfitCoach---guffisk7.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "guffisk7",
+      "maintainerURL": "https://github.com/guffisk7",
+      "name": "MMM-OutfitCoach",
+      "tags": [
+        "ollama",
+        "llm",
+        "vision",
+        "outfit",
+        "voice",
+        "speech-recognition",
+        "whisper",
+        "camera",
+        "stylist",
+        "local-ai",
+        "privacy"
+      ],
+      "url": "https://github.com/guffisk7/MMM-OutfitCoach"
+    },
+    {
       "category": "Finance",
       "description": "Displays current stock prices of companies using YAHOO FINANCE API.",
       "hasGithubIssues": null,
@@ -9743,7 +9782,7 @@
       "url": "https://github.com/jacquesCedric/MMM-darksky-hourly"
     },
     {
-      "category": "Utility / IoT / 3rd Party / Integration",
+      "category": "Outdated Modules",
       "description": "A client interface for the Bosch Smart Home System. Supports rooms, Window/Door contacts, Room Climate Controls, Thermostats, Twinguards, Visualization of Temperature, Humidity and Purity, Bosch Home Connect Dishwashers, Philips Hue Bridge.",
       "hasGithubIssues": null,
       "id": "jalibu/MMM-BoschSmartHome",
@@ -9753,6 +9792,7 @@
       "maintainer": "jalibu",
       "maintainerURL": "https://github.com/jalibu",
       "name": "MMM-BoschSmartHome",
+      "outdated": "Unmaintained. Developer is no longer active.",
       "tags": [
         "bosch smart home",
         "smart home"
@@ -10629,7 +10669,7 @@
     {
       "category": "Productivity",
       "description": "Displays a shared household need/shopping list on your mirror. Add items from any device through the built-in admin web interface — they appear on the mirror immediately. When you've picked something up, tap it on the mirror to cross it off; after 60 seconds it's removed and logged to history.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "johnster000/MMM-NeedList",
       "image": "MMM-NeedList---johnster000.webp",
       "isArchived": false,
@@ -10649,7 +10689,7 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Shows what's currently playing on your Google Nest / Chromecast speakers. It discovers speakers automatically on your local network and displays album art, song title, artist, and the speaker name — with play/pause/skip controls right on the mirror.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "johnster000/MMM-NowPlaying",
       "image": "MMM-NowPlaying---johnster000.webp",
       "isArchived": false,
@@ -10670,7 +10710,7 @@
     {
       "category": "Productivity",
       "description": "Displays household members and their assigned tasks on the mirror, with admin interface.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "johnster000/MMM-Tasklist",
       "image": "MMM-Tasklist---johnster000.webp",
       "isArchived": false,
@@ -10690,9 +10730,11 @@
     {
       "category": "Outdated Modules",
       "description": "Displays a Precipitation Radar for your location.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jojoduquartier/MMM-RAIN-RADAR",
+      "image": "MMM-RAIN-RADAR---jojoDuQuartier.webp",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "jojoDuQuartier",
       "maintainerURL": "https://github.com/jojoduquartier",
       "name": "MMM-RAIN-RADAR",
@@ -10750,7 +10792,7 @@
     {
       "category": "Productivity",
       "description": "Track family chores with personal tasks, rotating daily assignments that cycle through family members on completion, configurable family-wide summary and per-person views, interactive on-mirror checkboxes, and a web-based admin panel with activity history and optional PIN protection.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jonyo/MMM-FamilyChores",
       "image": "MMM-FamilyChores---jonyo.webp",
       "isArchived": false,
@@ -10821,7 +10863,7 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Show user notifications of a site that runs on [Discourse](https://www.discourse.org).",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jordy-u/MMM-Discourse-notifications",
       "image": "MMM-Discourse-notifications---jordy-u & OsinixXx.webp",
       "isArchived": false,
@@ -10838,11 +10880,11 @@
     {
       "category": "News / Information",
       "description": "Displays information from the [flatastic](https://www.flatastic-app.com) commune management app.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "joschi27/MMM-Flatastic",
-      "image": "MMM-Flatastic---joschi27.webp",
       "isArchived": false,
-      "license": "ISC",
+      "license": "MIT",
+      "licenseStatus": "mismatch",
       "maintainer": "joschi27",
       "maintainerURL": "https://github.com/joschi27",
       "name": "MMM-Flatastic",
@@ -10870,7 +10912,7 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Post a message to your mirror either by MagicMirror API post or manual update (entering text onscreen).",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jpcaldwell30/MMM-CustomMessage",
       "image": "MMM-CustomMessage---jpcaldwell30.webp",
       "isArchived": false,
@@ -10887,9 +10929,11 @@
     {
       "category": "Entertainment / Misc",
       "description": "Displays new music releases from tracked artists on musicbutler.io.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jrettsch/MMM-MusicButler",
+      "image": "MMM-MusicButler---jrettsch.webp",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "jrettsch",
       "maintainerURL": "https://github.com/jrettsch",
       "name": "MMM-MusicButler",
@@ -10898,7 +10942,7 @@
     {
       "category": "Transport / Travel",
       "description": "Displays the number of available bikes at selected stations of the Boston public bike system (Bluebikes).",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jschless/MMM-Bluebikes",
       "image": "MMM-Bluebikes---jschless.webp",
       "isArchived": false,
@@ -10915,7 +10959,7 @@
     {
       "category": "Entertainment / Misc",
       "description": "Displays information about beers available from Brewdog.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jsteel715/MMM-Brewdog",
       "isArchived": false,
       "maintainer": "jsteel715",
@@ -10926,7 +10970,7 @@
     {
       "category": "Entertainment / Misc",
       "description": "Displays some funny Confucius say quotes.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jttaylor/MMM-Confucius-say",
       "image": "MMM-Confucius-say---jttaylor.webp",
       "isArchived": false,
@@ -10942,7 +10986,7 @@
     {
       "category": "Health",
       "description": "Displays real-time baby tracking data from Baby Buddy: last feeding, sleep, diaper changes, and active timers. Supports multiple children with an auto-cycling carousel.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jualfoar/MMM-BabyBuddy",
       "image": "MMM-BabyBuddy---jualfoar.webp",
       "isArchived": false,
@@ -10960,7 +11004,7 @@
     {
       "category": "Transport / Travel",
       "description": "Shows ETA for buses for a given stop using OneBusAway API.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jugler/MMM-OneBusAway",
       "isArchived": false,
       "maintainer": "Jesus Silva",
@@ -10984,7 +11028,7 @@
     {
       "category": "Entertainment / Misc",
       "description": "Displays the live timetable of the German pop culture TV/Streaming channel RocketBeansTV.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "juliankern/MMM-rbtv-sendeplan",
       "isArchived": false,
       "maintainer": "juliankern",
@@ -11012,7 +11056,7 @@
     {
       "category": "Sports",
       "description": "Displays the current driver standings of the current Formula 1 season.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jupadin/MMM-F1",
       "isArchived": false,
       "license": "MIT",
@@ -11024,9 +11068,10 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Display received MQTT messages from a MQTT-Broker.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jupadin/MMM-MQTT",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "jupadin",
       "maintainerURL": "https://github.com/jupadin",
       "name": "MMM-MQTT",
@@ -11035,9 +11080,10 @@
     {
       "category": "Sports",
       "description": "Display scores of National Basketball Association.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jupadin/MMM-NBA",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "jupadin",
       "maintainerURL": "https://github.com/jupadin",
       "name": "MMM-NBA",
@@ -11046,9 +11092,10 @@
     {
       "category": "Weather",
       "description": "Show rain forecast weather maps based on OpenStreeMap. Highlight multiple points of interest with colored markers.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jupadin/MMM-RainForecast",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "jupadin",
       "maintainerURL": "https://github.com/jupadin",
       "name": "MMM-RainForecast",
@@ -11057,7 +11104,7 @@
     {
       "category": "Transport / Travel",
       "description": "Departure Monitor for stations in the Rhein-Neckar-Verkehr (RNV) public traffic network.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jupadin/MMM-RNV",
       "isArchived": false,
       "license": "MIT",
@@ -11073,9 +11120,10 @@
     {
       "category": "Entertainment / Misc",
       "description": "Display images from Unsplash as wallpapers.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jupadin/MMM-Wallpaper",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "jupadin",
       "maintainerURL": "https://github.com/jupadin",
       "name": "MMM-Wallpaper",
@@ -11084,9 +11132,10 @@
     {
       "category": "Entertainment / Misc",
       "description": "Displays either the daily XKCD comic or a random XKCD comic.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "jupadin/MMM-XKCD",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "jupadin",
       "maintainerURL": "https://github.com/jupadin",
       "name": "MMM-XKCD",
@@ -11149,9 +11198,11 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Show the date you must be born before to enter premises.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "justjim1220/MMM-BornBeforeDate",
+      "image": "MMM-BornBeforeDate---justjim1220.webp",
       "isArchived": false,
+      "license": "GPL-3.0",
       "maintainer": "justjim1220",
       "maintainerURL": "https://github.com/justjim1220",
       "name": "MMM-BornBeforeDate",
@@ -11160,9 +11211,11 @@
     {
       "category": "Entertainment / Misc",
       "description": "modified defult clock showing only the digital part.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "justjim1220/MMM-DigClock",
+      "image": "MMM-DigClock---justjim1220.webp",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "justjim1220",
       "maintainerURL": "https://github.com/justjim1220",
       "name": "MMM-DigClock",
@@ -11171,7 +11224,7 @@
     {
       "category": "Entertainment / Misc",
       "description": "A vintage-style Digital Alarm Clock integrating MMM-DigClock and MMM-AlarmClock.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "justjim1220/MMM-DigitalAlarmClock",
       "image": "MMM-DigitalAlarmClock---justjim1220.webp",
       "isArchived": false,
@@ -11187,9 +11240,11 @@
     {
       "category": "Entertainment / Misc",
       "description": "Modified from cowboydude's MMM-Xmas for different holidays, events, et.al.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "justjim1220/MMM-HolidayLights",
+      "image": "MMM-HolidayLights---justjim1220.webp",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "justjim1220",
       "maintainerURL": "https://github.com/justjim1220",
       "name": "MMM-HolidayLights",
@@ -11198,7 +11253,7 @@
     {
       "category": "Entertainment / Misc",
       "description": "A video player with buttons to select a video to play.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "justjim1220/MMM-MyVideoPlayer",
       "image": "MMM-MyVideoPlayer---justjim1220.webp",
       "isArchived": false,
@@ -11216,11 +11271,11 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Mod of the default newsfeed module - shows the logo and scrolls the headlines and brief description across the screen like those seen on the news channels.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "justjim1220/MMM-NewsFeedTicker",
       "image": "MMM-NewsFeedTicker---justjim1220.webp",
       "isArchived": false,
-      "license": "GPL-3.0-only",
+      "license": "GPL-3.0",
       "maintainer": "justjim1220",
       "maintainerURL": "https://github.com/justjim1220",
       "name": "MMM-NewsFeedTicker",
@@ -11234,9 +11289,10 @@
     {
       "category": "Entertainment / Misc",
       "description": "Load a playlist into a YouTube player, AND shuffle the videos in the playlist.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "justjim1220/MMM-RandomYouTubePlayer",
       "isArchived": false,
+      "license": "Unlicense",
       "maintainer": "justjim1220",
       "maintainerURL": "https://github.com/justjim1220",
       "name": "MMM-RandomYouTubePlayer",
@@ -12194,7 +12250,7 @@
         "eur",
         "dkk",
         "pln",
-        "ro",
+        "ron",
         "bgn",
         "no1",
         "no2",
@@ -12210,6 +12266,7 @@
         "dk1",
         "dk2",
         "pl",
+        "ro",
         "bg",
         "electricity consumption",
         "electricity price visualization",
@@ -12723,10 +12780,16 @@
       "description": "Display a diagram generated by Grafana.",
       "hasGithubIssues": null,
       "id": "MagicMirrorModules/MMM-GrafanaChart",
+      "image": "MMM-GrafanaChart---SvenSommer.webp",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "SvenSommer",
       "maintainerURL": "https://github.com/MagicMirrorModules",
       "name": "MMM-GrafanaChart",
+      "tags": [
+        "grafana",
+        "chart"
+      ],
       "url": "https://github.com/MagicMirrorModules/MMM-GrafanaChart"
     },
     {
@@ -13721,6 +13784,125 @@
       "maintainerURL": "https://github.com/michael5r",
       "name": "mmm-nest-status",
       "url": "https://github.com/michael5r/mmm-nest-status"
+    },
+    {
+      "category": "Entertainment / Misc",
+      "description": "Face recognition and hand gestures (swipe, open hand, fist, thumbs up) with one camera – OpenCV only (YuNet, SFace, MediaPipe hand models), no dlib, no cloud, Pi or USB camera; profiles via classes or MMM-ProfileSwitcher. Modernized successor of MMM-Face-Reco-DNN.",
+      "hasGithubIssues": null,
+      "id": "Michdo93/MMM-Face-Gesture",
+      "image": "MMM-Face-Gesture---Michdo93.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "Michdo93",
+      "maintainerURL": "https://github.com/Michdo93",
+      "name": "MMM-Face-Gesture",
+      "tags": [
+        "face recognition",
+        "gesture",
+        "opencv",
+        "yunet",
+        "sface",
+        "mediapipe",
+        "profiles"
+      ],
+      "url": "https://github.com/Michdo93/MMM-Face-Gesture"
+    },
+    {
+      "category": "Utility / IoT / 3rd Party / Integration",
+      "description": "Floor plan with live [openHAB](https://www.openhab.org/) 4/5 states via Server-Sent Events: lights glow, open windows and doors turn red, values appear per room; tap a light to switch it. Modernized successor of MMM-openhabfloorplan.",
+      "hasGithubIssues": null,
+      "id": "Michdo93/MMM-openHAB-Floorplan",
+      "image": "MMM-openHAB-Floorplan---Michdo93.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "Michdo93",
+      "maintainerURL": "https://github.com/Michdo93",
+      "name": "MMM-openHAB-Floorplan",
+      "tags": [
+        "openhab",
+        "openhab5",
+        "smart home",
+        "smart-mirror"
+      ],
+      "url": "https://github.com/Michdo93/MMM-openHAB-Floorplan"
+    },
+    {
+      "category": "Utility / IoT / 3rd Party / Integration",
+      "description": "Show and control [openHAB](https://www.openhab.org/) 4/5 items with real-time updates and token authentication: switches, dimmers, color lights, rollershutters and players by touch, values in their openHAB format. Modernized successor of MMM-OpenHAB-Items.",
+      "hasGithubIssues": null,
+      "id": "Michdo93/MMM-openHAB-Items",
+      "image": "MMM-openHAB-Items---Michdo93.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "Michdo93",
+      "maintainerURL": "https://github.com/Michdo93",
+      "name": "MMM-openHAB-Items",
+      "tags": [
+        "openhab",
+        "openhab5",
+        "smart home",
+        "smart-mirror"
+      ],
+      "url": "https://github.com/Michdo93/MMM-openHAB-Items"
+    },
+    {
+      "category": "Utility / IoT / 3rd Party / Integration",
+      "description": "Show only what needs attention in [openHAB](https://www.openhab.org/) 4/5 (open windows, oven still on, CO₂ too high) with conditions, groups and real-time updates; stays calm when all is fine. Modernized successor of MMM-openhabQuickWatch.",
+      "hasGithubIssues": null,
+      "id": "Michdo93/MMM-openHAB-QuickWatch",
+      "image": "MMM-openHAB-QuickWatch---Michdo93.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "Michdo93",
+      "maintainerURL": "https://github.com/Michdo93",
+      "name": "MMM-openHAB-QuickWatch",
+      "tags": [
+        "openhab",
+        "openhab5",
+        "smart home",
+        "smart-mirror"
+      ],
+      "url": "https://github.com/Michdo93/MMM-openHAB-QuickWatch"
+    },
+    {
+      "category": "Utility / IoT / 3rd Party / Integration",
+      "description": "Let [openHAB](https://www.openhab.org/) 4/5 control the mirror (display on/off e.g. by presence, pages, messages, brightness, reload); the mirror reports online state and last touch back to openHAB.",
+      "hasGithubIssues": null,
+      "id": "Michdo93/MMM-openHAB-Remote",
+      "image": "MMM-openHAB-Remote---Michdo93.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "Michdo93",
+      "maintainerURL": "https://github.com/Michdo93",
+      "name": "MMM-openHAB-Remote",
+      "tags": [
+        "openhab",
+        "openhab5",
+        "smart home",
+        "smart-mirror"
+      ],
+      "url": "https://github.com/Michdo93/MMM-openHAB-Remote"
+    },
+    {
+      "category": "Voice Control",
+      "description": "Offline voice control with wake word (\"Hallo Spiegel\", \"Magic Mirror\") using Whisper and Silero VAD via sherpa-onnx – no cloud, no Python, German and English; profiles, pages, own commands, MMM-voice compatible protocol. Modernized successor of MMM-voice.",
+      "hasGithubIssues": null,
+      "id": "Michdo93/MMM-Voice-Offline",
+      "image": "MMM-Voice-Offline---Michdo93.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "Michdo93",
+      "maintainerURL": "https://github.com/Michdo93",
+      "name": "MMM-Voice-Offline",
+      "tags": [
+        "voice",
+        "speech recognition",
+        "offline",
+        "whisper",
+        "sherpa-onnx",
+        "wake word"
+      ],
+      "url": "https://github.com/Michdo93/MMM-Voice-Offline"
     },
     {
       "category": "Transport / Travel",
@@ -21853,6 +22035,25 @@
       "url": "https://github.com/totoluto/MMM-SocketClientController"
     },
     {
+      "category": "News / Information",
+      "description": "Tracks Antarctica’s largest monitored icebergs using US National Ice Center data. Features rotating iceberg profiles, a polar map, dimensions, surface area, geographical coordinates, drift direction, estimated speed, historical area changes and size comparisons with familiar geographical locations.",
+      "hasGithubIssues": null,
+      "id": "TouaregWarrior/MMM-AntarcticIcebergTracker",
+      "image": "MMM-AntarcticIcebergTracker---TouaregWarrior.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "TouaregWarrior",
+      "maintainerURL": "https://github.com/TouaregWarrior",
+      "name": "MMM-AntarcticIcebergTracker",
+      "tags": [
+        "icebergs",
+        "antarctica",
+        "usnic",
+        "drift"
+      ],
+      "url": "https://github.com/TouaregWarrior/MMM-AntarcticIcebergTracker"
+    },
+    {
       "category": "Entertainment / Misc",
       "description": "Displays upcoming near-Earth asteroid encounters using NASA/JPL close-approach data. No API key required.",
       "hasGithubIssues": null,
@@ -21870,7 +22071,7 @@
         "nasa",
         "near-earth-objects"
       ],
-      "url": "https://github.com/TouaregWarrior/MMM-AsteroidWatch/"
+      "url": "https://github.com/TouaregWarrior/MMM-AsteroidWatch"
     },
     {
       "category": "Entertainment / Misc",
@@ -21890,7 +22091,25 @@
         "spacecraft",
         "astronomy"
       ],
-      "url": "https://github.com/TouaregWarrior/MMM-DeepSpaceNetwork/"
+      "url": "https://github.com/TouaregWarrior/MMM-DeepSpaceNetwork"
+    },
+    {
+      "category": "News / Information",
+      "description": "Displays the latest earthquakes worldwide using USGS data, with colour-coded magnitudes, locations, depths and event times. Features configurable magnitude thresholds, geographic filtering, significant earthquake alerts, new event highlighting and rolling 24-hour statistics.",
+      "hasGithubIssues": null,
+      "id": "TouaregWarrior/MMM-Earthquake",
+      "image": "MMM-Earthquake---TouaregWarrior.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "TouaregWarrior",
+      "maintainerURL": "https://github.com/TouaregWarrior",
+      "name": "MMM-Earthquake",
+      "tags": [
+        "earthquake",
+        "usgs",
+        "seismic"
+      ],
+      "url": "https://github.com/TouaregWarrior/MMM-Earthquake"
     },
     {
       "category": "Utility / IoT / 3rd Party / Integration",
@@ -21947,11 +22166,11 @@
         "latency",
         "monitoring"
       ],
-      "url": "https://github.com/TouaregWarrior/MMM-NetworkWatch/"
+      "url": "https://github.com/TouaregWarrior/MMM-NetworkWatch"
     },
     {
       "category": "News / Information",
-      "description": "A MagicMirror² module by TouaregWarrior showing how much electricity each British nuclear station is supplying and when offline units are expected back.",
+      "description": "Displays how much electricity each British nuclear station is supplying and when offline units are expected back.",
       "hasGithubIssues": null,
       "id": "TouaregWarrior/MMM-NuclearPower",
       "image": "MMM-NuclearPower---TouaregWarrior.webp",
@@ -22027,7 +22246,7 @@
     {
       "category": "Weather",
       "description": "Displays nearby river levels and flood warnings in England.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "TouaregWarrior/MMM-RiverWatch",
       "image": "MMM-RiverWatch---TouaregWarrior.webp",
       "isArchived": false,
@@ -22047,7 +22266,7 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Displays the next scheduled spacecraft launch - Global launches.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "TouaregWarrior/MMM-SpaceLaunch",
       "image": "MMM-SpaceLaunch---TouaregWarrior.webp",
       "isArchived": false,
@@ -22067,7 +22286,7 @@
     {
       "category": "Transport / Travel",
       "description": "Displays selected spacecraft, elapsed mission time, Earth distance and mission milestones. Distance is calculated from NASA/JPL Horizons Earth-centred geometric position vectors.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "TouaregWarrior/MMM-SpaceMissionTracker",
       "image": "MMM-SpaceMissionTracker---TouaregWarrior.webp",
       "isArchived": false,
@@ -22082,12 +22301,31 @@
         "astronomy",
         "missions"
       ],
-      "url": "https://github.com/TouaregWarrior/MMM-SpaceMissionTracker/"
+      "url": "https://github.com/TouaregWarrior/MMM-SpaceMissionTracker"
+    },
+    {
+      "category": "Entertainment / Misc",
+      "description": "Displays the number of people currently in space, with a breakdown by space station and a rotating crew list showing country flags, space agencies, spacecraft and days since launch.",
+      "hasGithubIssues": true,
+      "id": "TouaregWarrior/MMM-SpacePopulation",
+      "image": "MMM-SpacePopulation---TouaregWarrior.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "TouaregWarrior",
+      "maintainerURL": "https://github.com/TouaregWarrior",
+      "name": "MMM-SpacePopulation",
+      "tags": [
+        "space",
+        "astronauts",
+        "iss",
+        "spacecraft"
+      ],
+      "url": "https://github.com/TouaregWarrior/MMM-SpacePopulation"
     },
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Display Sunsynk solar, battery and household energy flow.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "TouaregWarrior/MMM-Sunsynk",
       "image": "MMM-Sunsynk---TouaregWarrior.webp",
       "isArchived": false,
@@ -22101,12 +22339,12 @@
         "battery",
         "energy"
       ],
-      "url": "https://github.com/TouaregWarrior/MMM-Sunsynk/"
+      "url": "https://github.com/TouaregWarrior/MMM-Sunsynk"
     },
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "A compact overview of Great Britain's electricity network. No API key required.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "TouaregWarrior/MMM-UKPowerGrid",
       "image": "MMM-UKPowerGrid---TouaregWarrior.webp",
       "isArchived": false,
@@ -22120,12 +22358,31 @@
         "carbon-intensity",
         "uk"
       ],
-      "url": "https://github.com/TouaregWarrior/MMM-UKPowerGrid/"
+      "url": "https://github.com/TouaregWarrior/MMM-UKPowerGrid"
+    },
+    {
+      "category": "News / Information",
+      "description": "Displays how full selected UK reservoirs are and how they compare with last year.",
+      "hasGithubIssues": true,
+      "id": "TouaregWarrior/MMM-UKReservoirs",
+      "image": "MMM-UKReservoirs---TouaregWarrior.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "TouaregWarrior",
+      "maintainerURL": "https://github.com/TouaregWarrior",
+      "name": "MMM-UKReservoirs",
+      "tags": [
+        "reservoirs",
+        "water",
+        "storage",
+        "uk"
+      ],
+      "url": "https://github.com/TouaregWarrior/MMM-UKReservoirs"
     },
     {
       "category": "Health",
       "description": "Displays recent official food recalls, allergy alerts and consumer product safety notices.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "TouaregWarrior/MMM-UKSafetyAlerts",
       "image": "MMM-UKSafetyAlerts---TouaregWarrior.webp",
       "isArchived": false,
@@ -22142,29 +22399,44 @@
       "url": "https://github.com/TouaregWarrior/MMM-UKSafetyAlerts"
     },
     {
+      "category": "News / Information",
+      "description": "Displays selected volcanic activity around the world from NOAA Aviation Weather Center and the Smithsonian / USGS Weekly Volcanic Activity Report.",
+      "hasGithubIssues": true,
+      "id": "TouaregWarrior/MMM-VolcanoWatch",
+      "image": "MMM-VolcanoWatch---TouaregWarrior.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "TouaregWarrior",
+      "maintainerURL": "https://github.com/TouaregWarrior",
+      "name": "MMM-VolcanoWatch",
+      "tags": [
+        "volcanoes",
+        "eruptions",
+        "alerts",
+        "smithsonian"
+      ],
+      "url": "https://github.com/TouaregWarrior/MMM-VolcanoWatch"
+    },
+    {
       "category": "Weather",
       "description": "A compact clock and current temperature display.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "TouaregWarrior/MMM-WeatherClock",
       "isArchived": false,
-      "license": "SEE LICENSE IN LICENSE.md",
+      "license": "NOASSERTION",
       "maintainer": "TouaregWarrior",
       "maintainerURL": "https://github.com/TouaregWarrior",
       "name": "MMM-WeatherClock",
-      "tags": [
-        "clock",
-        "weather",
-        "openweathermap",
-        "temperature"
-      ],
-      "url": "https://github.com/TouaregWarrior/MMM-WeatherClock/"
+      "url": "https://github.com/TouaregWarrior/MMM-WeatherClock"
     },
     {
       "category": "Transport / Travel",
       "description": "Shows on a TomTom map of your location the current traffic and actual traffic incidents like crashes and road construction. You can choose if you want traffic delay/jam or traffic speed/flow to be displayed.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Travelbacon/MMM-TomTomTrafficIncidents",
+      "image": "MMM-TomTomTrafficIncidents---travelbacon.webp",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "travelbacon",
       "maintainerURL": "https://github.com/Travelbacon",
       "name": "MMM-TomTomTrafficIncidents",
@@ -22315,7 +22587,7 @@
     {
       "category": "Entertainment / Misc",
       "description": "Displays the currently airing top movies in theaters around you.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Tueti/MMM-MovieListings",
       "image": "MMM-MovieListings---Tueti.webp",
       "isArchived": false,
@@ -22332,7 +22604,7 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Turns on or off a device connected to GPIO (in my case, an LCD screen) based on the input of a PIR device. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Txukie/MMM-LCDControl",
       "isArchived": false,
       "license": "MIT",
@@ -22348,7 +22620,7 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Takes a Selfie with an official Raspberry Pi Cam and can publish it to Facebook or Twitter. Needs API keys. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Txukie/MMM-Selfie",
       "isArchived": false,
       "license": "MIT",
@@ -22363,7 +22635,7 @@
     {
       "category": "Religion",
       "description": "Display a new verse per minute corresonding to the current time, from <https://bible.helloao.org/docs/>.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Tydyrium/MMM-BibleVerseClock",
       "isArchived": false,
       "license": "MIT",
@@ -22473,9 +22745,10 @@
     {
       "category": "News / Information",
       "description": "Display an Address Book type listing. It can be used as a simple address book or for any sort of data that can be fit into such a layout.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Unclearogre/MMM-AddressBook",
       "isArchived": false,
+      "license": "GPL-3.0",
       "maintainer": "Uncle Roger",
       "maintainerURL": "https://github.com/Unclearogre",
       "name": "MMM-AddressBook",
@@ -22484,9 +22757,10 @@
     {
       "category": "News / Information",
       "description": "Display static info in an HTML table.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Unclearogre/MMM-CustomTable",
       "isArchived": false,
+      "license": "GPL-3.0",
       "maintainer": "Uncle Roger",
       "maintainerURL": "https://github.com/Unclearogre",
       "name": "MMM-CustomTable",
@@ -22495,7 +22769,7 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Send messages to be displayed on your MagicMirror via e-mail.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Unclearogre/MMM-MailMessage",
       "image": "MMM-MailMessage---Uncle Roger.webp",
       "isArchived": false,
@@ -22719,7 +22993,7 @@
     {
       "category": "Entertainment / Misc",
       "description": "Spice up your life with a happy little painting and video of the man himself.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Veldrovive/MMM-Bob-Ross",
       "isArchived": false,
       "maintainer": "Veldrovive",
@@ -22730,9 +23004,10 @@
     {
       "category": "Development / Core MagicMirror²",
       "description": "Configure location and visibity of modules on defined pages.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Veldrovive/MMM-Page-Selector",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "Veldrovive",
       "maintainerURL": "https://github.com/Veldrovive",
       "name": "MMM-Page-Selector",
@@ -22741,7 +23016,7 @@
     {
       "category": "Voice Control",
       "description": "Highly configurable voice control based on annyang.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Veldrovive/MMM-Voice-Commands",
       "isArchived": false,
       "license": "ISC",
@@ -22926,9 +23201,11 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Track the status of your services with opened/closed ports.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Wanztwurst/MMM-portscan",
+      "image": "MMM-portscan---Wanztwurst.webp",
       "isArchived": false,
+      "license": "GPL-3.0",
       "maintainer": "Wanztwurst",
       "maintainerURL": "https://github.com/Wanztwurst",
       "name": "MMM-portscan",
@@ -23159,9 +23436,11 @@
     {
       "category": "Entertainment / Misc",
       "description": "Get notified when your favourite Twitch streamers go live.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "WilliamFitzjohn/MMM-TwitchAlert",
+      "image": "MMM-TwitchAlert---WilliamFitzjohn.webp",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "WilliamFitzjohn",
       "maintainerURL": "https://github.com/WilliamFitzjohn",
       "name": "MMM-TwitchAlert",
@@ -23243,11 +23522,11 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Display information from your Tado Smart Thermostat.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "WouterEekhout/MMM-Tado",
-      "image": "MMM-Tado---WouterEekhout.webp",
       "isArchived": false,
-      "license": "ISC",
+      "license": "MIT",
+      "licenseStatus": "mismatch",
       "maintainer": "WouterEekhout",
       "maintainerURL": "https://github.com/WouterEekhout",
       "name": "MMM-Tado",
@@ -23366,7 +23645,7 @@
     {
       "category": "Entertainment / Misc",
       "description": "Displays recently featured and highly rated free games from <https://itch.io>.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Xanthus1/MMM-ITCH-IO",
       "isArchived": false,
       "maintainer": "Xanthus1",
@@ -23377,7 +23656,7 @@
     {
       "category": "Utility / IoT / 3rd Party / Integration",
       "description": "Check the up/down status of servers/devices on your network.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "XBCreepinJesus/MMM-ServerStatus",
       "image": "MMM-ServerStatus---CreepinJesus.webp",
       "isArchived": false,
@@ -23395,7 +23674,7 @@
     {
       "category": "Entertainment / Misc",
       "description": "Show your upcoming Tvheadend recordings.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "XBCreepinJesus/MMM-TvheadendDVR",
       "image": "MMM-TvheadendDVR---CreepinJesus.webp",
       "isArchived": false,
@@ -23411,9 +23690,11 @@
     {
       "category": "Transport / Travel",
       "description": "Show live train departure/arrival times for the UK's National Rail network.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "XBCreepinJesus/MMM-UKLiveTrainDepartures",
+      "image": "MMM-UKLiveTrainDepartures---XBCreepinJesus.webp",
       "isArchived": false,
+      "license": "MIT",
       "maintainer": "XBCreepinJesus",
       "maintainerURL": "https://github.com/XBCreepinJesus",
       "name": "MMM-UKLiveTrainDepartures",
@@ -23422,7 +23703,7 @@
     {
       "category": "Transport / Travel",
       "description": "Displays real-time bus and tram departures for Łódź public transport (MPK Łódź).",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Xioner19/MMM-MPKLodz",
       "image": "MMM-MPKLodz---Xioner19.webp",
       "isArchived": false,
@@ -23459,7 +23740,7 @@
     {
       "category": "Transport / Travel",
       "description": "Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg. This version is updated to support multi-filtering and Vasttrafik's API version 4.",
-      "hasGithubIssues": null,
+      "hasGithubIssues": true,
       "id": "Xkhi/MMM-Vasttrafik-PublicTransport",
       "image": "MMM-Vasttrafik-PublicTransport---Xkhi.webp",
       "isArchived": false,

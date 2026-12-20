@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "This module allows you to control your MagicMirror² via an external API. It listens to the socket events which are deployed by your socket server.",
+  "maintainer": "totoluto",
+  "name": "MMM-SocketClientController",
+  "url": "https://github.com/totoluto/MMM-SocketClientController"
+}

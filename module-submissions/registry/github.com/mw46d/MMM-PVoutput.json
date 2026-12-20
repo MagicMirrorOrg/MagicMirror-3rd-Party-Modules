@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display Solar PV generation and consumption data based on pvoutput.org API.",
+  "maintainer": "mw46d",
+  "name": "MMM-PVoutput",
+  "url": "https://github.com/mw46d/MMM-PVoutput"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Display data from any JSON source.",
+  "maintainer": "amcolash",
+  "name": "MMM-json-feed",
+  "url": "https://github.com/amcolash/MMM-json-feed",
+  "outdated": "Deprecated. Repo has been archived at 2020-08-03."
+}

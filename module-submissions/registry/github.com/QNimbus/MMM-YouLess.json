@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "This module reads from a YouLess energy meter in your network to display realtime energy usage information.",
+  "maintainer": "QNimbus",
+  "name": "MMM-YouLess",
+  "url": "https://github.com/QNimbus/MMM-YouLess"
+}

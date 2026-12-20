@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "A simple PIR motion sensor module where you can specify your own commands for controlling gpio and screen.",
+  "maintainer": "karsten13",
+  "name": "MMM-Universal-Pir",
+  "url": "https://gitlab.com/khassel/MMM-Universal-Pir"
+}

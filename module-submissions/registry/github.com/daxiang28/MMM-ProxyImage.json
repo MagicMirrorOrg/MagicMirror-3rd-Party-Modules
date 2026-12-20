@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Display basic auth images through a simple Express proxy.",
+  "maintainer": "daxiang28",
+  "name": "MMM-ProxyImage",
+  "url": "https://github.com/daxiang28/MMM-ProxyImage"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Voice-Control module based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection.",
+  "maintainer": "Matzefication",
+  "name": "MMM-Hello-Mirror",
+  "url": "https://github.com/Matzefication/MMM-Hello-Mirror",
+  "outdated": "Abandoned. No reactions to issues since years. Seems not to work anymore."
+}

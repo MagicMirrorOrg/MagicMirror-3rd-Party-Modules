@@ -1,0 +1,7 @@
+{
+  "category": "Education",
+  "description": "Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example.",
+  "maintainer": "jmwyds",
+  "name": "MMM-WordOfTheDay",
+  "url": "https://github.com/jmwyds/MMM-WordOfTheDay"
+}

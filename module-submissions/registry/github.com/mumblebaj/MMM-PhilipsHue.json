@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Grab the status of your lights from your Hue Bridge with some updated features to display status of lights or groups.",
+  "maintainer": "mumblebaj",
+  "name": "MMM-PhilipsHue",
+  "url": "https://github.com/mumblebaj/MMM-PhilipsHue"
+}

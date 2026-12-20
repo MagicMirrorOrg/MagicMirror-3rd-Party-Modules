@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "An alternate home-assistant integration.",
+  "maintainer": "aserramonner",
+  "name": "MMM-hass",
+  "url": "https://github.com/aserramonner/MMM-HASS"
+}

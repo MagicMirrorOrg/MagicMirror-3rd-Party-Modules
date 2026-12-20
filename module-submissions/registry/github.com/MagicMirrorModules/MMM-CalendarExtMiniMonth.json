@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Display mini month calendar. Works with the default `calendar` module or `MMM-CalendarExt2`.",
+  "maintainer": "klaernie",
+  "name": "MMM-CalendarExtMiniMonth",
+  "url": "https://github.com/MagicMirrorModules/MMM-CalendarExtMiniMonth"
+}

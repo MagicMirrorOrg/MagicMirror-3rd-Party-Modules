@@ -1,0 +1,7 @@
+{
+  "category": "Sports",
+  "description": "Displays biathlon race results and upcoming events. It relies on the official biathlon API to provide up-to-date information.",
+  "maintainer": "2hdlockness",
+  "name": "MMM-Biathlon",
+  "url": "https://github.com/2hdlockness/MMM-Biathlon"
+}

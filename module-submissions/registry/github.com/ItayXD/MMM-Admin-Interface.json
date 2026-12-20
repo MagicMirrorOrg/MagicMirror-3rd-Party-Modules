@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "An interface to manage your MagicMirror.",
+  "maintainer": "ItayXD",
+  "name": "MMM-Admin-Interface",
+  "url": "https://github.com/ItayXD/MMM-Admin-Interface",
+  "outdated": "Abandoned. No updates since years. But may still work."
+}

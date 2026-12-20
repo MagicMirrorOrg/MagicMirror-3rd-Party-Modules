@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Check the up/down status of servers/devices on your network.",
+  "maintainer": "CreepinJesus",
+  "name": "MMM-ServerStatus",
+  "url": "https://github.com/XBCreepinJesus/MMM-ServerStatus"
+}

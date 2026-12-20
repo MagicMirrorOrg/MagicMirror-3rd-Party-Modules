@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "This module reads from a YouLess energy meter in your network to display a gauge of realtime energy usage information. It´s a optimized fork from QNimbus first module.",
+  "maintainer": "Eckonator",
+  "name": "MMM-YouLess2",
+  "url": "https://github.com/eckonator/MMM-YouLess2"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display HLS live feeds with Arduino powered channel changing.",
+  "maintainer": "mcintyrehh",
+  "name": "MMM-Live-Stream-TV",
+  "url": "https://github.com/mcintyrehh/MMM-Live-Stream-TV"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Health",
+  "description": "Displays glucose readings and history through an unofficial LibreLinkUp cloud connection.",
+  "maintainer": "DrWatson",
+  "name": "MMM-Libre2",
+  "url": "https://github.com/DrWatson/MMM-Libre2"
+}

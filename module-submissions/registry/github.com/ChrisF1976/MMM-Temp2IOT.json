@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display temperature readings from [Temp2IOT](https://github.com/100prznt/Temp2IoT) sensors.",
+  "maintainer": "ChrisF1976",
+  "name": "MMM-Temp2IOT",
+  "url": "https://github.com/ChrisF1976/MMM-Temp2IOT"
+}

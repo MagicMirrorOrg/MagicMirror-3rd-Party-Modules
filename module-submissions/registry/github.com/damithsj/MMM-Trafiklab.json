@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Shows upcoming bus/tram/train arrivals and/or departures for a given stop in Sweden, using the [Trafiklab Realtime API](https://www.trafiklab.se/api/our-apis/trafiklab-realtime-apis).",
+  "maintainer": "damithsj",
+  "name": "MMM-Trafiklab",
+  "url": "https://github.com/damithsj/MMM-Trafiklab"
+}

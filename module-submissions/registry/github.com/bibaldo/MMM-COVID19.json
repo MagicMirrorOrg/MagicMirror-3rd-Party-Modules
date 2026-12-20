@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Keep track of Corona Virus (COVID-19) cases via rapidapi API.",
+  "maintainer": "bibaldo",
+  "name": "MMM-COVID19",
+  "url": "https://github.com/bibaldo/MMM-COVID19",
+  "outdated": "Abandoned. No reactions to issues since years. Seems not to work anymore."
+}

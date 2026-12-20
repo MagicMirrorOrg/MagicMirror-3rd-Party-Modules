@@ -1,0 +1,7 @@
+{
+  "category": "Voice Control",
+  "description": "A text-to-speech module that uses the browser's Web Speech API.<br><br>Let a voice greet you when your MagicMirror starts up — have the time read aloud at the touch of a button — etc.<br>Other modules can send notifications to this module so that they will be read aloud.",
+  "maintainer": "KristjanESPERANTO",
+  "name": "MMM-WebSpeechTTS",
+  "url": "https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS"
+}

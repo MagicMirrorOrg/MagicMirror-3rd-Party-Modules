@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Show Station Data for stations in the Karlsruhe Region pulled from the KVV Trias API.",
+  "maintainer": "jkobber",
+  "name": "MMM-KVV-Trias",
+  "url": "https://github.com/jkobber/MMM-KVV-Trias"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Static or Rotating Weather for Pilots. International ICAO's.",
+  "maintainer": "Mykle1",
+  "name": "MMM-PilotWX",
+  "url": "https://github.com/mykle1/MMM-PilotWX",
+  "outdated": "Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'."
+}

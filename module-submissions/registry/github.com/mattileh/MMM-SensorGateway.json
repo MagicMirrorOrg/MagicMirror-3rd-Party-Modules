@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "This module enables having live sensor data without touching the Pi hardware by utilizing the BLE advertisment beacons from sensors and routing that live info into MagicMirror² platform.",
+  "maintainer": "Mattileh",
+  "name": "MMM-SensorGateway",
+  "url": "https://github.com/mattileh/MMM-SensorGateway"
+}

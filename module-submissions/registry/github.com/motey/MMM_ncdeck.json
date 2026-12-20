@@ -1,0 +1,7 @@
+{
+  "category": "Productivity",
+  "description": "Viewer for Nextcloud Deck app decks.",
+  "maintainer": "motey",
+  "name": "MMM_ncdeck",
+  "url": "https://github.com/motey/MMM_ncdeck"
+}

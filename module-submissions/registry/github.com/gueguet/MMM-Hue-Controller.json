@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "This module allows you to control your Philips Hue lights with simple buttons.",
+  "maintainer": "gueguet",
+  "name": "MMM-Hue-Controller",
+  "url": "https://github.com/gueguet/MMM-Hue-Controller"
+}

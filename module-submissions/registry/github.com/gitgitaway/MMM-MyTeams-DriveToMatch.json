@@ -1,0 +1,7 @@
+{
+  "category": "Sports",
+  "description": "Displays your teams next fixture and a summary of the fastest/shrtest driving route from your Lat/Lon to the match venue. Uses the free Tom Tom API. Works for most Soccer teams.",
+  "maintainer": "gitgitaway",
+  "name": "MMM-MyTeams-DriveToMatch",
+  "url": "https://github.com/gitgitaway/MMM-MyTeams-DriveToMatch"
+}

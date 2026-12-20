@@ -1,0 +1,7 @@
+{
+  "category": "Cryptocurrency",
+  "description": "Displays cryptocurreency values and trends in different currencies based of COINSQUARE.",
+  "maintainer": "marcomerens",
+  "name": "coinsquaremodule",
+  "url": "https://github.com/marcomerens/coinsquaremodule"
+}

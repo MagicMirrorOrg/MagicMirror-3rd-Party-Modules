@@ -1,0 +1,7 @@
+{
+  "category": "Calendar",
+  "description": "Glass-style horizontal daily calendar strip for bottom_bar. Pulls ICS feeds plus optional events from Calendar/MyAgenda and weather from MMM-AmbientWeather + weather.gov to keep a concise, day-by-day view.",
+  "maintainer": "hearter20176",
+  "name": "MMM-GlassDailyCalendar",
+  "url": "https://github.com/hearter20176/MMM-GlassDailyCalendar"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Weather",
+  "description": "Display the air quality index for a certain location.",
+  "maintainer": "CFenner",
+  "name": "MMM-AirQuality",
+  "url": "https://github.com/CFenner/MMM-AirQuality"
+}

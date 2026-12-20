@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Scans IMAP email accounts for shipping notifications from carriers like Amazon, UPS, FedEx, and USPS. Automatically detects carrier and delivery status (Shipped, Out for Delivery, Delivered) with item name extraction and deduplication.",
+  "maintainer": "AliceNewsum",
+  "name": "MMM-Packages",
+  "url": "https://github.com/AliceNewsum/MMM-Packages"
+}

@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "The probability of an earthquake in your city. You'll be surprised!",
+  "maintainer": "Mykle1",
+  "name": "MMM-Earthquake",
+  "url": "https://github.com/mykle1/MMM-Earthquake",
+  "outdated": "Deprecated. API is disabled."
+}

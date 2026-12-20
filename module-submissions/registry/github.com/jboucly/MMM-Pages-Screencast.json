@@ -1,0 +1,7 @@
+{
+  "category": "Development / Core MagicMirror²",
+  "description": "Interface module between [MMM-pages](https://github.com/edward-shen/MMM-pages) and [MMM-Screencast](https://github.com/kevinatown/MMM-Screencast). Module to automatically change page when a video is cast on the MagicMirror².",
+  "maintainer": "jboucly",
+  "name": "MMM-Pages-Screencast",
+  "url": "https://github.com/jboucly/MMM-Pages-Screencast"
+}

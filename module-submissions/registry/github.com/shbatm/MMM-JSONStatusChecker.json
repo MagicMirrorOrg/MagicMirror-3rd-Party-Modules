@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Display a True/False status from any JSON source (e.g. VPN Connected/Disconnected).",
+  "maintainer": "shbatm",
+  "name": "MMM-JSONStatusChecker",
+  "url": "https://github.com/shbatm/MMM-JSONStatusChecker"
+}

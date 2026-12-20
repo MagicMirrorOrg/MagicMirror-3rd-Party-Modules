@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "Fetches RSS feeds and displays AI-generated summaries using the GitHub Copilot API.",
+  "maintainer": "supermem613",
+  "name": "MMM-AINews",
+  "url": "https://github.com/supermem613/MMM-AINews"
+}

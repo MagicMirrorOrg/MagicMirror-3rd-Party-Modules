@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Displays live train times making use of the [RTT.io](https://api.rtt.io) api.",
+  "maintainer": "tticehurst",
+  "name": "MMM-TrainTimesRTT",
+  "url": "https://github.com/tticehurst/MMM-TrainTimesRTT"
+}

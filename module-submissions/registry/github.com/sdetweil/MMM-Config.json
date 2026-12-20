@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Form based (in browser) configuration for MagicMirror and modules.",
+  "maintainer": "sdetweil",
+  "name": "MMM-Config",
+  "url": "https://github.com/sdetweil/MMM-Config"
+}

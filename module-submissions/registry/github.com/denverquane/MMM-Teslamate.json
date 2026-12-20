@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Display live Tesla status using the Teslamate self-hosted monitoring system and MQTT Broker.",
+  "maintainer": "denverquane",
+  "name": "MMM-TeslaMate",
+  "url": "https://github.com/denverquane/MMM-Teslamate"
+}

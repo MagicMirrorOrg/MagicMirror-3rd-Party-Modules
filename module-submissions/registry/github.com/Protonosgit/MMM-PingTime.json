@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Show the ping time based on a websocket connection.",
+  "maintainer": "Protonos",
+  "name": "MMM-PingTime",
+  "url": "https://github.com/Protonosgit/MMM-PingTime"
+}

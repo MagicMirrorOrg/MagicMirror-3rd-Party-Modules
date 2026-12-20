@@ -1,0 +1,7 @@
+{
+  "category": "Utility / IoT / 3rd Party / Integration",
+  "description": "Shows last night's sleep from a Google Fitbit Air, or any device that syncs sleep to Google Health, using the Google Health API that replaces the retiring Fitbit Web API. Displays a donut chart of the sleep stages with each stage checked against typical adult ranges.",
+  "maintainer": "Hkattelu",
+  "name": "MMM-FitbitAir",
+  "url": "https://github.com/Hkattelu/MMM-FitbitAir"
+}

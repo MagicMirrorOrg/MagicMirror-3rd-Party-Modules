@@ -1,0 +1,7 @@
+{
+  "category": "Entertainment / Misc",
+  "description": "Display upcoming rocket launch data from TheSpaceDevs API in a table or detail view.",
+  "maintainer": "AlexMNet",
+  "name": "MMM-TheSpaceDevs",
+  "url": "https://github.com/AlexMNet/MMM-TheSpaceDevs"
+}

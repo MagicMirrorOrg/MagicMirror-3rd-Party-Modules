@@ -1,0 +1,8 @@
+{
+  "category": "Outdated Modules",
+  "description": "Show photos from `Dropbox` as wallpaper.",
+  "maintainer": "Mong-ni",
+  "name": "MMM-DropboxWallpaper",
+  "url": "https://github.com/Mong-ni/MMM-DropboxWallpaper",
+  "outdated": "Successor is MMM-DropboxPictures."
+}

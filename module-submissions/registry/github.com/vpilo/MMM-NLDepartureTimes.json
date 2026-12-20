@@ -1,0 +1,7 @@
+{
+  "category": "Transport / Travel",
+  "description": "Shows departure times and delays of Dutch public transport in a configurable way.",
+  "maintainer": "vpilo",
+  "name": "MMM-NLDepartureTimes",
+  "url": "https://github.com/vpilo/MMM-NLDepartureTimes"
+}
