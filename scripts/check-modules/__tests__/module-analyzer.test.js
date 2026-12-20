@@ -104,11 +104,18 @@ test("dependency checks run only when package.json exists", async (context) => {
   assert.equal(withoutPackage.status, 0);
   assert.equal(withoutPackage.stderr, "");
 
-  await fsPromises.writeFile(join(moduleRoot, "package.json"), "{}");
+  const packagePath = join(moduleRoot, "package.json");
+  const lockPath = join(moduleRoot, "package-lock.json");
+  await fsPromises.writeFile(packagePath, "{}");
   const withPackage = run();
   assert.equal(withPackage.status, 0);
   assert.match(withPackage.stderr, /npm-check-updates failed/u);
   assert.match(withPackage.stderr, /npm-deprecated-check failed/u);
+
+  await fsPromises.writeFile(packagePath, "{ \"name\": \"broken\", }\n");
+  await fsPromises.writeFile(lockPath, "{ \"name\": \"broken\", \"packages\": {} \"dependencies\": {} }\n");
+  const invalidJson = await analyzeModule(moduleRoot, "MMM-Invalid-JSON", "https://github.com/example/MMM-Invalid-JSON", [packagePath, lockPath]);
+  assert.equal(formatIssues(invalidJson.issues).filter((issue) => issue.includes("is not valid JSON")).length, 2);
 });
 
 test("analyzer recommends migrating a root .eslintignore", async (context) => {

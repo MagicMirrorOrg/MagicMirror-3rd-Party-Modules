@@ -408,8 +408,9 @@ export async function analyzeModule(
           }
         }
       }
-      catch {
-        // Silently ignore JSON parse errors
+      catch (error) {
+        const detail = error instanceof Error ? error.message : String(error);
+        issues.push(createIssue("Error", `The file \`${relativePath}\` is not valid JSON: ${detail}`));
       }
 
     }
@@ -423,6 +424,13 @@ export async function analyzeModule(
 
     // Package-lock.json rules
     if (isPackageLockFile) {
+      try {
+        JSON.parse(fileContent ?? "{}");
+      }
+      catch (error) {
+        const detail = error instanceof Error ? error.message : String(error);
+        issues.push(createIssue("Error", `The file \`${relativePath}\` is not valid JSON: ${detail}`));
+      }
       for (const rule of PACKAGE_LOCK_RULES) {
         for (const pattern of rule.patterns) {
           if (content.includes(pattern)) {
