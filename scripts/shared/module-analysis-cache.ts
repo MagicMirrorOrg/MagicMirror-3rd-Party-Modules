@@ -37,7 +37,7 @@ interface ModuleAnalysisModuleInput {
 }
 
 interface BuildModuleAnalysisCacheContractInput {
-  analysisConfig?: ModuleAnalysisConfigInput;
+  analysisConfig?: ModuleAnalysisConfigInput | undefined;
   catalogueRevision?: unknown;
   module?: ModuleAnalysisModuleInput;
   moduleRevision?: unknown;
@@ -66,8 +66,8 @@ interface ModuleAnalysisCacheContract {
 
 interface CreateModuleAnalysisCacheOptions {
   defaultTtlMs?: number;
-  filePath?: string;
-  now?: () => number;
+  filePath?: string | undefined;
+  now?: (() => number) | undefined;
 }
 
 function normalizeOptionalString(value: unknown): string | null {

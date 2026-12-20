@@ -14,7 +14,7 @@ interface GenerateResultMarkdownOptions {
   resultPath?: string;
   runLogger?: ResultMarkdownLogger;
   processedModules?: ProcessedModule[];
-  stats?: CatalogueStats;
+  stats?: CatalogueStats | undefined;
 }
 
 const logger = createLogger({ name: "generate-result-markdown" });

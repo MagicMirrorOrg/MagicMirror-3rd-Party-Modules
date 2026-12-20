@@ -21,7 +21,7 @@ interface OutputResult {
   modulesJsonPath?: string;
   modulesMinPath?: string;
   outputPaths?: OutputPaths | null;
-  stats?: CatalogueStats;
+  stats?: CatalogueStats | undefined;
   statsPath?: string;
   wroteOutputs?: boolean;
 }
@@ -29,7 +29,7 @@ interface OutputResult {
 interface NormalizedOutputDetails {
   changeSummary: ChangeSummary | null;
   outputPaths: OutputPaths | null;
-  stats?: CatalogueStats;
+  stats: CatalogueStats | undefined;
   wroteOutputs: boolean;
 }
 
@@ -52,7 +52,7 @@ export interface AggregateCatalogueResult {
   changeSummary: ChangeSummary | null;
   outputPaths: OutputPaths | null;
   processedModulesCount: number;
-  stats?: CatalogueStats;
+  stats: CatalogueStats | undefined;
   wroteOutputs: boolean;
 }
 
@@ -64,6 +64,7 @@ function normalizeOutputDetails(outputResult: OutputResult | OutputPaths | null)
     return {
       changeSummary: null,
       outputPaths: null,
+      stats: undefined,
       wroteOutputs: true
     };
   }

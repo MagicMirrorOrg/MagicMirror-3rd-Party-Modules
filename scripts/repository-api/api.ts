@@ -17,7 +17,7 @@ interface HttpResponse<TData> {
   data: TData;
   ok: boolean;
   status: number;
-  statusText?: string;
+  statusText?: string | undefined;
 }
 
 interface HttpClientLike {
@@ -27,7 +27,7 @@ interface HttpClientLike {
 type GitHubCommitCallSource = "direct" | "batch-recovery";
 
 interface FetchRepositoryDataOptions {
-  githubCommitCallSource?: GitHubCommitCallSource;
+  githubCommitCallSource?: GitHubCommitCallSource | undefined;
 }
 
 interface RepositoryApiData {
@@ -68,7 +68,7 @@ interface FetchRepositoryDataResult {
   response: {
     ok: boolean;
     status: number;
-    statusText?: string;
+    statusText: string | undefined;
   };
 }
 
@@ -77,7 +77,7 @@ export interface NormalizedRepositoryMetadata {
   isArchived: boolean;
   lastCommit: string | null;
   license: string | null;
-  watchersCount?: number;
+  watchersCount: number | undefined;
   stars: number;
 }
 

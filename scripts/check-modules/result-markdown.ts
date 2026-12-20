@@ -14,7 +14,7 @@ export interface IssueSummary {
   issues: Issue[];
   maintainer: string;
   name: string;
-  url?: string;
+  url?: string | undefined;
 }
 
 type ProcessedModuleLike = Partial<Omit<ProcessedModule, "issues">> & { issues?: unknown };

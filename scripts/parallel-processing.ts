@@ -44,14 +44,14 @@ interface WorkerPoolLike {
 }
 
 interface RunParallelProcessingOptions {
-  analysisConfig?: AnalysisConfig;
-  cacheDisabled?: boolean;
-  catalogueRevision?: string | null;
-  localOnly?: boolean;
+  analysisConfig?: AnalysisConfig | undefined;
+  cacheDisabled?: boolean | undefined;
+  catalogueRevision?: string | null | undefined;
+  localOnly?: boolean | undefined;
   modules: ModuleInput[];
   projectRoot?: string;
   runLogger?: ParallelLogger;
-  workerCount?: number;
+  workerCount?: number | undefined;
   workerPool?: WorkerPoolLike | null;
 }
 
@@ -155,7 +155,7 @@ export function partitionModulesByCache(
       })
       : null;
     const entry = cacheKey ? cache.get(cacheKey) : null;
-    const image = entry?.value.image;
+    const image = entry?.value["image"];
     const missingImage = imagesDir && typeof image === "string" && image.length > 0
       && (basename(image) !== image || !existsSync(resolve(imagesDir, image)));
 
@@ -166,7 +166,7 @@ export function partitionModulesByCache(
         stars: module.stars,
         isArchived: module.isArchived,
         hasGithubIssues: module.hasGithubIssues,
-        issues: normalizeIssues(entry.value.issues),
+        issues: normalizeIssues(entry.value["issues"]),
         cacheKey,
         fromCache: true,
         status: "skipped",

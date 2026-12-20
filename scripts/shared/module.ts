@@ -20,7 +20,7 @@ export interface CatalogueModule {
   stars?: number;
   tags?: string[];
   url: string;
-  watchersCount?: number;
+  watchersCount?: number | undefined;
 }
 
 export interface ProcessedModule extends CatalogueModule {

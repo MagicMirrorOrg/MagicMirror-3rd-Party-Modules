@@ -13,7 +13,7 @@ export interface GitOutput {
 }
 
 export interface GitOptions {
-  cwd?: string;
+  cwd?: string | undefined;
   env?: NodeJS.ProcessEnv;
   timeout?: number;
   maxBuffer?: number;
@@ -23,7 +23,7 @@ export interface GitOptions {
 
 export interface GitErrorOptions {
   args?: string[];
-  cwd?: string;
+  cwd?: string | undefined;
   exitCode?: number | null;
   stderr?: string | null;
   stdout?: string | null;
@@ -40,7 +40,7 @@ export interface CloneRepositoryOptions {
 }
 
 export interface FetchRepositoryOptions {
-  cwd?: string;
+  cwd?: string | undefined;
   remote?: string;
   refspecs?: string[];
   depth?: number;
@@ -48,14 +48,14 @@ export interface FetchRepositoryOptions {
 }
 
 export interface CheckoutRefOptions {
-  cwd?: string;
+  cwd?: string | undefined;
   ref?: string;
   create?: boolean;
   force?: boolean;
 }
 
 export interface GetCommitOptions {
-  cwd?: string;
+  cwd?: string | undefined;
   ref?: string;
 }
 

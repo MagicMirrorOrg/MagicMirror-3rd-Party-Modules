@@ -174,8 +174,9 @@ function buildFinalEntry(stage1Module: StagePipelineModule, info: ModuleMetadata
     lastCommit: info.lastCommit
   };
 
-  if (stage1Module.outdated || info.outdated) {
-    entry.outdated = stage1Module.outdated ?? info.outdated;
+  const outdated = stage1Module.outdated ?? info.outdated;
+  if (outdated !== undefined) {
+    entry.outdated = outdated;
   }
 
   if (Array.isArray(info.tags) && info.tags.length > 0) {

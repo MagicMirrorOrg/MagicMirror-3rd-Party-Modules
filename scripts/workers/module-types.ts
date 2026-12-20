@@ -74,11 +74,11 @@ export interface FindImageResult {
 
 export interface EnrichResult {
   enrichIssues: Issue[];
-  image?: string;
-  license?: string | null;
-  licenseStatus?: "mismatch";
+  image: string | undefined;
+  license: string | null | undefined;
+  licenseStatus: "mismatch" | undefined;
   packageJson: PackageJsonInfo;
-  tags?: string[];
+  tags: string[] | undefined;
 }
 
 export interface AnalysisResult {

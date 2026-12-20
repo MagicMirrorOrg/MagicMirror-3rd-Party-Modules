@@ -63,10 +63,10 @@ function sanitizeModuleEntry(module: unknown): Record<string, unknown> {
   }
 
   /* Ignore volatile fields derived from live heuristics to keep the golden snapshots stable. */
-  delete sanitized.defaultSortWeight;
-  delete sanitized.issues;
-  delete sanitized.lastCommit;
-  delete sanitized.stars;
+  delete sanitized["defaultSortWeight"];
+  delete sanitized["issues"];
+  delete sanitized["lastCommit"];
+  delete sanitized["stars"];
   return sanitized;
 }
 
@@ -82,10 +82,10 @@ export function sanitizeModulesContainer(data: ModulesContainer | null | undefin
     return {};
   }
   if (Array.isArray(data?.modules)) {
-    sanitized.modules = sanitizeModulesArray(data.modules);
+    sanitized["modules"] = sanitizeModulesArray(data.modules);
   }
   if (Object.hasOwn(sanitized, "lastUpdate")) {
-    sanitized.lastUpdate = PLACEHOLDER_TIMESTAMP;
+    sanitized["lastUpdate"] = PLACEHOLDER_TIMESTAMP;
   }
   return sanitized;
 }
@@ -107,9 +107,9 @@ export function sanitizeStats(data: StatsLike | null | undefined): Record<string
     return {};
   }
   if (Object.hasOwn(sanitized, "lastUpdate")) {
-    sanitized.lastUpdate = PLACEHOLDER_TIMESTAMP;
+    sanitized["lastUpdate"] = PLACEHOLDER_TIMESTAMP;
   }
-  delete sanitized.issueCounter;
+  delete sanitized["issueCounter"];
   return sanitized;
 }
 

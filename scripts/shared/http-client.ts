@@ -15,7 +15,7 @@ export interface HttpResponse<TData = unknown> {
 export interface CreateHttpClientOptions {
   defaultHeaders?: HttpHeaders;
   maxRetries?: number;
-  rateLimiter?: RateLimiter | null;
+  rateLimiter?: RateLimiter | null | undefined;
   retryBackoffMs?: number;
   userAgent?: string;
 }
@@ -85,8 +85,8 @@ export function createHttpClient(config: CreateHttpClientOptions = {}): HttpClie
       const response = await fetch(url, {
         method,
         headers: mergedHeaders,
-        body,
-        signal,
+        ...(body === undefined ? {} : { body }),
+        ...(signal === undefined ? {} : { signal }),
         ...fetchOverrides
       });
       return response;

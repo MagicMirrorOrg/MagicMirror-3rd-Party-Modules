@@ -17,7 +17,7 @@ const TOTAL_STAGES = 4;
 interface PipelineOptions {
   cacheDisabled: boolean;
   localOnly: boolean;
-  workerCount?: number;
+  workerCount?: number | undefined;
 }
 
 interface StageDetails {

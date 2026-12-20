@@ -36,8 +36,8 @@ type SetOptionsInput = SetOptions | number;
 
 interface CreatePersistentCacheOptions {
   defaultTtlMs?: number;
-  filePath?: string;
-  now?: () => number;
+  filePath?: string | undefined;
+  now?: (() => number) | undefined;
   version?: CacheVersion;
 }
 
@@ -62,9 +62,9 @@ function isStoredCacheEntry(value: unknown): value is StoredCacheEntry {
     return false;
   }
 
-  return typeof value.updatedAt === "string"
-    && (typeof value.expiresAt === "string" || value.expiresAt === null)
-    && (typeof value.ttlMs === "number" || value.ttlMs === null)
+  return typeof value["updatedAt"] === "string"
+    && (typeof value["expiresAt"] === "string" || value["expiresAt"] === null)
+    && (typeof value["ttlMs"] === "number" || value["ttlMs"] === null)
     && Object.hasOwn(value, "value");
 }
 
@@ -87,15 +87,15 @@ function normalizeStoredState(stored: unknown, version: CacheVersion, currentTim
     return createEmptyState({ version, currentTime });
   }
 
-  const storedVersion = stored.version;
+  const storedVersion = stored["version"];
   if (storedVersion !== version) {
     return createEmptyState({ version, currentTime });
   }
 
   return {
     version,
-    generatedAt: typeof stored.generatedAt === "string" ? stored.generatedAt : toIsoString(currentTime),
-    entries: normalizeStoredEntries(stored.entries)
+    generatedAt: typeof stored["generatedAt"] === "string" ? stored["generatedAt"] : toIsoString(currentTime),
+    entries: normalizeStoredEntries(stored["entries"])
   };
 }
 
@@ -191,7 +191,7 @@ export function createPersistentCache({
         state.version = normalized.version;
         state.generatedAt = normalized.generatedAt;
         state.entries = normalized.entries;
-        if (normalized.version !== (isRecord(stored) ? stored.version : undefined)) {
+        if (normalized.version !== (isRecord(stored) ? stored["version"] : undefined)) {
           dirty = true;
         }
       }

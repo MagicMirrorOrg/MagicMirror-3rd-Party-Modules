@@ -1,6 +1,7 @@
 import { buildModuleAnalysisCacheKey } from "../shared/module-analysis-cache.ts";
 import { mergeUniqueIssues, normalizeIssues } from "../check-modules/issue.ts";
 import { createLogger } from "../shared/logger.ts";
+import { omitUndefinedProperties } from "../shared/object-utils.ts";
 import fs from "node:fs";
 import path from "node:path";
 import { analyzeModule } from "./module-analysis.ts";
@@ -67,7 +68,7 @@ export async function processModule(module: ModuleInput, config: ProcessModuleCo
       });
     }
 
-    return {
+    return omitUndefinedProperties({
       name: module.name,
       maintainer: module.maintainer,
       id: module.id,
@@ -81,7 +82,7 @@ export async function processModule(module: ModuleInput, config: ProcessModuleCo
       processingTimeMs: processingTime,
       ...cacheMetadata,
       fromCache: false
-    };
+    });
   }
 
   const cloneDir = path.join(
@@ -107,7 +108,7 @@ export async function processModule(module: ModuleInput, config: ProcessModuleCo
       });
     }
 
-    return {
+    return omitUndefinedProperties({
       name: module.name,
       maintainer: module.maintainer,
       id: module.id,
@@ -122,7 +123,7 @@ export async function processModule(module: ModuleInput, config: ProcessModuleCo
       processingTimeMs: processingTime,
       ...cacheMetadata,
       fromCache: false
-    };
+    });
   }
 
   // Stage 5: Analyze
@@ -151,7 +152,7 @@ export async function processModule(module: ModuleInput, config: ProcessModuleCo
       });
     }
 
-    return {
+    return omitUndefinedProperties({
       name: module.name,
       maintainer: module.maintainer,
       id: module.id,
@@ -171,7 +172,7 @@ export async function processModule(module: ModuleInput, config: ProcessModuleCo
       processingTimeMs: Date.now() - startTime,
       ...cacheMetadata,
       fromCache: false
-    };
+    });
   }
 
   const processingTime = Date.now() - startTime;
@@ -184,7 +185,7 @@ export async function processModule(module: ModuleInput, config: ProcessModuleCo
     });
   }
 
-  return {
+  return omitUndefinedProperties({
     name: module.name,
     maintainer: module.maintainer,
     id: module.id,
@@ -207,5 +208,5 @@ export async function processModule(module: ModuleInput, config: ProcessModuleCo
     processingTimeMs: processingTime,
     ...cacheMetadata,
     fromCache: false
-  };
+  });
 }

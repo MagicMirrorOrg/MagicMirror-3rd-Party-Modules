@@ -77,7 +77,7 @@ export interface PublishedOutputResult {
     modulesMinPath: string;
     statsPath: string;
   };
-  stats?: CatalogueStats;
+  stats: CatalogueStats | undefined;
   statsPath: string;
   wroteOutputs: boolean;
 }
@@ -190,8 +190,8 @@ function toFinalModule(module: ProcessedModule, fallbackTimestamp: string): Fina
       : fallbackTimestamp
   };
 
-  if (typeof candidate.license !== "string" || candidate.license.length === 0) {
-    delete candidate.license;
+  if (typeof candidate["license"] !== "string" || candidate["license"].length === 0) {
+    delete candidate["license"];
   }
 
   if (!Array.isArray(candidate.tags) || candidate.tags.length === 0) {

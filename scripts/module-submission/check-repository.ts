@@ -58,7 +58,7 @@ async function fetchRepoMetadata(repoUrl: string): Promise<RepositoryMetadata> {
     const apiUrl = `https://api.github.com/repos/${owner}/${repo.replace(/\.git$/u, "")}`;
     const headers: Record<string, string> = { "User-Agent": "MagicMirror-Module-Submission-Bot" };
     if (githubToken) {
-      headers.Authorization = `token ${githubToken}`;
+      headers["Authorization"] = `token ${githubToken}`;
     }
 
     const response = await fetch(apiUrl, { headers });
@@ -95,7 +95,7 @@ async function checkFileExists(repoUrl: string, fileName: string): Promise<boole
     const apiUrl = `https://api.github.com/repos/${owner}/${repo.replace(/\.git$/u, "")}/contents/${fileName}`;
     const headers: Record<string, string> = { "User-Agent": "MagicMirror-Module-Submission-Bot" };
     if (githubToken) {
-      headers.Authorization = `token ${githubToken}`;
+      headers["Authorization"] = `token ${githubToken}`;
     }
 
     const response = await fetch(apiUrl, { headers });

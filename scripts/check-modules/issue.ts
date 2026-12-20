@@ -9,7 +9,7 @@ export interface Issue {
 }
 
 interface CreateIssueOptions {
-  ruleId?: string;
+  ruleId?: string | undefined;
   severity?: IssueSeverity;
 }
 

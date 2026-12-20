@@ -111,7 +111,7 @@ function buildPackageSummary(packageData: Record<string, unknown>): PackageSumma
       summary[key] = packageData[key];
     }
   }
-  const keywords = sanitizeKeywordArray(packageData.keywords);
+  const keywords = sanitizeKeywordArray(packageData["keywords"]);
   if (keywords) {
     summary.keywords = keywords;
   }

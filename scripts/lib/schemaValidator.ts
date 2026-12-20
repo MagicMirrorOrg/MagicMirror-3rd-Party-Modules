@@ -101,7 +101,9 @@ export function validateStageData(stageId: string, data: unknown): true {
   if (!valid) {
     const message = formatErrors(validate.errors ?? [], data);
     const error = new SchemaValidationError(`Schema validation failed for ${stageId}:\n${message}`);
-    error.errors = validate.errors ?? undefined;
+    if (validate.errors) {
+      error.errors = validate.errors;
+    }
     throw error;
   }
 

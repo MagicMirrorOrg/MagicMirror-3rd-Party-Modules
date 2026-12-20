@@ -13,7 +13,7 @@ export interface LogWriter {
 }
 
 export interface CreateLoggerOptions {
-  name?: string;
+  name?: string | undefined;
   level?: LogLevel | number;
   writer?: LogWriter;
   format?: LogFormat;
@@ -103,7 +103,7 @@ function formatTimestamp(date: Date = new Date()): string {
 interface EmitterParams {
   writer: LogWriter;
   getLevelPriority: () => number;
-  name?: string;
+  name?: string | undefined;
   format: string;
 }
 
@@ -144,7 +144,7 @@ function createEmitter({ writer, getLevelPriority, name, format }: EmitterParams
           Object.assign(logEntry, definedDetails[0]);
         }
         else {
-          logEntry.data = definedDetails;
+          logEntry["data"] = definedDetails;
         }
       }
 

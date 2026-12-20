@@ -60,9 +60,10 @@ const repositoryCache = createPersistentCache({
  * Fetch the raw Markdown content from the Wiki or a local file.
  */
 async function fetchMarkdown(): Promise<string> {
-  if (process.env.WIKI_FILE) {
-    logger.info(`Reading module list from local file: ${process.env.WIKI_FILE}`);
-    return fs.readFileSync(process.env.WIKI_FILE, "utf8");
+  const wikiFile = process.env.WIKI_FILE;
+  if (wikiFile) {
+    logger.info(`Reading module list from local file: ${wikiFile}`);
+    return fs.readFileSync(wikiFile, "utf8");
   }
 
   logger.info(`Fetching module list from Wiki: ${WIKI_URL}`);
