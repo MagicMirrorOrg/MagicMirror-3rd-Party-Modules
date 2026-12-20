@@ -1,7 +1,7 @@
 import type { Issue } from "../check-modules/issue.ts";
 
 export interface CatalogueModule {
-  branch?: string;
+  branch?: string | null;
   category?: string;
   description?: string;
   hasGithubIssues?: boolean | null;

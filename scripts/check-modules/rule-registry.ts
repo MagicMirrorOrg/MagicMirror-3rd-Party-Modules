@@ -295,6 +295,13 @@ const RULE_DEFINITIONS: RuleDefinition[] = [
     description: "Replace it with built-in fetch ([documentation](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch); [example module with fetch implemented](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/node_helper.js))."
   },
   {
+    id: "repo-recommend-default-branch-master",
+    scope: "module-analysis",
+    patterns: ["default branch master"],
+    category: "Recommendation",
+    description: "Consider renaming the `master` default branch to `main`."
+  },
+  {
     id: "text-recommend-actions-checkout",
     scope: "module-analysis",
     patterns: [`actions/checkout@vN where N < ${WORKFLOW_VERSION_POLICY.actions["actions/checkout"].currentMajor}`],

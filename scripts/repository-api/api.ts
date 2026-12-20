@@ -73,6 +73,7 @@ interface FetchRepositoryDataResult {
 }
 
 export interface NormalizedRepositoryMetadata {
+  branch: string | null;
   hasGithubIssues: boolean;
   isArchived: boolean;
   lastCommit: string | null;
@@ -222,6 +223,10 @@ export function normalizeRepositoryData(data: RepositoryApiData, branchData: Rep
   let hasGithubIssues = false;
   let lastCommit: string | null = null;
   let watchersCount: number | undefined;
+  const branch = data.default_branch
+    ?? data.defaultBranchRef?.name
+    ?? data.mainbranch?.name
+    ?? null;
 
   switch (repoType) {
     case "github":
@@ -260,6 +265,7 @@ export function normalizeRepositoryData(data: RepositoryApiData, branchData: Rep
   }
 
   return {
+    branch,
     stars,
     license,
     hasGithubIssues,

@@ -44,6 +44,13 @@ describe("repository-api/api", () => {
     assert.strictEqual(normalizeRepositoryData(result.data, result.branchData, result.repoType).lastCommit, commitDate);
   });
 
+  it("normalizes default branch names from repository metadata", () => {
+    assert.strictEqual(normalizeRepositoryData({ defaultBranchRef: { name: "master" } }, null, "github").branch, "master");
+    assert.strictEqual(normalizeRepositoryData({ default_branch: "develop" }, null, "gitlab").branch, "develop");
+    assert.strictEqual(normalizeRepositoryData({ mainbranch: { name: "trunk" } }, null, "bitbucket").branch, "trunk");
+    assert.strictEqual(normalizeRepositoryData({ default_branch: "main" }, null, "codeberg").branch, "main");
+  });
+
   it("exposes GitHub subscriber count as watchersCount", () => {
     const normalized = normalizeRepositoryData({
       stargazers_count: 12,

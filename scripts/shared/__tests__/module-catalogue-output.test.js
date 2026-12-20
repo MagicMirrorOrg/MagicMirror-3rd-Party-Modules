@@ -32,12 +32,16 @@ test("writePublishedCatalogueOutputs writes outputs on first publish and reports
     ruleId: "module-changelog",
     severity: "warning"
   };
-  const processedModules = [createProcessedModule({ issues: [issue] })];
+  const processedModules = [createProcessedModule({ branch: "master", issues: [issue] })];
 
   const result = await writePublishedCatalogueOutputs(processedModules, projectRoot);
   const issues = JSON.parse(await readFile(result.issuesJsonPath, "utf-8"));
+  const modules = JSON.parse(await readFile(result.modulesJsonPath, "utf-8"));
+  const minifiedModules = JSON.parse(await readFile(result.modulesMinPath, "utf-8"));
 
   equal(result.wroteOutputs, true);
+  equal(modules.modules[0].branch, "master");
+  equal(minifiedModules.modules[0].branch, "master");
   ok(result.changeSummary);
   equal(result.changeSummary.hasChanges, true);
   equal(result.changeSummary.addedCount, 1);

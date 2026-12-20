@@ -97,6 +97,9 @@
                   "null"
                 ]
               },
+              "branch": {
+                "type": "string"
+              },
               "lastCommit": {
                 "type": [
                   "string",

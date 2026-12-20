@@ -14,6 +14,7 @@ test("local-only metadata uses the previous catalogue and discards old findings"
   const { runCollectMetadata } = await import("../index.ts");
   const module = {
     id: "example/MMM-Local",
+    branch: "master",
     name: "MMM-Local",
     maintainer: "example",
     url: "not-a-network-url",

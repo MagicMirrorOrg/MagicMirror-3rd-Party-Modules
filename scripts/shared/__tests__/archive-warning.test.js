@@ -25,4 +25,27 @@ describe("repository status issues", () => {
 
     assert.deepStrictEqual(issues, []);
   });
+
+  it("recommends changing the default master branch", () => {
+    const issues = getRepositoryStatusIssues({
+      branch: "master",
+      url: "https://github.com/example/MMM-example"
+    });
+
+    assert.deepStrictEqual(issues, [{
+      category: "Recommendation",
+      message: "The repository's default branch is still named `master`. Consider renaming it to `main`.",
+      ruleId: "repo-recommend-default-branch-master",
+      severity: "warning"
+    }]);
+  });
+
+  it("accepts main and any other default branch name", () => {
+    for (const branch of ["main", "develop", "trunk", "production"]) {
+      assert.deepStrictEqual(getRepositoryStatusIssues({
+        branch,
+        url: "https://codeberg.org/example/MMM-example"
+      }), []);
+    }
+  });
 });
