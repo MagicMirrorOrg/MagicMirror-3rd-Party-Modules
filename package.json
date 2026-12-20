@@ -23,9 +23,6 @@
     "node": ">=24.15.0"
   },
   "type": "module",
-  "exports": {
-    ".": "./scripts/collect-metadata/index.js"
-  },
   "directories": {
     "doc": "docs"
   },
