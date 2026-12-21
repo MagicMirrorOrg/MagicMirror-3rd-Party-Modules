@@ -1,7 +1,7 @@
 import { WORKFLOW_VERSION_POLICY } from "./workflow-version-policy.ts";
 
 type RuleSeverity = "info" | "warning" | "error";
-type RuleCategory = "Deprecated" | "Outdated" | "Typo" | "Recommendation";
+type RuleCategory = "Deprecated" | "Error" | "Outdated" | "Typo" | "Recommendation";
 type RuleScope = "text" | "package-json" | "package-lock" | "module-structure" | "module-analysis";
 
 interface RuleCategoryInfo {
@@ -47,6 +47,11 @@ const RULE_CATEGORY_METADATA: Readonly<Record<RuleCategory, RuleCategoryInfo>> =
     description:
       "APIs or practices that have been superseded and should be updated soon.",
     defaultSeverity: "warning"
+  }),
+  Error: Object.freeze({
+    title: "Blocking error",
+    description: "A concrete issue that is expected to prevent the module from working correctly.",
+    defaultSeverity: "error"
   }),
   Outdated: Object.freeze({
     title: "Outdated guidance",
@@ -405,6 +410,13 @@ const RULE_DEFINITIONS: RuleDefinition[] = [
     patterns: ["git checkout"],
     category: "Recommendation",
     description: "Replace it with `git switch`. It's not a drop-in replacement, so make sure to check the documentation."
+  },
+  {
+    id: "pkg-error-undeclared-http-dependency",
+    scope: "module-analysis",
+    patterns: ["runtime dependency imported but not declared"],
+    category: "Error",
+    description: "Declare imported runtime dependencies in the module's package.json."
   },
   {
     id: "pkg-deprecated-electron-rebuild",
