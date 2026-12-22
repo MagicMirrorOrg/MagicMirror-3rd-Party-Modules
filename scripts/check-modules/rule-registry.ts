@@ -359,13 +359,6 @@ const RULE_DEFINITIONS: RuleDefinition[] = [
     description: "Suggest migrating from JSHint to ESLint."
   },
   {
-    id: "text-deprecated-getYear",
-    scope: "module-analysis",
-    patterns: ["getYear()"],
-    category: "Deprecated",
-    description: "Replace `getYear()` with `getFullYear()`."
-  },
-  {
     id: "text-outdated-michmich",
     scope: "text",
     patterns: ["MichMich/MagicMirror"],

@@ -6,7 +6,6 @@ import { workflowYamlRule } from "./workflow-yaml-check.ts";
 import nodePlugin from "eslint-plugin-n";
 
 const DEPRECATED_API_RULE_IDS = [
-  "text-deprecated-getYear",
   "text-deprecated-fs-F_OK",
   "text-deprecated-fs-R_OK",
   "text-deprecated-fs-W_OK",
@@ -86,7 +85,7 @@ const xmlHttpRequestRule: Rule.RuleModule = {
     };
   }
 };
-type Builtin = "Date" | "date-instance" | "fs-module";
+type Builtin = "fs-module";
 
 function propertyName(node: Node): string | null {
   if (node.type === "Identifier") {
@@ -127,9 +126,6 @@ const deprecatedApisRule: Rule.RuleModule = {
       if (node.type === "ChainExpression") {
         return resolveBuiltin(node.expression, visited);
       }
-      if (node.type === "NewExpression") {
-        return resolveBuiltin(node.callee, visited) === "Date" ? "date-instance" : null;
-      }
       if (node.type === "CallExpression" && node.callee.type === "Identifier" && node.callee.name === "require"
         && node.arguments.length === 1 && !findVariable(node, "require")?.defs.length) {
         const source = node.arguments[0];
@@ -141,7 +137,7 @@ const deprecatedApisRule: Rule.RuleModule = {
 
       const variable = findVariable(node, node.name);
       if (!variable?.defs.length) {
-        return node.name === "Date" ? node.name : null;
+        return null;
       }
       if (variable.defs.length !== 1 || variable.references.some(reference => reference.isWrite() && !reference.init)) {
         return null;
@@ -161,15 +157,6 @@ const deprecatedApisRule: Rule.RuleModule = {
     }
 
     return {
-      CallExpression(node) {
-        const callee = node.callee;
-        if (callee.type !== "MemberExpression" || (callee.computed && callee.property.type !== "Literal")) {
-          return;
-        }
-        if (propertyName(callee.property) === "getYear" && resolveBuiltin(callee.object) === "date-instance") {
-          context.report({ node, messageId: "text-deprecated-getYear", data: { api: "Date.getYear()" } });
-        }
-      },
       MemberExpression(node) {
         const name = !node.computed || node.property.type === "Literal" ? propertyName(node.property) : null;
         if (name && FS_ACCESS_CONSTANTS.has(name) && resolveBuiltin(node.object) === "fs-module") {

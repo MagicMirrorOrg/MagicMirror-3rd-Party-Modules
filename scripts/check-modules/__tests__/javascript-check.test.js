@@ -272,23 +272,9 @@ test("deprecated fs checks resolve imports, aliases and computed constant names"
   }
 });
 
-test("deprecated getYear checks require a statically known Date instance", () => {
-  for (const source of [
-    "new Date().getYear();",
-    "const date = new Date(); date.getYear ();",
-    "const date = new Date(); const alias = date; alias['getYear']();",
-    "const date = new Date(); date?.getYear?.();",
-    "const Clock = Date; new Clock().getYear();"
-  ]) {
-    const issues = checkJavaScript(source, "module.js");
-    assert.equal(issues.length, 1, source);
-    assert.match(issues[0], /getFullYear/u);
-  }
-});
-
 test("deprecated API checks ignore text, modern APIs and custom or reassigned bindings", () => {
   for (const source of [
-    "// new Buffer('x'); fs.F_OK; date.getYear()\nconst example = 'getYear()';",
+    "// new Buffer('x'); fs.F_OK;\nconst example = 'legacy API';",
     "Buffer.from('value'); Buffer.alloc(3); new Date().getFullYear();",
     "const fs = require('fs'); fs.constants.F_OK;",
     "function custom(Buffer) { return new Buffer('value'); }",
@@ -297,10 +283,6 @@ test("deprecated API checks ignore text, modern APIs and custom or reassigned bi
     "const fs = { F_OK: 1 }; fs.F_OK;",
     "import fs from 'custom-fs'; fs.F_OK;",
     "function custom(require) { const fs = require('fs'); return fs.F_OK; }",
-    "const custom = { getYear() {} }; custom.getYear();",
-    "function custom(date) { return date.getYear(); }",
-    "function custom(Date) { return new Date().getYear(); }",
-    "let date = new Date(); date = {}; date.getYear();",
     "let fs = require('fs'); fs = {}; fs.F_OK;",
     "const fs = require('fs'); const property = 'F_OK'; fs[property];"
   ]) {
@@ -314,13 +296,13 @@ test("worker ESLint reports migrated APIs once and runs HTTP checks in the same 
   context.after(() => rm(root, { recursive: true, force: true }));
   const codePath = join(root, "node_helper.js");
   const readmePath = join(root, "README.md");
-  await writeFile(codePath, "const fs = require('fs'); fs.F_OK; new Buffer('value'); new Date().getYear(); require('axios');\n");
-  await writeFile(readmePath, "new Buffer('value'); fs.F_OK; date.getYear();\n");
+  await writeFile(codePath, "const fs = require('fs'); fs.F_OK; new Buffer('value'); require('axios');\n");
+  await writeFile(readmePath, "new Buffer('value'); fs.F_OK;\n");
   const analysis = await analyzeModule(root, "MMM-Test", "https://github.com/example/MMM-Test", [codePath, readmePath]);
   assert.equal(formatIssues(analysis.issues).some((issue) => issue.includes("node_helper.js:")), false);
   const issues = formatIssues(await runEslintCheck(root, false));
   const deprecatedIssues = issues.filter((issue) => issue.startsWith("Deprecated:"));
-  assert.equal(deprecatedIssues.length, 3);
+  assert.equal(deprecatedIssues.length, 2);
   assert.ok(deprecatedIssues.every((issue) => (/node_helper\.js:1:\d+/u).test(issue)));
   assert.equal(issues.filter((issue) => issue.includes("axios:")).length, 1);
 });

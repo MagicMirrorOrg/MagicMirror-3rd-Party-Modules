@@ -8,8 +8,7 @@ function legacyRead(path) {
 
   fs.accessSync(path, fs.F_OK | fs.R_OK | fs.W_OK | fs.X_OK);
   const buffer = new Buffer(fs.readFileSync(path));
-  const timestamp = new Date().getYear();
-  return { buffer, timestamp };
+  return { buffer };
 }
 
 module.exports = { legacyRead };
