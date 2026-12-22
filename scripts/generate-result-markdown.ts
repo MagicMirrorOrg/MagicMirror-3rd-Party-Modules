@@ -1,4 +1,4 @@
-import { buildResultMarkdown, collectIssueSummaries } from "./check-modules/result-markdown.ts";
+import { buildResultMarkdown, collectIssueSummaries, collectRuleSummaries } from "./check-modules/result-markdown.ts";
 import { createLogger } from "./shared/logger.ts";
 import { ensureDirectory, readJson } from "./shared/fs-utils.ts";
 import type { ProcessedModule, CatalogueStats } from "./shared/module-catalogue-output.ts";
@@ -35,7 +35,8 @@ export async function runGenerateResultMarkdown({
   const resolvedStats = stats
     ?? await readJson<CatalogueStats>(resolve(projectRoot, "website", "data", "stats.json"));
   const summaries = collectIssueSummaries(processedModules);
-  const markdown = buildResultMarkdown(resolvedStats, summaries);
+  const ruleSummaries = collectRuleSummaries(processedModules);
+  const markdown = buildResultMarkdown(resolvedStats, summaries, ruleSummaries);
 
   await ensureDirectory(dirname(outputPath));
   await writeFile(outputPath, markdown, "utf8");
