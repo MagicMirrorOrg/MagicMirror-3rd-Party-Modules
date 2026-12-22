@@ -1,7 +1,8 @@
 {
-  "category": "Utility / IoT / 3rd Party / Integration",
+  "category": "Outdated Modules",
   "description": "Display the mirrors connection status.",
   "maintainer": "CFenner",
   "name": "MMM-Ping",
-  "url": "https://github.com/CFenner/MMM-Ping"
+  "url": "https://github.com/CFenner/MMM-Ping",
+  "outdated": "Abandoned. Repo has been archived at 2026-11-09."
 }

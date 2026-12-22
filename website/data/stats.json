@@ -1,6 +1,6 @@
 {
-  "issueCounter": 23294,
-  "lastUpdate": "2026-12-20T19:59:46.646Z",
+  "issueCounter": 23267,
+  "lastUpdate": "2026-12-22T22:30:32.916Z",
   "maintainer": {
     "0lek": 1,
     "0m4r": 3,
@@ -311,7 +311,7 @@
     "Tom Dierckx": 1,
     "Tom-Hirschberger": 15,
     "Tomadelostacos": 1,
-    "TouaregWarrior": 21,
+    "TouaregWarrior": 24,
     "Tueti": 1,
     "Txukie": 2,
     "Tydyrium": 1,
@@ -324,7 +324,6 @@
     "Wiesty": 1,
     "WilliamFitzjohn": 1,
     "Wim Timmer": 1,
-    "WonderSlug": 1,
     "WouterEekhout": 1,
     "XBCreepinJesus": 1,
     "Xanthus1": 1,
@@ -871,6 +870,7 @@
     "winstonma": 1,
     "wkra": 1,
     "wlans": 1,
+    "wonderslug": 1,
     "wouter-heerwegh": 1,
     "wzooff": 1,
     "x3mEr": 1,
@@ -890,13 +890,13 @@
     "zuo000": 1,
     "zzflops": 1
   },
-  "moduleCounter": 1579,
-  "modulesWithImageCounter": 957,
-  "modulesWithIssuesCounter": 1553,
+  "moduleCounter": 1582,
+  "modulesWithImageCounter": 960,
+  "modulesWithIssuesCounter": 1555,
   "repositoryHoster": {
     "bitbucket": 1,
     "codeberg": 1,
-    "github": 1566,
+    "github": 1569,
     "gitlab": 11
   }
 }

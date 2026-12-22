@@ -1,7 +1,8 @@
 {
-  "category": "News / Information",
+  "category": "Outdated Modules",
   "description": "Rewrite of MMM-Brewdog, using new API and more info.",
   "maintainer": "phpwun",
   "name": "MMM-DogBrew",
-  "url": "https://github.com/phpwun/MMM-Dogbrew"
+  "url": "https://github.com/phpwun/MMM-Dogbrew",
+  "outdated": "Outdated. Doesn't work anymore. Issues are disabled in the repo."
 }

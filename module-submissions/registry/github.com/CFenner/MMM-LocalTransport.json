@@ -1,7 +1,8 @@
 {
-  "category": "Transport / Travel",
+  "category": "Outdated Modules",
   "description": "Display the next public transport connections for a certain route.",
   "maintainer": "CFenner",
   "name": "MMM-LocalTransport",
-  "url": "https://github.com/CFenner/MMM-LocalTransport"
+  "url": "https://github.com/CFenner/MMM-LocalTransport",
+  "outdated": "Abandoned. Repo has been archived at 2026-11-09."
 }

@@ -1,0 +1,7 @@
+{
+  "category": "News / Information",
+  "description": "A location-aware geology module. BGS regional bedrock, formation, age and superficial deposits. Schematic layers, geological period context. Nearby borehole records on a single independently rotating slide. Nearby mines and collieries, independently rotated and filtered by distance.",
+  "maintainer": "TouaregWarrior",
+  "name": "MMM-UnderYourFeet",
+  "url": "https://github.com/TouaregWarrior/MMM-UnderYourFeet"
+}

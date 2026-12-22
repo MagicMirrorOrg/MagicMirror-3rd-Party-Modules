@@ -1,6 +1,6 @@
 {
   "category": "Entertainment / Misc",
-  "description": "Shows a dad joke from GroanDeck every hour. Optional max length keeps it on one line. No API key needed.",
+  "description": "Shows a dad joke from GroanDeck every hour. Optional max length keeps it on one line.",
   "maintainer": "bderickson",
   "name": "MMM-DadJoke",
   "url": "https://github.com/bderickson/MMM-DadJoke"

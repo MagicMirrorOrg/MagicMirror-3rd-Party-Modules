@@ -1909,7 +1909,7 @@
     },
     {
       "category": "Entertainment / Misc",
-      "description": "Shows a dad joke from GroanDeck every hour. Optional max length keeps it on one line. No API key needed.",
+      "description": "Shows a dad joke from GroanDeck every hour. Optional max length keeps it on one line.",
       "hasGithubIssues": null,
       "id": "bderickson/MMM-DadJoke",
       "image": "MMM-DadJoke---bderickson.webp",
@@ -2977,7 +2977,7 @@
       "url": "https://github.com/bwente/MMM-WorldClockMap"
     },
     {
-      "category": "Transport / Travel",
+      "category": "Outdated Modules",
       "description": "Displays arrival time in minutes or scheduled arrival for a selected bus or stop in Auckland, NZ.",
       "hasGithubIssues": null,
       "id": "byronxlg/MMM-AT-Bus",
@@ -2987,6 +2987,7 @@
       "maintainer": "byronxlg",
       "maintainerURL": "https://github.com/byronxlg",
       "name": "MMM-AT-Bus",
+      "outdated": "Abandoned. No longer works. Repo has been archived at 2026-09-21.",
       "tags": [
         "transport",
         "new zealand",
@@ -3170,7 +3171,7 @@
       "url": "https://github.com/CE-Timmer/MMM-NL-Busses"
     },
     {
-      "category": "Weather",
+      "category": "Outdated Modules",
       "description": "Display the air quality index for a certain location.",
       "hasGithubIssues": null,
       "id": "CFenner/MMM-AirQuality",
@@ -3180,6 +3181,7 @@
       "maintainer": "CFenner",
       "maintainerURL": "https://github.com/CFenner",
       "name": "MMM-AirQuality",
+      "outdated": "Abandoned. Repo has been archived at 2026-11-09.",
       "tags": [
         "aqi",
         "air-quality"
@@ -3187,7 +3189,7 @@
       "url": "https://github.com/CFenner/MMM-AirQuality"
     },
     {
-      "category": "Transport / Travel",
+      "category": "Outdated Modules",
       "description": "Display the next public transport connections for a certain route.",
       "hasGithubIssues": null,
       "id": "CFenner/MMM-LocalTransport",
@@ -3197,13 +3199,14 @@
       "maintainer": "CFenner",
       "maintainerURL": "https://github.com/CFenner",
       "name": "MMM-LocalTransport",
+      "outdated": "Abandoned. Repo has been archived at 2026-11-09.",
       "tags": [
         "public transport"
       ],
       "url": "https://github.com/CFenner/MMM-LocalTransport"
     },
     {
-      "category": "Weather",
+      "category": "Outdated Modules",
       "description": "Display your Netatmo in/outdoor weather station data.",
       "hasGithubIssues": null,
       "id": "CFenner/MMM-Netatmo",
@@ -3213,6 +3216,7 @@
       "maintainer": "CFenner",
       "maintainerURL": "https://github.com/CFenner",
       "name": "MMM-Netatmo",
+      "outdated": "Abandoned. Repo has been archived at 2026-11-09.",
       "tags": [
         "netatmo",
         "smart home"
@@ -3220,7 +3224,7 @@
       "url": "https://github.com/CFenner/MMM-Netatmo"
     },
     {
-      "category": "Development / Core MagicMirror²",
+      "category": "Outdated Modules",
       "description": "Module to version your personal config in a separate repository.",
       "hasGithubIssues": null,
       "id": "CFenner/MMM-PersonalConfig-Template",
@@ -3229,10 +3233,11 @@
       "maintainer": "CFenner",
       "maintainerURL": "https://github.com/CFenner",
       "name": "MMM-PersonalConfig-Template",
+      "outdated": "Abandoned. Repo has been archived at 2026-11-09.",
       "url": "https://github.com/CFenner/MMM-PersonalConfig-Template"
     },
     {
-      "category": "Utility / IoT / 3rd Party / Integration",
+      "category": "Outdated Modules",
       "description": "Display the mirrors connection status.",
       "hasGithubIssues": null,
       "id": "CFenner/MMM-Ping",
@@ -3240,10 +3245,11 @@
       "maintainer": "CFenner",
       "maintainerURL": "https://github.com/CFenner",
       "name": "MMM-Ping",
+      "outdated": "Abandoned. Repo has been archived at 2026-11-09.",
       "url": "https://github.com/CFenner/MMM-Ping"
     },
     {
-      "category": "Utility / IoT / 3rd Party / Integration",
+      "category": "Outdated Modules",
       "description": "Integrate [Smappee](https://www.smappee.com)s smart home energy consumption monitor.",
       "hasGithubIssues": null,
       "id": "CFenner/MMM-Smappee",
@@ -3253,10 +3259,11 @@
       "maintainer": "CFenner",
       "maintainerURL": "https://github.com/CFenner",
       "name": "MMM-Smappee",
+      "outdated": "Abandoned. Repo has been archived at 2026-11-09.",
       "url": "https://github.com/CFenner/MMM-Smappee"
     },
     {
-      "category": "Utility / IoT / 3rd Party / Integration",
+      "category": "Outdated Modules",
       "description": "Display the currently playing track of your Sonos system.",
       "hasGithubIssues": null,
       "id": "CFenner/MMM-Sonos",
@@ -3266,6 +3273,7 @@
       "maintainer": "CFenner",
       "maintainerURL": "https://github.com/CFenner",
       "name": "MMM-Sonos",
+      "outdated": "Abandoned. Repo has been archived at 2026-11-09.",
       "tags": [
         "sonos",
         "music"
@@ -17181,7 +17189,7 @@
       "url": "https://github.com/PhantomOffKanagawa/MMM-PetFinder"
     },
     {
-      "category": "News / Information",
+      "category": "Outdated Modules",
       "description": "Rewrite of MMM-Brewdog, using new API and more info.",
       "hasGithubIssues": null,
       "id": "phpwun/MMM-Dogbrew",
@@ -17189,6 +17197,7 @@
       "maintainer": "phpwun",
       "maintainerURL": "https://github.com/phpwun",
       "name": "MMM-DogBrew",
+      "outdated": "Outdated. Doesn't work anymore. Issues are disabled in the repo.",
       "url": "https://github.com/phpwun/MMM-Dogbrew"
     },
     {
@@ -22113,6 +22122,26 @@
       "url": "https://github.com/TouaregWarrior/MMM-AntarcticIcebergTracker"
     },
     {
+      "branch": "main",
+      "category": "News / Information",
+      "description": "Discover the history beneath your feet. Explore archaeological finds from across the UK, including ancient coins, jewellery, pottery and tools, with genuine photographs, historical periods and discovery locations tailored to your local area.",
+      "hasGithubIssues": true,
+      "id": "TouaregWarrior/MMM-Archaeology",
+      "image": "MMM-Archaeology---TouaregWarrior.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "TouaregWarrior",
+      "maintainerURL": "https://github.com/TouaregWarrior",
+      "name": "MMM-Archaeology",
+      "tags": [
+        "archaeology",
+        "history",
+        "artefacts",
+        "museum"
+      ],
+      "url": "https://github.com/TouaregWarrior/MMM-Archaeology"
+    },
+    {
       "category": "Entertainment / Misc",
       "description": "Displays upcoming near-Earth asteroid encounters using NASA/JPL close-approach data. No API key required.",
       "hasGithubIssues": null,
@@ -22169,6 +22198,26 @@
         "seismic"
       ],
       "url": "https://github.com/TouaregWarrior/MMM-Earthquake"
+    },
+    {
+      "branch": "main",
+      "category": "News / Information",
+      "description": "Identifies the prehistoric life recorded near your location. Configure your latitude and longitude to explore recorded fossils from the surrounding area, from ancient marine organisms to later prehistoric animals.",
+      "hasGithubIssues": true,
+      "id": "TouaregWarrior/MMM-FossilWatch",
+      "image": "MMM-FossilWatch---TouaregWarrior.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "TouaregWarrior",
+      "maintainerURL": "https://github.com/TouaregWarrior",
+      "name": "MMM-FossilWatch",
+      "tags": [
+        "fossils",
+        "paleontology",
+        "geology",
+        "science"
+      ],
+      "url": "https://github.com/TouaregWarrior/MMM-FossilWatch"
     },
     {
       "category": "Utility / IoT / 3rd Party / Integration",
@@ -22456,6 +22505,26 @@
         "uk"
       ],
       "url": "https://github.com/TouaregWarrior/MMM-UKSafetyAlerts"
+    },
+    {
+      "branch": "main",
+      "category": "News / Information",
+      "description": "A location-aware geology module. BGS regional bedrock, formation, age and superficial deposits. Schematic layers, geological period context. Nearby borehole records on a single independently rotating slide. Nearby mines and collieries, independently rotated and filtered by distance.",
+      "hasGithubIssues": true,
+      "id": "TouaregWarrior/MMM-UnderYourFeet",
+      "image": "MMM-UnderYourFeet---TouaregWarrior.webp",
+      "isArchived": false,
+      "license": "MIT",
+      "maintainer": "TouaregWarrior",
+      "maintainerURL": "https://github.com/TouaregWarrior",
+      "name": "MMM-UnderYourFeet",
+      "tags": [
+        "geology",
+        "bedrock",
+        "bgs",
+        "science"
+      ],
+      "url": "https://github.com/TouaregWarrior/MMM-UnderYourFeet"
     },
     {
       "category": "News / Information",
@@ -23552,16 +23621,17 @@
       "url": "https://github.com/wlans/MMM-Sensibo"
     },
     {
-      "category": "Utility / IoT / 3rd Party / Integration",
+      "category": "Outdated Modules",
       "description": "Displays information from Home Assistant using Home Assistant Templates to render any HTML you want for the module. Includes support for Material Design Icons, Websockets for fast updating, and auto reconnect on Home Assistant restarts. Allows you to show or hide a whole module based on a Home Assistant Template as well.",
       "hasGithubIssues": null,
       "id": "wonderslug/MMM-HomeAssistantDisplay",
-      "image": "MMM-HomeAssistantDisplay---WonderSlug.webp",
+      "image": "MMM-HomeAssistantDisplay---wonderslug.webp",
       "isArchived": true,
       "license": "MIT",
-      "maintainer": "WonderSlug",
+      "maintainer": "wonderslug",
       "maintainerURL": "https://github.com/wonderslug",
       "name": "MMM-HomeAssistantDisplay",
+      "outdated": "Abandoned. Repo has been archived at 2026-12-13.",
       "tags": [
         "home assistant"
       ],

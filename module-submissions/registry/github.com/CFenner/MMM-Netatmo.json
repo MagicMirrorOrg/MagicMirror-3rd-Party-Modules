@@ -1,7 +1,8 @@
 {
-  "category": "Weather",
+  "category": "Outdated Modules",
   "description": "Display your Netatmo in/outdoor weather station data.",
   "maintainer": "CFenner",
   "name": "MMM-Netatmo",
-  "url": "https://github.com/CFenner/MMM-Netatmo"
+  "url": "https://github.com/CFenner/MMM-Netatmo",
+  "outdated": "Abandoned. Repo has been archived at 2026-11-09."
 }

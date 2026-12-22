@@ -1,7 +1,8 @@
 {
-  "category": "Development / Core MagicMirror²",
+  "category": "Outdated Modules",
   "description": "Module to version your personal config in a separate repository.",
   "maintainer": "CFenner",
   "name": "MMM-PersonalConfig-Template",
-  "url": "https://github.com/CFenner/MMM-PersonalConfig-Template"
+  "url": "https://github.com/CFenner/MMM-PersonalConfig-Template",
+  "outdated": "Abandoned. Repo has been archived at 2026-11-09."
 }

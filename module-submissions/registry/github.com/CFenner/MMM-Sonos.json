@@ -1,7 +1,8 @@
 {
-  "category": "Utility / IoT / 3rd Party / Integration",
+  "category": "Outdated Modules",
   "description": "Display the currently playing track of your Sonos system.",
   "maintainer": "CFenner",
   "name": "MMM-Sonos",
-  "url": "https://github.com/CFenner/MMM-Sonos"
+  "url": "https://github.com/CFenner/MMM-Sonos",
+  "outdated": "Abandoned. Repo has been archived at 2026-11-09."
 }

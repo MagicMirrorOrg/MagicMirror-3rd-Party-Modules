@@ -1,7 +1,8 @@
 {
-  "category": "Utility / IoT / 3rd Party / Integration",
+  "category": "Outdated Modules",
   "description": "Integrate [Smappee](https://www.smappee.com)s smart home energy consumption monitor.",
   "maintainer": "CFenner",
   "name": "MMM-Smappee",
-  "url": "https://github.com/CFenner/MMM-Smappee"
+  "url": "https://github.com/CFenner/MMM-Smappee",
+  "outdated": "Abandoned. Repo has been archived at 2026-11-09."
 }
