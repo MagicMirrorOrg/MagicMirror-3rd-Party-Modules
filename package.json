@@ -56,8 +56,8 @@
   "dependencies": {
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
-    "dompurify": "^3.5.1",
-    "marked": "^18.4.2",
+    "dompurify": "^3.5.2",
+    "marked": "^18.4.4",
     "normalize-package-data": "^9.0.0",
     "npm-check-updates": "^23.1.1",
     "npm-deprecated-check": "^2.2.0",
@@ -67,7 +67,7 @@
     "@eslint/css": "^2.0.1",
     "@eslint/js": "^10.0.1",
     "@eslint/json": "^2.1.2",
-    "@eslint/markdown": "^9.0.0",
+    "@eslint/markdown": "^9.1.0",
     "@stylistic/eslint-plugin": "^6.1.0",
     "@types/node": "^26.6.12",
     "@types/normalize-package-data": "^2.4.4",
@@ -81,12 +81,12 @@
     "eslint-plugin-n": "^18.6.0",
     "eslint-plugin-package-json": "^1.15.1",
     "eslint-plugin-yml": "^3.10.1",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "jsdom": "^31.3.0",
-    "lint-staged": "^17.7.0",
+    "lint-staged": "^17.7.1",
     "prettier": "^3.10.3",
     "simple-git-hooks": "^2.14.0",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   },
   "menu": {
     "descriptions": {
