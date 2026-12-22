@@ -279,8 +279,8 @@ export async function analyzeModule(
   }
 
   const filenames = new Set(relevantFiles.map((file) => file.split("/").pop()?.toUpperCase() ?? ""));
-  const hasOldEslintrc = filenames.has("ESLINTRC") || filenames.has("ESLINTRC.JSON") || filenames.has("ESLINTRC.JS") || filenames.has("ESLINTRC.YML") || filenames.has("ESLINTRC.YAML");
-  const hasNewEslint = filenames.has("ESLINT.CONFIG.JS") || filenames.has("ESLINT.CONFIG.MJS");
+  const hasOldEslintrc = filenames.has(".ESLINTRC") || filenames.has(".ESLINTRC.JSON") || filenames.has(".ESLINTRC.JS") || filenames.has(".ESLINTRC.CJS") || filenames.has(".ESLINTRC.YML") || filenames.has(".ESLINTRC.YAML");
+  const hasNewEslint = filenames.has("ESLINT.CONFIG.JS") || filenames.has("ESLINT.CONFIG.MJS") || filenames.has("ESLINT.CONFIG.CJS");
   const hasBiome = filenames.has("BIOME.JSON") || filenames.has("BIOME.JSONC");
   const hasXo = filenames.has("XO.CONFIG.JS") || filenames.has("XO.CONFIG.MJS") || filenames.has("XO.CONFIG.CJS") || filenames.has("XO.CONFIG.TS");
   const checkEslintSetup = !moduleExceptions.skipEslintChecks && !hasOldEslintrc && hasNewEslint;

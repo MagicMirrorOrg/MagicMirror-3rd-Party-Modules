@@ -363,7 +363,7 @@ test("analyzer preserves ESLint setup findings for multiple and unreadable manif
   assert.equal(lintIssues.filter((issue) => issue.includes(lintMessages[1])).length, 1);
   assert.equal(lintIssues.filter((issue) => issue.includes(lintMessages[2])).length, 1);
 
-  const oldConfig = join(moduleRoot, "eslintrc.json");
+  const oldConfig = join(moduleRoot, ".eslintrc.json");
   await fsPromises.writeFile(oldConfig, "{}");
   const oldResult = await analyzeModule(moduleRoot, "MMM-Test", "https://github.com/example/MMM-Test", [...files, oldConfig]);
   const oldIssues = formatIssues(oldResult.issues);
