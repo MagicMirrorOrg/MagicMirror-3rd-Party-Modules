@@ -5,14 +5,7 @@ import { getRuleById } from "./rule-registry.ts";
 import { workflowYamlRule } from "./workflow-yaml-check.ts";
 import nodePlugin from "eslint-plugin-n";
 
-const DEPRECATED_API_RULE_IDS = [
-  "text-deprecated-fs-F_OK",
-  "text-deprecated-fs-R_OK",
-  "text-deprecated-fs-W_OK",
-  "text-deprecated-fs-X_OK"
-];
 const XMLHttpRequest_RULE_ID = "text-recommend-xmlhttprequest";
-const FS_ACCESS_CONSTANTS = new Set(["F_OK", "R_OK", "W_OK", "X_OK"]);
 const NODE_PROTOCOL_RULE_IDS = new Map([
   ["http", "text-recommend-http-module"],
   ["https", "text-recommend-https-module"]
@@ -85,93 +78,10 @@ const xmlHttpRequestRule: Rule.RuleModule = {
     };
   }
 };
-type Builtin = "fs-module";
-
-function propertyName(node: Node): string | null {
-  if (node.type === "Identifier") {
-    return node.name;
-  }
-  return node.type === "Literal" && typeof node.value === "string" ? node.value : null;
-}
-
-function moduleBuiltin(name: string): Builtin | null {
-  return name === "fs" || name === "node:fs" ? "fs-module" : null;
-}
-
-const deprecatedApisRule: Rule.RuleModule = {
-  meta: {
-    type: "suggestion",
-    schema: [],
-    messages: Object.fromEntries(DEPRECATED_API_RULE_IDS.map(id => [id, `{{api}}: ${getRuleById(id)!.description}`]))
-  },
-  create(context) {
-    function findVariable(node: Node, name: string) {
-      let scope: ReturnType<typeof context.sourceCode.getScope> | null = context.sourceCode.getScope(node);
-      while (scope) {
-        const variable = scope.set.get(name);
-        if (variable) {
-          return variable;
-        }
-        scope = scope.upper;
-      }
-      return undefined;
-    }
-
-    function resolveBuiltin(node: Node | null | undefined, visited = new Set<Node>()): Builtin | null {
-      if (!node || visited.has(node)) {
-        return null;
-      }
-      visited.add(node);
-
-      if (node.type === "ChainExpression") {
-        return resolveBuiltin(node.expression, visited);
-      }
-      if (node.type === "CallExpression" && node.callee.type === "Identifier" && node.callee.name === "require"
-        && node.arguments.length === 1 && !findVariable(node, "require")?.defs.length) {
-        const source = node.arguments[0];
-        return source.type === "Literal" && typeof source.value === "string" ? moduleBuiltin(source.value) : null;
-      }
-      if (node.type !== "Identifier") {
-        return null;
-      }
-
-      const variable = findVariable(node, node.name);
-      if (!variable?.defs.length) {
-        return null;
-      }
-      if (variable.defs.length !== 1 || variable.references.some(reference => reference.isWrite() && !reference.init)) {
-        return null;
-      }
-
-      const definition = variable.defs[0];
-      if (definition.type === "ImportBinding" && definition.parent.type === "ImportDeclaration") {
-        const builtin = moduleBuiltin(String(definition.parent.source.value));
-        return definition.node.type === "ImportSpecifier" ? null : builtin;
-      }
-      if (definition.type === "Variable" && definition.node.type === "VariableDeclarator") {
-        if (definition.node.id.type === "Identifier") {
-          return resolveBuiltin(definition.node.init, visited);
-        }
-      }
-      return null;
-    }
-
-    return {
-      MemberExpression(node) {
-        const name = !node.computed || node.property.type === "Literal" ? propertyName(node.property) : null;
-        if (name && FS_ACCESS_CONSTANTS.has(name) && resolveBuiltin(node.object) === "fs-module") {
-          context.report({ node, messageId: `text-deprecated-fs-${name}`, data: { api: `fs.${name}` } });
-        }
-      }
-    };
-  }
-};
-
 export const MAGICMIRROR_PLUGIN = {
   rules: {
     "prefer-native-fetch": httpImportsRule,
     "no-xmlhttprequest": xmlHttpRequestRule,
-    "no-deprecated-apis": deprecatedApisRule,
     "workflow-yaml": workflowYamlRule
   }
 };

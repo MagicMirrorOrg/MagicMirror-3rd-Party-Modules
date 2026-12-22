@@ -180,34 +180,6 @@ const RULE_DEFINITIONS: RuleDefinition[] = [
     description: "Replace deprecated Node.js APIs with their supported alternatives."
   },
   {
-    id: "text-deprecated-fs-F_OK",
-    scope: "module-analysis",
-    patterns: ["fs.F_OK"],
-    category: "Deprecated",
-    description: "Replace it with `fs.constants.F_OK`."
-  },
-  {
-    id: "text-deprecated-fs-R_OK",
-    scope: "module-analysis",
-    patterns: ["fs.R_OK"],
-    category: "Deprecated",
-    description: "Replace it with `fs.constants.R_OK`."
-  },
-  {
-    id: "text-deprecated-fs-W_OK",
-    scope: "module-analysis",
-    patterns: ["fs.W_OK"],
-    category: "Deprecated",
-    description: "Replace it with `fs.constants.W_OK`."
-  },
-  {
-    id: "text-deprecated-fs-X_OK",
-    scope: "module-analysis",
-    patterns: ["fs.X_OK"],
-    category: "Deprecated",
-    description: "Replace it with `fs.constants.X_OK`."
-  },
-  {
     id: "text-typo-magic-mirror",
     scope: "text",
     patterns: ["Magic Mirror"],

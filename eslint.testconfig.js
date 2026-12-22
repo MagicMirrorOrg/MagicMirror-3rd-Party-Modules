@@ -24,7 +24,6 @@ export default defineConfig([
     rules: {
       "magicmirror/prefer-native-fetch": "warn",
       "magicmirror/no-xmlhttprequest": "warn",
-      "magicmirror/no-deprecated-apis": "warn",
       "eslintN/no-deprecated-api": "warn",
       "eslintN/prefer-node-protocol": ["warn", { version: ">=22.6.0" }]
     },

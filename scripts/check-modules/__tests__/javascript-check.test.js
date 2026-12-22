@@ -257,33 +257,13 @@ test("eslint-plugin-n detects deprecated Node APIs and additional core APIs", ()
   assert.match(additionalApiIssues[0], /url\.parse/u);
 });
 
-test("deprecated fs checks resolve imports, aliases and computed constant names", () => {
-  for (const constant of ["F_OK", "R_OK", "W_OK", "X_OK"]) {
-    for (const source of [
-      `const fs = require('fs'); fs.${constant};`,
-      `import filesystem from 'node:fs'; filesystem['${constant}'];`,
-      `import * as filesystem from 'fs'; filesystem.${constant};`,
-      `require('node:fs').${constant};`
-    ]) {
-      const issues = checkJavaScript(source, source.startsWith("import") ? "module.mjs" : "node_helper.cjs");
-      assert.equal(issues.length, 1, source);
-      assert.ok(issues[0].includes(`fs.constants.${constant}`));
-    }
-  }
-});
-
 test("deprecated API checks ignore text, modern APIs and custom or reassigned bindings", () => {
   for (const source of [
-    "// new Buffer('x'); fs.F_OK;\nconst example = 'legacy API';",
+    "// new Buffer('x');\nconst example = 'legacy API';",
     "Buffer.from('value'); Buffer.alloc(3); new Date().getFullYear();",
     "const fs = require('fs'); fs.constants.F_OK;",
     "function custom(Buffer) { return new Buffer('value'); }",
     "const Buffer = class {}; new Buffer();",
-    "function custom(fs) { return fs.F_OK; }",
-    "const fs = { F_OK: 1 }; fs.F_OK;",
-    "import fs from 'custom-fs'; fs.F_OK;",
-    "function custom(require) { const fs = require('fs'); return fs.F_OK; }",
-    "let fs = require('fs'); fs = {}; fs.F_OK;",
     "const fs = require('fs'); const property = 'F_OK'; fs[property];"
   ]) {
     assert.deepEqual(checkJavaScript(source, "module.js"), [], source);
@@ -296,13 +276,13 @@ test("worker ESLint reports migrated APIs once and runs HTTP checks in the same 
   context.after(() => rm(root, { recursive: true, force: true }));
   const codePath = join(root, "node_helper.js");
   const readmePath = join(root, "README.md");
-  await writeFile(codePath, "const fs = require('fs'); fs.F_OK; new Buffer('value'); require('axios');\n");
-  await writeFile(readmePath, "new Buffer('value'); fs.F_OK;\n");
+  await writeFile(codePath, "new Buffer('value'); require('axios');\n");
+  await writeFile(readmePath, "new Buffer('value');\n");
   const analysis = await analyzeModule(root, "MMM-Test", "https://github.com/example/MMM-Test", [codePath, readmePath]);
   assert.equal(formatIssues(analysis.issues).some((issue) => issue.includes("node_helper.js:")), false);
   const issues = formatIssues(await runEslintCheck(root, false));
   const deprecatedIssues = issues.filter((issue) => issue.startsWith("Deprecated:"));
-  assert.equal(deprecatedIssues.length, 2);
+  assert.equal(deprecatedIssues.length, 1);
   assert.ok(deprecatedIssues.every((issue) => (/node_helper\.js:1:\d+/u).test(issue)));
   assert.equal(issues.filter((issue) => issue.includes("axios:")).length, 1);
 });
