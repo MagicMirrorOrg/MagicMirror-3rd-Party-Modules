@@ -1,4 +1,4 @@
-import { createIssue, shouldRecommendMissingConfigSchema, type Issue } from "./issue.ts";
+import { createRuleIssue, shouldRecommendMissingConfigSchema, type Issue } from "./issue.ts";
 import { getErrorMessage } from "../shared/errors.ts";
 import { createRequire } from "node:module";
 import { readFile } from "node:fs/promises";
@@ -25,10 +25,10 @@ export async function checkConfigSchema(moduleDir: string, previousIssueCount: n
   catch (error) {
     if (error && typeof error === "object" && "code" in error && error.code === "ENOENT") {
       return shouldRecommendMissingConfigSchema(previousIssueCount)
-        ? [createIssue("Recommendation", "Add a `config.schema.json` to provide configuration validation and editor support.")]
+        ? [createRuleIssue("schema-recommend-config-schema", "Add a `config.schema.json` to provide configuration validation and editor support.")]
         : [];
     }
-    return [createIssue("Warning", `Could not read config.schema.json: ${getCompactErrorMessage(error)}`)];
+    return [createRuleIssue("schema-warning-read-error", `Could not read config.schema.json: ${getCompactErrorMessage(error)}`)];
   }
 
   try {
@@ -48,6 +48,6 @@ export async function checkConfigSchema(moduleDir: string, previousIssueCount: n
     const details = error && typeof error === "object" && "errors" in error && Array.isArray(error.errors)
       ? (error.errors as ErrorObject[]).map(entry => entry.message).filter(Boolean).join("; ")
       : getCompactErrorMessage(error);
-    return [createIssue("Warning", `Invalid config.schema.json: ${details}`)];
+    return [createRuleIssue("schema-warning-invalid-schema", `Invalid config.schema.json: ${details}`)];
   }
 }

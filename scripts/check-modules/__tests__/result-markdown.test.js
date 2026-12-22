@@ -47,8 +47,8 @@ describe("result-markdown", () => {
         maintainer: "Alice",
         url: "https://github.com/example/MMM-Example",
         issues: [
-          { message: "Issue one", severity: "warning" },
-          { message: "Issue two", severity: "warning" }
+          { message: "Issue one", ruleId: "legacy-unclassified", severity: "warning" },
+          { message: "Issue two", ruleId: "legacy-unclassified", severity: "warning" }
         ]
       },
       {
@@ -56,7 +56,9 @@ describe("result-markdown", () => {
         maintainer: "Dana",
         url: "https://github.com/example/MMM-Quiet",
         issues: [{
+          category: "Warning",
           message: "GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.",
+          ruleId: "repo-warning-no-watchers",
           severity: "warning"
         }]
       }

@@ -52,7 +52,7 @@ export async function runEslintCheck(moduleDir: string, includeGeneralChecks = t
       }
       else if (includeGeneralChecks || message.fatal) {
         generalIssues.push(createIssue("ESLint", `${relativePath}: Line ${message.line}, Column ${message.column}: ${message.message} (rule: ${message.ruleId})`, {
-          ruleId: message.ruleId ?? undefined,
+          ruleId: message.ruleId ?? "eslint/fatal",
           severity: message.fatal || message.severity === 2 ? "error" : "warning"
         }));
       }

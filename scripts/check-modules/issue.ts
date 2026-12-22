@@ -1,15 +1,17 @@
+import { getRuleById } from "./rule-registry.ts";
+
 export type IssueCategory = "Deprecated" | "ESLint" | "Error" | "Information" | "Outdated" | "Recommendation" | "Typo" | "Warning";
 export type IssueSeverity = "error" | "info" | "warning";
 
 export interface Issue {
   category?: IssueCategory;
   message: string;
-  ruleId?: string;
+  ruleId: string;
   severity: IssueSeverity;
 }
 
 interface CreateIssueOptions {
-  ruleId?: string | undefined;
+  ruleId: string;
   severity?: IssueSeverity;
 }
 
@@ -26,13 +28,21 @@ const CATEGORY_SEVERITY: Readonly<Record<IssueCategory, IssueSeverity>> = {
 
 const ISSUE_PREFIX_PATTERN = /^(Deprecated|ESLint|Error|Information|Outdated|Recommendation|Typo|Warning):\s*/u;
 
-export function createIssue(category: IssueCategory | undefined, message: string, options: CreateIssueOptions = {}): Issue {
+export function createIssue(category: IssueCategory | undefined, message: string, options: CreateIssueOptions): Issue {
   return {
     ...(category ? { category } : {}),
     message,
-    ...(options.ruleId ? { ruleId: options.ruleId } : {}),
+    ruleId: options.ruleId,
     severity: options.severity ?? (category ? CATEGORY_SEVERITY[category] : "warning")
   };
+}
+
+export function createRuleIssue(ruleId: string, message: string): Issue {
+  const rule = getRuleById(ruleId);
+  if (!rule) {
+    throw new Error(`Unknown rule id '${ruleId}'.`);
+  }
+  return createIssue(rule.category, message, { ruleId: rule.id, severity: rule.severity });
 }
 
 export function isIssue(value: unknown): value is Issue {
@@ -45,7 +55,8 @@ export function isIssue(value: unknown): value is Issue {
     && candidate.message.length > 0
     && (candidate.category === undefined || Object.hasOwn(CATEGORY_SEVERITY, candidate.category))
     && (candidate.severity === "error" || candidate.severity === "info" || candidate.severity === "warning")
-    && (candidate.ruleId === undefined || typeof candidate.ruleId === "string");
+    && typeof candidate.ruleId === "string"
+    && candidate.ruleId.length > 0;
 }
 
 export function issueFromText(text: string): Issue | null {
@@ -55,18 +66,33 @@ export function issueFromText(text: string): Issue | null {
 
   const match = text.match(ISSUE_PREFIX_PATTERN);
   if (!match) {
-    return createIssue(undefined, text);
+    return createIssue(undefined, text, { ruleId: "legacy-unclassified" });
   }
 
   const category = match[1] as IssueCategory;
-  return createIssue(category, text.slice(match[0].length));
+  return createIssue(category, text.slice(match[0].length), { ruleId: "legacy-unclassified" });
 }
 
 export function normalizeIssue(value: unknown): Issue | null {
   if (isIssue(value)) {
     return value;
   }
-  return typeof value === "string" ? issueFromText(value) : null;
+  if (typeof value === "string") {
+    return issueFromText(value);
+  }
+  if (!value || typeof value !== "object") {
+    return null;
+  }
+  const candidate = value as Partial<Issue>;
+  if (typeof candidate.message !== "string"
+    || candidate.message.length === 0
+    || (candidate.category !== undefined && !Object.hasOwn(CATEGORY_SEVERITY, candidate.category))) {
+    return null;
+  }
+  return createIssue(candidate.category, candidate.message, {
+    ruleId: "legacy-unclassified",
+    ...(candidate.severity ? { severity: candidate.severity } : {})
+  });
 }
 
 export function normalizeIssues(values: unknown): Issue[] {

@@ -1,4 +1,4 @@
-import { createIssue, type Issue } from "../check-modules/issue.ts";
+import { createRuleIssue, type Issue } from "../check-modules/issue.ts";
 import { getRepositoryStatusIssues } from "../check-modules/repository-status-check.ts";
 import { createDeterministicImageName } from "../shared/deterministic-output.ts";
 import fs from "node:fs";
@@ -61,7 +61,7 @@ async function findAndResizeImage(moduleName: string, moduleMaintainer: string, 
 
     const imageToProcess = firstScreenshotImage ?? firstImage;
     if (!imageToProcess) {
-      issues.push(createIssue(undefined, "No image found."));
+      issues.push(createRuleIssue("image-warning-missing", "No image found."));
       return { targetImageName: null, issues };
     }
 
@@ -74,14 +74,14 @@ async function findAndResizeImage(moduleName: string, moduleMaintainer: string, 
       return { targetImageName, issues };
     }
     catch (error) {
-      issues.push(createIssue(undefined, `Error processing image "${imageToProcess}": ${error instanceof Error ? error.message : String(error)}`, { severity: "error" }));
+      issues.push(createRuleIssue("image-error-processing-failed", `Error processing image "${imageToProcess}": ${error instanceof Error ? error.message : String(error)}`));
       return { targetImageName: null, issues };
     }
   }
   catch (error) {
     return {
       targetImageName: null,
-      issues: [createIssue(undefined, `Error reading module directory for images: ${error instanceof Error ? error.message : String(error)}`, { severity: "error" })]
+      issues: [createRuleIssue("image-error-directory-unreadable", `Error reading module directory for images: ${error instanceof Error ? error.message : String(error)}`)]
     };
   }
 }
@@ -172,14 +172,14 @@ function deriveTagsFromKeywords(keywords: string[], issues: Issue[]): string[] |
   ]);
   const duplicates = keywords.filter((tag, index) => keywords.indexOf(tag) !== index);
   if (duplicates.length > 0) {
-    issues.push(createIssue(undefined, `There are duplicates in the keywords in your package.json: ${duplicates.join(", ")}`));
+    issues.push(createRuleIssue("pkg-warning-duplicate-keywords", `There are duplicates in the keywords in your package.json: ${duplicates.join(", ")}`));
   }
 
   let processed = keywords
     .map((tag) => {
       const lowered = tag.toLowerCase();
       if (lowered === "smarthome") {
-        issues.push(createIssue(undefined, "Please use 'smart home' instead of 'smarthome' as a keyword in your package.json."));
+        issues.push(createRuleIssue("pkg-recommend-smart-home-keyword", "Please use 'smart home' instead of 'smarthome' as a keyword in your package.json."));
         return "smart home";
       }
       return lowered === "sport" ? "sports" : lowered;
@@ -192,7 +192,7 @@ function deriveTagsFromKeywords(keywords: string[], issues: Issue[]): string[] |
   processed = [...new Set(processed)];
 
   if (processed.length === 0) {
-    issues.push(createIssue(undefined, "There are no specific keywords in 'package.json'. We would use them as tags on the module list page. Add a few meaningful terms to the keywords in the package.json. Not just \"magicmirror\" or \"module\"."));
+    issues.push(createRuleIssue("pkg-warning-nonspecific-keywords", "There are no specific keywords in 'package.json'. We would use them as tags on the module list page. Add a few meaningful terms to the keywords in the package.json. Not just \"magicmirror\" or \"module\"."));
     return null;
   }
   return processed;
@@ -219,7 +219,7 @@ export async function enrichModule(module: ModuleInput, config: ProcessModuleCon
 
   if (packageJson.status === "parsed") {
     for (const warning of packageJson.warnings ?? []) {
-      enrichIssues.push(createIssue(undefined, `\`package.json\` issue: ${warning}`));
+      enrichIssues.push(createRuleIssue("pkg-warning-package-normalization", `\`package.json\` issue: ${warning}`));
     }
     const summaryKeywords = packageJson.summary?.keywords ?? [];
     if (summaryKeywords.length > 0) {
@@ -232,7 +232,7 @@ export async function enrichModule(module: ModuleInput, config: ProcessModuleCon
       }
     }
     else {
-      enrichIssues.push(createIssue(undefined, "There are no keywords in 'package.json'. We would use them as tags on the module list page."));
+      enrichIssues.push(createRuleIssue("pkg-warning-missing-keywords", "There are no keywords in 'package.json'. We would use them as tags on the module list page."));
     }
 
     const packageLicense = packageJson.summary?.license;
@@ -241,7 +241,7 @@ export async function enrichModule(module: ModuleInput, config: ProcessModuleCon
         effectiveLicense = packageLicense;
       }
       else if (!packageLicense.includes(module.license)) {
-        enrichIssues.push(createIssue(undefined, `Issue: The license in the package.json (${packageLicense}) doesn't match the license file (${module.license}).`));
+        enrichIssues.push(createRuleIssue("pkg-warning-license-mismatch", `Issue: The license in the package.json (${packageLicense}) doesn't match the license file (${module.license}).`));
         effectiveLicense = undefined;
         licenseStatus = "mismatch";
       }
@@ -252,11 +252,11 @@ export async function enrichModule(module: ModuleInput, config: ProcessModuleCon
       tags = ["package manager", "module installer"];
     }
     else {
-      enrichIssues.push(createIssue(undefined, "There is no `package.json`. We need this file to gather information about the module for the module list page."));
+      enrichIssues.push(createRuleIssue("pkg-warning-missing-manifest", "There is no `package.json`. We need this file to gather information about the module for the module list page."));
     }
   }
   else {
-    enrichIssues.push(createIssue(undefined, `An error occurred while getting information from 'package.json': ${packageJson.error}`, { severity: "error" }));
+    enrichIssues.push(createRuleIssue("pkg-error-manifest-read-failed", `An error occurred while getting information from 'package.json': ${packageJson.error}`));
   }
 
   enrichIssues.push(...getRepositoryStatusIssues(module));
@@ -275,7 +275,7 @@ export async function enrichModule(module: ModuleInput, config: ProcessModuleCon
     enrichIssues.push(...imageIssues);
   }
   else if (effectiveLicense) {
-    enrichIssues.push(createIssue(undefined, "No compatible or wrong license field in 'package.json' or LICENSE file. Without that, we can't use an image."));
+    enrichIssues.push(createRuleIssue("pkg-warning-incompatible-license", "No compatible or wrong license field in 'package.json' or LICENSE file. Without that, we can't use an image."));
     if (config.moduleLogger) {
       await config.moduleLogger.warn("enrich", "Incompatible license - skipping image", { license: effectiveLicense });
     }

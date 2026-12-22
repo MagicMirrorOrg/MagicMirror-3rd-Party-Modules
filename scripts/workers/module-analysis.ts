@@ -1,7 +1,7 @@
 import { checkConfigSchema } from "../check-modules/config-schema-check.ts";
 import { applyDependencyIntegrations } from "../check-modules/dependency-integrations.ts";
 import { runEslintCheck } from "../check-modules/eslint-check.ts";
-import { createIssue, mergeUniqueIssues, type Issue } from "../check-modules/issue.ts";
+import { createRuleIssue, mergeUniqueIssues, type Issue } from "../check-modules/issue.ts";
 import { analyzeModule as performModuleAnalysis } from "../check-modules/module-analyzer.ts";
 import fs from "node:fs";
 import path from "node:path";
@@ -36,7 +36,7 @@ async function runModuleAnalyzer(module: ModuleInput, config: ProcessModuleConfi
     const files = getModuleFiles(cloneDir);
     if (files.length === 0) {
       return {
-        analysisIssues: [createIssue("Error", "Unable to read module files for analysis")]
+        analysisIssues: [createRuleIssue("pipeline-error-files-unreadable", "Unable to read module files for analysis")]
       };
     }
     const result = await performModuleAnalysis(cloneDir, module.name, module.url, files, module.branch);
@@ -44,7 +44,7 @@ async function runModuleAnalyzer(module: ModuleInput, config: ProcessModuleConfi
   }
   catch (error) {
     return {
-      analysisIssues: [createIssue(undefined, `Analysis error: ${error instanceof Error ? error.message : String(error)}`, { severity: "error" })]
+      analysisIssues: [createRuleIssue("pipeline-error-analysis-failed", `Analysis error: ${error instanceof Error ? error.message : String(error)}`)]
     };
   }
 }

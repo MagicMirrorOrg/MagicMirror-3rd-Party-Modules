@@ -1,4 +1,4 @@
-import { createIssue, formatIssue, normalizeIssues, type Issue } from "./issue.ts";
+import { createRuleIssue, formatIssue, normalizeIssues, type Issue } from "./issue.ts";
 import type { ProcessedModule } from "../shared/module.ts";
 
 export interface ResultMarkdownStats {
@@ -50,7 +50,7 @@ export function collectIssueSummaries(modules: unknown[]): IssueSummary[] {
 
     const issues = normalizeIssuesInput(stageModule.issues);
     const watcherIssue = isGitHubUrl(stageModule.url) && stageModule.watchersCount === 0
-      ? createIssue(undefined, "GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.")
+      ? createRuleIssue("repo-warning-no-watchers", "GitHub reports 0 subscribers (Watch); maintainer notifications may be missed.")
       : null;
 
     const combinedIssues = watcherIssue ? [...issues, watcherIssue] : issues;

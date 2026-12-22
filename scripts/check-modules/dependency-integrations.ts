@@ -4,7 +4,7 @@ import { promisify } from "node:util";
 import { getErrorMessage } from "../shared/errors.ts";
 import { fileExists } from "../shared/fs-utils.ts";
 import { createLogger } from "../shared/logger.ts";
-import { createIssue, ISSUE_POLICY, mergeUniqueIssues, type Issue } from "./issue.ts";
+import { createRuleIssue, ISSUE_POLICY, mergeUniqueIssues, type Issue } from "./issue.ts";
 
 export const NCU_COOLDOWN = "7d";
 
@@ -72,14 +72,14 @@ export async function applyDependencyIntegrations(moduleDir: string, issues: Iss
     const upgrades = await runNpmCheckUpdates(moduleDir);
     if (upgrades.length > 0) {
       const details = upgrades.map(entry => `   - ${entry}`).join("\n");
-      mergeUniqueIssues(issues, [createIssue("Information", `There are updates for ${upgrades.length} dependencie(s):\n${details}`)]);
+      mergeUniqueIssues(issues, [createRuleIssue("integration-information-dependency-updates", `There are updates for ${upgrades.length} dependencie(s):\n${details}`)]);
     }
   }
 
   if (issues.length < ISSUE_POLICY.maxBeforeDeprecatedCheck && analysisConfig.npmDeprecatedCheck !== false) {
     const deprecated = await runDeprecatedCheck(moduleDir);
     if (deprecated) {
-      mergeUniqueIssues(issues, [createIssue(undefined, deprecated)]);
+      mergeUniqueIssues(issues, [createRuleIssue("integration-warning-deprecated-dependencies", deprecated)]);
     }
   }
 }

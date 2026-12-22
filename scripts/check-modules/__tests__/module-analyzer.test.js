@@ -137,6 +137,7 @@ test("analyzer recommends migrating a root .eslintignore", async (context) => {
   assert.deepEqual(recommendations, [{
     category: "Recommendation",
     message: "Migrate the `.eslintignore` patterns to the `ignores` property in an ESLint flat configuration.",
+    ruleId: "lint-recommend-migrate-eslintignore",
     severity: "warning"
   }]);
 });

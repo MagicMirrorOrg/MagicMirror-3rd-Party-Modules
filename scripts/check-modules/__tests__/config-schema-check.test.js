@@ -43,6 +43,7 @@ test("recommends a missing config schema only below the issue budget", async (co
   assert.deepEqual(await checkConfigSchema(moduleDir, 3), [{
     category: "Recommendation",
     message: "Add a `config.schema.json` to provide configuration validation and editor support.",
+    ruleId: "schema-recommend-config-schema",
     severity: "warning"
   }]);
   assert.deepEqual(await checkConfigSchema(moduleDir, 4), []);

@@ -3,7 +3,7 @@
  * Performs text, package, dependency, and README checks for a module.
  */
 
-import { createIssue, type Issue } from "./issue.ts";
+import { createIssue, createRuleIssue, type Issue } from "./issue.ts";
 import { join } from "node:path";
 import { readFile, stat } from "node:fs/promises";
 import {
@@ -257,21 +257,21 @@ export async function analyzeModule(
   }
 
   for (const largeFile of largeFiles) {
-    issues.push(createIssue(
-      "Recommendation",
+    issues.push(createRuleIssue(
+      "size-recommend-large-file",
       `The file \`${largeFile.path.split("/").pop()}\` is unusually large (${formatMiB(largeFile.size)}). Consider optimizing it or keeping generated files out of the repository.`
     ));
   }
 
   if (moduleSize >= VERY_LARGE_MODULE_BYTES) {
-    issues.push(createIssue(
-      "Warning",
+    issues.push(createRuleIssue(
+      "size-warning-very-large-repository",
       `The repository contains ${formatMiB(moduleSize)} of non-media files. Consider optimizing large files or excluding generated files from the repository.`
     ));
   }
   else if (moduleSize >= LARGE_MODULE_BYTES) {
-    issues.push(createIssue(
-      "Recommendation",
+    issues.push(createRuleIssue(
+      "size-recommend-large-repository",
       `The repository contains ${formatMiB(moduleSize)} of non-media files. Consider optimizing large files or excluding generated files from the repository.`
     ));
   }
@@ -284,8 +284,8 @@ export async function analyzeModule(
   const checkEslintSetup = !moduleExceptions.skipEslintChecks && !hasOldEslintrc && hasNewEslint;
 
   if (relevantFiles.includes(join(modulePath, ".eslintignore"))) {
-    issues.push(createIssue(
-      "Recommendation",
+    issues.push(createRuleIssue(
+      "lint-recommend-migrate-eslintignore",
       "Migrate the `.eslintignore` patterns to the `ignores` property in an ESLint flat configuration."
     ));
   }
@@ -358,8 +358,8 @@ export async function analyzeModule(
     }
 
     if (filePath.toLowerCase().includes("stylelint") && content.includes("prettier/prettier")) {
-      issues.push(createIssue(
-        "Recommendation",
+      issues.push(createRuleIssue(
+        "lint-recommend-stylelint-prettier",
         `Found \`prettier/prettier\` in file \`${filePath.split("/").pop()}\`: Config would be cleaner using 'stylelint-prettier/recommended'. [See here](https://github.com/prettier/stylelint-prettier).`
       ));
     }
@@ -408,17 +408,17 @@ export async function analyzeModule(
 
         if (checkEslintSetup) {
           if (!pkg.dependencies?.eslint && !pkg.devDependencies?.eslint) {
-            issues.push(createIssue(
-              "Recommendation",
+            issues.push(createRuleIssue(
+              "lint-recommend-eslint-dependency",
               "ESLint is not in the dependencies or devDependencies. It is recommended to add it to one of them."
             ));
           }
           if (pkg.scripts) {
             if (!pkg.scripts.lint) {
-              issues.push(createIssue("Recommendation", "No lint script found in package.json. It is recommended to add one."));
+              issues.push(createRuleIssue("lint-recommend-lint-script", "No lint script found in package.json. It is recommended to add one."));
             } else if (!pkg.scripts.lint.includes("eslint")) {
-              issues.push(createIssue(
-                "Recommendation",
+              issues.push(createRuleIssue(
+                "lint-recommend-eslint-script",
                 "The lint script in package.json does not contain `eslint`. It is recommended to add it."
               ));
             }
@@ -427,14 +427,14 @@ export async function analyzeModule(
       }
       catch (error) {
         const detail = error instanceof Error ? error.message : String(error);
-        issues.push(createIssue("Error", `The file \`${relativePath}\` is not valid JSON: ${detail}`));
+        issues.push(createRuleIssue("json-error-invalid-file", `The file \`${relativePath}\` is not valid JSON: ${detail}`));
       }
 
     }
 
     if (checkEslintSetup && (filePath.endsWith("eslint.config.js") || filePath.endsWith("eslint.config.mjs")) && !content.includes("defineConfig")) {
-      issues.push(createIssue(
-        "Recommendation",
+      issues.push(createRuleIssue(
+        "lint-recommend-define-config",
         `The ESLint configuration file \`${filename}\` does not contain \`defineConfig\`. It is recommended to use it.`
       ));
     }
@@ -446,7 +446,7 @@ export async function analyzeModule(
       }
       catch (error) {
         const detail = error instanceof Error ? error.message : String(error);
-        issues.push(createIssue("Error", `The file \`${relativePath}\` is not valid JSON: ${detail}`));
+        issues.push(createRuleIssue("json-error-invalid-file", `The file \`${relativePath}\` is not valid JSON: ${detail}`));
       }
       for (const rule of PACKAGE_LOCK_RULES) {
         for (const pattern of rule.patterns) {
@@ -465,16 +465,16 @@ export async function analyzeModule(
     if (relativePath === "README.md" && !moduleExceptions.skipReadmeChecks) {
       // Check for update section
       if (!content.includes("## Updat")) {
-        issues.push(createIssue(
-          "Recommendation",
+        issues.push(createRuleIssue(
+          "readme-recommend-update-section",
           "The README seems not to have an update section (like `## Update`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Update-Instructions))."
         ));
       }
 
       // Check for install section
       if (!content.includes("## Install")) {
-        issues.push(createIssue(
-          "Recommendation",
+        issues.push(createRuleIssue(
+          "readme-recommend-install-section",
           "The README seems not to have an install section (like `## Installation`). Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Installation-Instructions))."
         ));
       }
@@ -482,8 +482,8 @@ export async function analyzeModule(
       // Check for modules array
       const falsePositivesModulesArray = ["MMM-pages", "MMM-WebSpeechTTS"];
       if (content.includes("modules: [") && !falsePositivesModulesArray.includes(moduleName)) {
-        issues.push(createIssue(
-          "Recommendation",
+        issues.push(createRuleIssue(
+          "readme-recommend-remove-modules-array",
           "The README seems to have a modules array (Found `modules: [`). This is usually not necessary. Please remove it if it is not needed ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions))."
         ));
       }
@@ -495,8 +495,8 @@ export async function analyzeModule(
       if (!hasConfigExample) {
         const falsePositivesConfig = ["MMM-CalendarExt2"];
         if (!content.includes("modules: [") && !falsePositivesConfig.includes(moduleName)) {
-          issues.push(createIssue(
-            "Recommendation",
+          issues.push(createRuleIssue(
+            "readme-recommend-config-example",
             "The README seems not to have a config example. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions))."
           ));
         }
@@ -505,8 +505,8 @@ export async function analyzeModule(
         const hasTrailingComma = configObjects.some((object) => object.hasTrailingComma);
         const falsePositivesTrailing = ["MMM-MealieMenu", "MMM-Remote-Control"];
         if (!hasTrailingComma && !falsePositivesTrailing.includes(moduleName)) {
-          issues.push(createIssue(
-            "Recommendation",
+          issues.push(createRuleIssue(
+            "readme-recommend-trailing-comma",
             "The README seems to have a config example without a trailing comma. Please add one ([basic instructions](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/readme_bestpractices.md#Config-Instructions))."
           ));
         }
@@ -514,38 +514,38 @@ export async function analyzeModule(
 
       // Check clone instructions
       if (!content.includes("git clone")) {
-        issues.push(createIssue("Recommendation", "The README seems not to have clone instructions."));
+        issues.push(createRuleIssue("readme-recommend-clone-instructions", "The README seems not to have clone instructions."));
       } else if (!hasValidGitCloneInstruction(content, moduleUrl)) {
-        issues.push(createIssue("Recommendation", "The README seems to have incorrect clone instructions. Please check the URL."));
+        issues.push(createRuleIssue("readme-recommend-valid-clone-url", "The README seems to have incorrect clone instructions. Please check the URL."));
       }
     }
   }
 
   // File existence checks
   if (!filenames.has("LICENSE") && !filenames.has("LICENSE.MD")) {
-    issues.push(createIssue(
-      "Warning",
+    issues.push(createRuleIssue(
+      "structure-warning-license-file",
       "No LICENSE file ([example LICENSE file](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS/blob/main/LICENSE.md))."
     ));
   }
 
   if (!filenames.has("CHANGELOG") && !filenames.has("CHANGELOG.MD")) {
-    issues.push(createIssue(
-      "Recommendation",
+    issues.push(createRuleIssue(
+      "structure-recommend-changelog",
       "There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md))."
     ));
   }
 
   if (!moduleExceptions.skipCodeOfConductCheck && !filenames.has("CODE_OF_CONDUCT") && !filenames.has("CODE_OF_CONDUCT.MD")) {
-    issues.push(createIssue(
-      "Recommendation",
+    issues.push(createRuleIssue(
+      "structure-recommend-code-of-conduct",
       "There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md))."
     ));
   }
 
   if (!moduleExceptions.skipDependabotCheck && !filenames.has("DEPENDABOT.YAML") && !filenames.has("DEPENDABOT.YML")) {
-    issues.push(createIssue(
-      "Recommendation",
+    issues.push(createRuleIssue(
+      "structure-recommend-dependabot",
       "There is no dependabot configuration file. It is recommended to add one ([example dependabot file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/.github/dependabot.yaml))."
     ));
   }
@@ -553,10 +553,10 @@ export async function analyzeModule(
   // Linting setup checks (ESLint, XO, or Biome)
   if (!moduleExceptions.skipEslintChecks) {
     if (hasOldEslintrc) {
-      issues.push(createIssue("Recommendation", "Replace eslintrc by new flat config."));
+      issues.push(createRuleIssue("lint-recommend-flat-config", "Replace eslintrc by new flat config."));
     } else if (!hasNewEslint && !hasBiome && !hasXo) {
-      issues.push(createIssue(
-        "Recommendation",
+      issues.push(createRuleIssue(
+        "lint-recommend-config",
         "No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md))."
       ));
     }
@@ -564,8 +564,8 @@ export async function analyzeModule(
 
   // Check for node_modules in directory list (not files)
   if (relevantFiles.some((f) => f.endsWith("/node_modules"))) {
-    issues.push(createIssue(
-      undefined,
+    issues.push(createRuleIssue(
+      "structure-warning-node-modules",
       "Found directory `node_modules`. This shouldn't be uploaded. Add `node_modules/`to `.gitignore`."
     ));
   }
@@ -576,8 +576,8 @@ export async function analyzeModule(
       ? ` Detected in: ${usageLocations.map(location => `\`${location}\``).join(", ")}.`
       : "";
 
-    issues.push(createIssue(
-      "Recommendation",
+    issues.push(createRuleIssue(
+      "dependency-recommend-module-owned-moment",
       `Moment usage was detected, but no module-owned \`moment\`/\`moment-timezone\` dependency or import was found. This likely relies on core-provided Moment.${usageLocationsText} Please declare and import your own dependency.`
     ));
   }

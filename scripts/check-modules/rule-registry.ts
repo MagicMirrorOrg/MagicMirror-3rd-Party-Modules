@@ -1,7 +1,7 @@
 import { WORKFLOW_VERSION_POLICY } from "./workflow-version-policy.ts";
 
 type RuleSeverity = "info" | "warning" | "error";
-type RuleCategory = "Deprecated" | "Error" | "Outdated" | "Typo" | "Recommendation";
+type RuleCategory = "Deprecated" | "Error" | "Information" | "Outdated" | "Typo" | "Recommendation" | "Warning";
 type RuleScope = "text" | "package-json" | "package-lock" | "module-structure" | "module-analysis";
 
 interface RuleCategoryInfo {
@@ -53,6 +53,11 @@ const RULE_CATEGORY_METADATA: Readonly<Record<RuleCategory, RuleCategoryInfo>> =
     description: "A concrete issue that is expected to prevent the module from working correctly.",
     defaultSeverity: "error"
   }),
+  Information: Object.freeze({
+    title: "Information",
+    description: "Useful operational information that does not require an immediate change.",
+    defaultSeverity: "info"
+  }),
   Outdated: Object.freeze({
     title: "Outdated guidance",
     description:
@@ -68,6 +73,11 @@ const RULE_CATEGORY_METADATA: Readonly<Record<RuleCategory, RuleCategoryInfo>> =
     title: "Modernization hint",
     description: "Suggestions that improve quality of life but are not mandatory.",
     defaultSeverity: "info"
+  }),
+  Warning: Object.freeze({
+    title: "Warning",
+    description: "A concrete warning that should be reviewed before publishing or releasing.",
+    defaultSeverity: "warning"
   })
 });
 
@@ -473,6 +483,358 @@ const RULE_DEFINITIONS: RuleDefinition[] = [
     patterns: ["stylelint-config-prettier"],
     category: "Deprecated",
     description: "Remove `stylelint-config-prettier` in modern Stylelint setups."
+  },
+  {
+    id: "size-recommend-large-file",
+    scope: "module-analysis",
+    patterns: ["file is unusually large"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Keep generated or unusually large files out of the module repository."
+  },
+  {
+    id: "size-recommend-large-repository",
+    scope: "module-analysis",
+    patterns: ["repository is larger than 10 MiB"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Reduce non-media repository contents or exclude generated files."
+  },
+  {
+    id: "size-warning-very-large-repository",
+    scope: "module-analysis",
+    patterns: ["repository is larger than 25 MiB"],
+    category: "Warning",
+    description: "Reduce non-media repository contents or exclude generated files."
+  },
+  {
+    id: "lint-recommend-migrate-eslintignore",
+    scope: "module-analysis",
+    patterns: [".eslintignore"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Move `.eslintignore` patterns to the `ignores` property of the ESLint flat configuration."
+  },
+  {
+    id: "lint-recommend-stylelint-prettier",
+    scope: "module-analysis",
+    patterns: ["prettier/prettier"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Use `stylelint-prettier/recommended` for a cleaner Stylelint configuration."
+  },
+  {
+    id: "lint-recommend-eslint-dependency",
+    scope: "package-json",
+    patterns: ["ESLint dependency"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Declare ESLint when an ESLint flat configuration is present."
+  },
+  {
+    id: "lint-recommend-lint-script",
+    scope: "package-json",
+    patterns: ["lint script"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Add a lint script to package.json."
+  },
+  {
+    id: "lint-recommend-eslint-script",
+    scope: "package-json",
+    patterns: ["lint script invoking ESLint"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Use ESLint from the package lint script."
+  },
+  {
+    id: "json-error-invalid-file",
+    scope: "module-analysis",
+    patterns: ["invalid JSON file"],
+    category: "Error",
+    description: "Fix invalid JSON in package.json or package-lock.json."
+  },
+  {
+    id: "lint-recommend-define-config",
+    scope: "module-analysis",
+    patterns: ["defineConfig"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Use `defineConfig` in the ESLint flat configuration."
+  },
+  {
+    id: "readme-recommend-update-section",
+    scope: "module-analysis",
+    patterns: ["README update section"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Document how users update the module."
+  },
+  {
+    id: "readme-recommend-install-section",
+    scope: "module-analysis",
+    patterns: ["README install section"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Document how users install the module."
+  },
+  {
+    id: "readme-recommend-remove-modules-array",
+    scope: "module-analysis",
+    patterns: ["README modules array"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Remove unnecessary MagicMirror modules arrays from README examples."
+  },
+  {
+    id: "readme-recommend-config-example",
+    scope: "module-analysis",
+    patterns: ["README config example"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Include a complete module configuration example."
+  },
+  {
+    id: "readme-recommend-trailing-comma",
+    scope: "module-analysis",
+    patterns: ["README config trailing comma"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "End the configuration object with a trailing comma."
+  },
+  {
+    id: "readme-recommend-clone-instructions",
+    scope: "module-analysis",
+    patterns: ["README clone instructions"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Document cloning the module into the MagicMirror modules directory."
+  },
+  {
+    id: "readme-recommend-valid-clone-url",
+    scope: "module-analysis",
+    patterns: ["README clone URL"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Use the canonical repository URL in clone instructions."
+  },
+  {
+    id: "structure-warning-license-file",
+    scope: "module-structure",
+    patterns: ["missing LICENSE"],
+    category: "Warning",
+    description: "Include a LICENSE file."
+  },
+  {
+    id: "structure-recommend-changelog",
+    scope: "module-structure",
+    patterns: ["missing CHANGELOG"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Include a changelog for notable module changes."
+  },
+  {
+    id: "structure-recommend-code-of-conduct",
+    scope: "module-structure",
+    patterns: ["missing CODE_OF_CONDUCT"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Include a code of conduct."
+  },
+  {
+    id: "structure-recommend-dependabot",
+    scope: "module-structure",
+    patterns: ["missing dependabot config"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Configure Dependabot for automated dependency updates."
+  },
+  {
+    id: "lint-recommend-flat-config",
+    scope: "module-analysis",
+    patterns: ["legacy eslintrc"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Migrate the legacy ESLint configuration to flat config."
+  },
+  {
+    id: "lint-recommend-config",
+    scope: "module-structure",
+    patterns: ["missing linter config"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Configure ESLint, XO, or Biome."
+  },
+  {
+    id: "structure-warning-node-modules",
+    scope: "module-structure",
+    patterns: ["committed node_modules"],
+    category: "Warning",
+    description: "Exclude node_modules from version control."
+  },
+  {
+    id: "dependency-recommend-module-owned-moment",
+    scope: "module-analysis",
+    patterns: ["core-provided Moment"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Declare and import a module-owned Moment dependency."
+  },
+  {
+    id: "schema-recommend-config-schema",
+    scope: "module-structure",
+    patterns: ["missing config.schema.json"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Add config.schema.json for validation and editor support."
+  },
+  {
+    id: "schema-warning-read-error",
+    scope: "module-analysis",
+    patterns: ["config schema read error"],
+    category: "Warning",
+    description: "Make config.schema.json readable."
+  },
+  {
+    id: "schema-warning-invalid-schema",
+    scope: "module-analysis",
+    patterns: ["invalid config schema"],
+    category: "Warning",
+    description: "Make config.schema.json a valid JSON schema."
+  },
+  {
+    id: "integration-information-dependency-updates",
+    scope: "module-analysis",
+    patterns: ["npm-check-updates"],
+    category: "Information",
+    description: "Review dependency updates reported by npm-check-updates."
+  },
+  {
+    id: "integration-warning-deprecated-dependencies",
+    scope: "module-analysis",
+    patterns: ["npm-deprecated-check"],
+    category: "Warning",
+    description: "Review deprecated dependencies reported by npm-deprecated-check."
+  },
+  {
+    id: "repo-warning-issues-disabled",
+    scope: "module-analysis",
+    patterns: ["GitHub issues disabled"],
+    category: "Warning",
+    description: "Enable repository issues so users can report problems."
+  },
+  {
+    id: "repo-warning-archived",
+    scope: "module-analysis",
+    patterns: ["archived repository"],
+    category: "Warning",
+    description: "Restore the repository if the module is still actively maintained."
+  },
+  {
+    id: "repo-warning-no-watchers",
+    scope: "module-analysis",
+    patterns: ["zero GitHub watchers"],
+    category: "Warning",
+    description: "Review whether maintainer notifications may be missed."
+  },
+  {
+    id: "pipeline-error-files-unreadable",
+    scope: "module-analysis",
+    patterns: ["module files unreadable"],
+    category: "Error",
+    description: "Read the checked-out module files before analysis."
+  },
+  {
+    id: "pipeline-error-analysis-failed",
+    scope: "module-analysis",
+    patterns: ["module analysis failed"],
+    category: "Error",
+    description: "Resolve the module analysis runtime failure."
+  },
+  {
+    id: "image-warning-missing",
+    scope: "module-analysis",
+    patterns: ["missing module image"],
+    category: "Warning",
+    description: "Add an image or screenshot that can represent the module."
+  },
+  {
+    id: "image-error-processing-failed",
+    scope: "module-analysis",
+    patterns: ["image processing failed"],
+    category: "Error",
+    description: "Make the module image readable and processable."
+  },
+  {
+    id: "image-error-directory-unreadable",
+    scope: "module-analysis",
+    patterns: ["image directory unreadable"],
+    category: "Error",
+    description: "Make the module directory readable during image processing."
+  },
+  {
+    id: "pkg-warning-duplicate-keywords",
+    scope: "package-json",
+    patterns: ["duplicate package keywords"],
+    category: "Warning",
+    description: "Remove duplicate package.json keywords."
+  },
+  {
+    id: "pkg-recommend-smart-home-keyword",
+    scope: "package-json",
+    patterns: ["smarthome keyword"],
+    category: "Recommendation",
+    severity: "warning",
+    description: "Use the canonical `smart home` keyword."
+  },
+  {
+    id: "pkg-warning-nonspecific-keywords",
+    scope: "package-json",
+    patterns: ["non-specific package keywords"],
+    category: "Warning",
+    description: "Add meaningful package keywords."
+  },
+  {
+    id: "pkg-warning-package-normalization",
+    scope: "package-json",
+    patterns: ["package normalization warning"],
+    category: "Warning",
+    description: "Review warnings from package.json normalization."
+  },
+  {
+    id: "pkg-warning-missing-keywords",
+    scope: "package-json",
+    patterns: ["missing package keywords"],
+    category: "Warning",
+    description: "Add package.json keywords."
+  },
+  {
+    id: "pkg-warning-license-mismatch",
+    scope: "package-json",
+    patterns: ["package and repository license mismatch"],
+    category: "Warning",
+    description: "Align package.json and repository license declarations."
+  },
+  {
+    id: "pkg-warning-missing-manifest",
+    scope: "package-json",
+    patterns: ["missing package.json"],
+    category: "Warning",
+    description: "Add package.json for module metadata."
+  },
+  {
+    id: "pkg-error-manifest-read-failed",
+    scope: "package-json",
+    patterns: ["package.json read error"],
+    category: "Error",
+    description: "Make package.json valid and readable."
+  },
+  {
+    id: "pkg-warning-incompatible-license",
+    scope: "package-json",
+    patterns: ["incompatible package license"],
+    category: "Warning",
+    description: "Use a compatible package or repository license so catalogue images can be published."
   },
   {
     id: "lock-deprecated-v1",

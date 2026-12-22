@@ -11,7 +11,9 @@ describe("repository status issues", () => {
     });
 
     assert.deepStrictEqual(issues, [{
+      category: "Warning",
       message: "This GitHub repository is archived and read-only. It may no longer receive fixes or updates.",
+      ruleId: "repo-warning-archived",
       severity: "warning"
     }]);
   });
@@ -36,7 +38,7 @@ describe("repository status issues", () => {
       category: "Recommendation",
       message: "The repository's default branch is still named `master`. Consider renaming it to `main`.",
       ruleId: "repo-recommend-default-branch-master",
-      severity: "warning"
+      severity: "info"
     }]);
   });
 
