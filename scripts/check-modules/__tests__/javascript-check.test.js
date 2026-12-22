@@ -3,6 +3,7 @@ import { Linter } from "eslint";
 import { WORKFLOW_VERSION_POLICY } from "../workflow-version-policy.ts";
 import { analyzeModule } from "../module-analyzer.ts";
 import assert from "node:assert/strict";
+import { collectRuleSummaries } from "../result-markdown.ts";
 import eslintConfig from "../../../eslint.testconfig.js";
 import { formatIssues } from "../issue.ts";
 import { getRuleById } from "../rule-registry.ts";
@@ -201,21 +202,30 @@ test("Node protocol checks preserve the plugin autofix without changing unrelate
   assert.deepEqual(checkJavaScript(result.output, "client.js"), []);
 });
 
-test("worker ESLint groups Node protocol findings with general issues", async (context) => {
+test("worker ESLint reports Node protocol findings under their catalogue IDs", async (context) => {
   const root = await mkdtemp(join(tmpdir(), "node-protocol-test-"));
   context.after(() => rm(root, { recursive: true, force: true }));
   const codePath = join(root, "node_helper.js");
   const readmePath = join(root, "README.md");
-  await writeFile(codePath, "require('http'); require('https');\n");
+  await writeFile(codePath, "const unused = 1; require('http'); require('https');\n");
   await writeFile(readmePath, "require('http'); require('https');\n");
-  const issues = formatIssues(await runEslintCheck(root));
-  assert.equal(issues.length, 2);
-  assert.ok(issues.every((issue) => issue.startsWith("ESLint: node_helper.js: Line 1")));
-  assert.ok(issues.every((issue) => issue.includes("scoped import")));
-  assert.ok(issues.every((issue) => issue.includes("rule: eslintN/prefer-node-protocol")));
+  const issues = await runEslintCheck(root);
+  const requiredOnly = await runEslintCheck(root, false);
+  assert.ok(issues.some((issue) => issue.ruleId === "no-unused-vars"));
+  assert.deepEqual(issues.filter((issue) => issue.category !== "ESLint"), requiredOnly);
+  assert.deepEqual(requiredOnly.map(({ ruleId, category, severity }) => ({ ruleId, category, severity })), [
+    { ruleId: "text-recommend-http-module", category: "Recommendation", severity: "info" },
+    { ruleId: "text-recommend-https-module", category: "Recommendation", severity: "info" }
+  ]);
+  assert.ok(requiredOnly.every((issue) => issue.message.startsWith("In `node_helper.js:1:") && issue.message.includes("scoped import")));
 
-  const requiredOnly = formatIssues(await runEslintCheck(root, false));
-  assert.deepEqual(requiredOnly, []);
+  const summaries = collectRuleSummaries([{ name: "MMM-Test", maintainer: "example", issues }]);
+  for (const ruleId of ["text-recommend-http-module", "text-recommend-https-module"]) {
+    const summary = summaries.find((item) => item.ruleId === ruleId);
+    assert.equal(summary?.findingCount, 1);
+    assert.equal(summary?.moduleCount, 1);
+  }
+  assert.equal(summaries.some((item) => item.ruleId === "eslintN/prefer-node-protocol"), false);
 });
 
 test("worker ESLint allows the Module shim assignment only in node_helper.js", async (context) => {

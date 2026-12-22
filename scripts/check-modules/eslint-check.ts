@@ -41,7 +41,7 @@ export async function runEslintCheck(moduleDir: string, includeGeneralChecks = t
           }));
         }
       }
-      else if (message.ruleId?.startsWith("magicmirror/")) {
+      else if (message.ruleId?.startsWith("magicmirror/") || message.ruleId === "eslintN/prefer-node-protocol") {
         const rule = message.messageId ? getRuleById(message.messageId) : null;
         if (rule) {
           issues.push(createIssue(rule.category, `${location} ${message.message}`, {
