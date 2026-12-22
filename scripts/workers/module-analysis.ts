@@ -13,7 +13,11 @@ function getModuleFiles(directory: string, baseDirectory = directory, files: str
       const fullPath = path.join(directory, entry.name);
       const relativePath = path.relative(baseDirectory, fullPath);
       const pathSegments = relativePath.split(path.sep);
-      if (pathSegments.includes(".git") || pathSegments.includes("node_modules")) {
+      if (pathSegments.includes(".git")) {
+        continue;
+      }
+      if (entry.isDirectory() && entry.name === "node_modules") {
+        files.push(fullPath);
         continue;
       }
       if (entry.isDirectory()) {

@@ -229,6 +229,8 @@ export async function analyzeModule(
   let hasOwnMomentDependency = false;
   const momentUsageFiles = new Set<string>();
 
+  const hasNodeModules = files.some((filePath) => filePath.split("/").includes("node_modules"));
+
   // Filter out files in node_modules and .git directories.
   // Use path segments instead of substring matching so ".github" files are not excluded.
   const relevantFiles = files.filter(
@@ -562,8 +564,8 @@ export async function analyzeModule(
     }
   }
 
-  // Check for node_modules in directory list (not files)
-  if (relevantFiles.some((f) => f.endsWith("/node_modules"))) {
+  // The worker preserves node_modules as a directory marker without scanning its contents.
+  if (hasNodeModules) {
     issues.push(createRuleIssue(
       "structure-warning-node-modules",
       "Found directory `node_modules`. This shouldn't be uploaded. Add `node_modules/`to `.gitignore`."
