@@ -123,9 +123,10 @@ function main() {
   console.log("=".repeat(60));
   console.log("Action required:");
   console.log("1. Review the skipped modules list above");
-  console.log("2. Check if repositories were deleted, renamed, or made private");
-  console.log("3. Update the wiki to remove invalid entries or fix URLs");
-  console.log(`4. Check ${SKIPPED_MODULES_PATH} for full details`);
+  console.log("2. Resolve temporary network or access errors, and fix renamed repository URLs");
+  console.log("3. For each permanently unavailable repository, check for an active fork. If one exists, update the module entry to use it.");
+  console.log("4. Otherwise, move the module to the Outdated Modules section and mark it as Abandoned.");
+  console.log(`5. Check ${SKIPPED_MODULES_PATH} for full details`);
   console.log("=".repeat(60));
   console.log("");
 
