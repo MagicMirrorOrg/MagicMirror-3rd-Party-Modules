@@ -123,7 +123,9 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: website-data
-          path: website/data/skipped_modules.json
+          path: |
+            website/data/skipped_modules.json
+            website/data/modules.json
           retention-days: 1
           if-no-files-found: warn
       - name: Save repository API cache
@@ -170,3 +172,27 @@ jobs:
           name: skipped-modules-report
           path: website/data/skipped_modules.json
           retention-days: 30
+
+  validate-archived-modules:
+    needs: build
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    if: always()
+
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v7
+
+      - name: Use Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+
+      - name: Download pipeline data
+        uses: actions/download-artifact@v8
+        with:
+          name: website-data
+          path: website/data
+
+      - name: Validate archived modules are marked outdated
+        run: node scripts/validate-archived-modules.ts

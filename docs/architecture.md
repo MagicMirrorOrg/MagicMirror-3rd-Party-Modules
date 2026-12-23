@@ -77,6 +77,10 @@ The pipeline implements intelligent caching and skip logic to avoid redundant wo
 
 Scheduled and manual container builds set `FORCE_REFRESH=true` so a cached commit timestamp cannot hide module updates. The previous catalogue remains available as a fallback if requests fail. Push test builds still use the API cache. The analysis cache remains enabled for all of these builds.
 
+After the container is built and pushed, separate validation jobs report skipped
+modules and archived repositories that are not marked outdated. Either job can
+fail the workflow without preventing publication of the container image.
+
 ---
 
 No persisted intermediate stage boundary remains. Stage handoffs are fully in-memory.
