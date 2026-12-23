@@ -599,14 +599,6 @@ const RULE_DEFINITIONS: RuleDefinition[] = [
     description: "Include a changelog for notable module changes."
   },
   {
-    id: "structure-recommend-code-of-conduct",
-    scope: "module-structure",
-    patterns: ["missing CODE_OF_CONDUCT"],
-    category: "Recommendation",
-    severity: "warning",
-    description: "Include a code of conduct."
-  },
-  {
     id: "structure-recommend-dependabot",
     scope: "module-structure",
     patterns: ["missing dependabot config"],

@@ -19,7 +19,6 @@ interface AnalysisResult {
 }
 
 interface ModuleCheckExceptions {
-  skipCodeOfConductCheck?: boolean;
   skipDependabotCheck?: boolean;
   skipEslintChecks?: boolean;
   skipReadmeChecks?: boolean;
@@ -27,7 +26,7 @@ interface ModuleCheckExceptions {
 
 const MODULE_CHECK_EXCEPTIONS: Record<string, ModuleCheckExceptions> = {
   // mmpm is a standalone management tool, not a classic MM module runtime package.
-  // Some mirror-module README/community checks are not meaningful for it.
+  // Some mirror-module README checks are not meaningful for it.
   "Bee-Mar/mmpm": {
     skipReadmeChecks: true,
     skipDependabotCheck: true,
@@ -535,13 +534,6 @@ export async function analyzeModule(
     issues.push(createRuleIssue(
       "structure-recommend-changelog",
       "There is no CHANGELOG file. It is recommended to add one ([example CHANGELOG file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CHANGELOG.md))."
-    ));
-  }
-
-  if (!moduleExceptions.skipCodeOfConductCheck && !filenames.has("CODE_OF_CONDUCT") && !filenames.has("CODE_OF_CONDUCT.MD")) {
-    issues.push(createRuleIssue(
-      "structure-recommend-code-of-conduct",
-      "There is no CODE_OF_CONDUCT file. It is recommended to add one ([example CODE_OF_CONDUCT file](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst/blob/main/CODE_OF_CONDUCT.md))."
     ));
   }
 

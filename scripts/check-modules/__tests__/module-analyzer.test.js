@@ -44,7 +44,6 @@ async function createTempModule () {
     join(root, "CHANGELOG.md"),
     "XMLHttpRequest\nnpm run\ngit checkout\n"
   );
-  await fsPromises.writeFile(join(root, "CODE_OF_CONDUCT.md"), "code of conduct");
   await fsPromises.writeFile(join(root, "LICENSE.md"), "license");
   await fsPromises.writeFile(join(root, "eslint.config.mjs"), "export default [];\n");
   await fsPromises.writeFile(
@@ -147,7 +146,6 @@ test("analyzer keeps .github files and applies only lockfile-specific package-lo
   const files = [
     join(moduleRoot, "README.md"),
     join(moduleRoot, "CHANGELOG.md"),
-    join(moduleRoot, "CODE_OF_CONDUCT.md"),
     join(moduleRoot, "LICENSE.md"),
     join(moduleRoot, "eslint.config.mjs"),
     join(moduleRoot, "package.json"),
@@ -212,7 +210,6 @@ test("analyzer accepts valid git clone commands with flags", async () => {
     ].join("\n")
   );
   await fsPromises.writeFile(join(moduleRoot, "CHANGELOG.md"), "changelog\n");
-  await fsPromises.writeFile(join(moduleRoot, "CODE_OF_CONDUCT.md"), "code of conduct\n");
   await fsPromises.writeFile(join(moduleRoot, "LICENSE.md"), "MIT\n");
   await fsPromises.writeFile(
     join(moduleRoot, "package.json"),
@@ -225,7 +222,6 @@ test("analyzer accepts valid git clone commands with flags", async () => {
   const files = [
     join(moduleRoot, "README.md"),
     join(moduleRoot, "CHANGELOG.md"),
-    join(moduleRoot, "CODE_OF_CONDUCT.md"),
     join(moduleRoot, "LICENSE.md"),
     join(moduleRoot, "package.json")
   ];
@@ -268,7 +264,7 @@ test("analyzer applies classic-module exceptions for mmpm", async () => {
 
   const issues = formatIssues(result.issues);
   assert.equal(issues.some((issue) => issue.includes("README seems not to have an update section")), false);
-  assert.equal(issues.some((issue) => issue.includes("There is no CODE_OF_CONDUCT file")), true);
+  assert.equal(issues.some((issue) => issue.includes("CODE_OF_CONDUCT")), false);
   assert.equal(issues.some((issue) => issue.includes("There is no dependabot configuration file")), false);
   assert.equal(issues.some((issue) => issue.includes("No linter configuration was found")), false);
 });
@@ -278,7 +274,6 @@ test("analyzer accepts biome config as linting setup", async () => {
 
   await fsPromises.writeFile(join(moduleRoot, "README.md"), "# MMM-Biome-Test\n");
   await fsPromises.writeFile(join(moduleRoot, "CHANGELOG.md"), "changelog\n");
-  await fsPromises.writeFile(join(moduleRoot, "CODE_OF_CONDUCT.md"), "code of conduct\n");
   await fsPromises.writeFile(join(moduleRoot, "LICENSE.md"), "MIT\n");
   await fsPromises.writeFile(join(moduleRoot, "biome.jsonc"), "{\n  \"linter\": { \"enabled\": true }\n}\n");
   await fsPromises.writeFile(
@@ -292,7 +287,6 @@ test("analyzer accepts biome config as linting setup", async () => {
   const files = [
     join(moduleRoot, "README.md"),
     join(moduleRoot, "CHANGELOG.md"),
-    join(moduleRoot, "CODE_OF_CONDUCT.md"),
     join(moduleRoot, "LICENSE.md"),
     join(moduleRoot, "biome.jsonc"),
     join(moduleRoot, "package.json")
@@ -326,7 +320,6 @@ test("analyzer accepts XO configuration", async (context) => {
   const files = [
     join(moduleRoot, "README.md"),
     join(moduleRoot, "CHANGELOG.md"),
-    join(moduleRoot, "CODE_OF_CONDUCT.md"),
     join(moduleRoot, "LICENSE.md"),
     join(moduleRoot, "xo.config.js"),
     join(moduleRoot, "package.json")
