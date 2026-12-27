@@ -281,6 +281,7 @@ export async function analyzeModule(
   const hasOldEslintrc = filenames.has(".ESLINTRC") || filenames.has(".ESLINTRC.JSON") || filenames.has(".ESLINTRC.JS") || filenames.has(".ESLINTRC.CJS") || filenames.has(".ESLINTRC.YML") || filenames.has(".ESLINTRC.YAML");
   const hasNewEslint = filenames.has("ESLINT.CONFIG.JS") || filenames.has("ESLINT.CONFIG.MJS") || filenames.has("ESLINT.CONFIG.CJS");
   const hasBiome = filenames.has("BIOME.JSON") || filenames.has("BIOME.JSONC");
+  const hasOxlint = filenames.has(".OXLINTRC.JSON") || filenames.has(".OXLINTRC.JSONC");
   const hasXo = filenames.has("XO.CONFIG.JS") || filenames.has("XO.CONFIG.MJS") || filenames.has("XO.CONFIG.CJS") || filenames.has("XO.CONFIG.TS");
   const checkEslintSetup = !moduleExceptions.skipEslintChecks && !hasOldEslintrc && hasNewEslint;
 
@@ -548,10 +549,10 @@ export async function analyzeModule(
   if (!moduleExceptions.skipEslintChecks) {
     if (hasOldEslintrc) {
       issues.push(createRuleIssue("lint-recommend-flat-config", "Replace eslintrc by new flat config."));
-    } else if (!hasNewEslint && !hasBiome && !hasXo) {
+    } else if (!hasNewEslint && !hasBiome && !hasOxlint && !hasXo) {
       issues.push(createRuleIssue(
         "lint-recommend-config",
-        "No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md))."
+        "No linter configuration was found. A linter is very helpful, it is worth using one even for small projects. You can use ESLint, XO, Oxlint, or Biome ([ESLint guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/eslint.md), [Biome guide](https://github.com/MagicMirrorOrg/MagicMirror-3rd-Party-Modules/blob/main/guides/biome.md))."
       ));
     }
   }

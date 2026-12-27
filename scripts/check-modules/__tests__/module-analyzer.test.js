@@ -269,6 +269,40 @@ test("analyzer applies classic-module exceptions for mmpm", async () => {
   assert.equal(issues.some((issue) => issue.includes("No linter configuration was found")), false);
 });
 
+test("analyzer accepts oxlint config as linting setup", async () => {
+  const moduleRoot = await fsPromises.mkdtemp(join(tmpdir(), "module-analyzer-oxlint-test-"));
+
+  await fsPromises.writeFile(join(moduleRoot, ".oxlintrc.json"), "{\"ignorePatterns\": [\"dist/**\"]}\n");
+  await fsPromises.writeFile(join(moduleRoot, "README.md"), "# MMM-Oxlint-Test\n");
+  await fsPromises.writeFile(join(moduleRoot, "CHANGELOG.md"), "changelog\n");
+  await fsPromises.writeFile(join(moduleRoot, "LICENSE.md"), "MIT\n");
+  await fsPromises.writeFile(
+    join(moduleRoot, "package.json"),
+    JSON.stringify({
+      name: "mmm-oxlint-test",
+      version: "1.0.0"
+    })
+  );
+
+  const files = [
+    join(moduleRoot, "README.md"),
+    join(moduleRoot, "CHANGELOG.md"),
+    join(moduleRoot, "LICENSE.md"),
+    join(moduleRoot, ".oxlintrc.json"),
+    join(moduleRoot, "package.json")
+  ];
+
+  const result = await analyzeModule(
+    moduleRoot,
+    "MMM-Oxlint-Test",
+    "https://github.com/example/MMM-Oxlint-Test",
+    files
+  );
+
+  const issues = formatIssues(result.issues);
+  assert.equal(issues.some((issue) => issue.includes("No linter configuration was found")), false);
+});
+
 test("analyzer accepts biome config as linting setup", async () => {
   const moduleRoot = await fsPromises.mkdtemp(join(tmpdir(), "module-analyzer-biome-test-"));
 
