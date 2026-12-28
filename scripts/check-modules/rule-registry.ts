@@ -643,7 +643,7 @@ const RULE_DEFINITIONS: RuleDefinition[] = [
     patterns: ["missing config.schema.json"],
     category: "Recommendation",
     severity: "warning",
-    description: "Add config.schema.json for validation and editor support."
+    description: "Add config.schema.json for typed configuration controls and help text."
   },
   {
     id: "schema-warning-read-error",

@@ -42,7 +42,7 @@ test("recommends a missing config schema only below the issue budget", async (co
 
   assert.deepEqual(await checkConfigSchema(moduleDir, 3), [{
     category: "Recommendation",
-    message: "Add a `config.schema.json` to provide configuration validation and editor support.",
+    message: "Add a `config.schema.json` to describe option types, allowed values, defaults, and help text for tools such as MMM-Remote-Control and MMM-ConfigEditor.",
     ruleId: "schema-recommend-config-schema",
     severity: "warning"
   }]);

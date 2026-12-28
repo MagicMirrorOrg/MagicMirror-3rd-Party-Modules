@@ -25,7 +25,7 @@ export async function checkConfigSchema(moduleDir: string, previousIssueCount: n
   catch (error) {
     if (error && typeof error === "object" && "code" in error && error.code === "ENOENT") {
       return shouldRecommendMissingConfigSchema(previousIssueCount)
-        ? [createRuleIssue("schema-recommend-config-schema", "Add a `config.schema.json` to provide configuration validation and editor support.")]
+        ? [createRuleIssue("schema-recommend-config-schema", "Add a `config.schema.json` to describe option types, allowed values, defaults, and help text for tools such as MMM-Remote-Control and MMM-ConfigEditor.")]
         : [];
     }
     return [createRuleIssue("schema-warning-read-error", `Could not read config.schema.json: ${getCompactErrorMessage(error)}`)];
