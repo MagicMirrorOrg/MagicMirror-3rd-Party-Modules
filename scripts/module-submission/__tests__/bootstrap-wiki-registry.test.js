@@ -23,6 +23,7 @@ describe("wiki registry bootstrap", () => {
 
     assert.deepEqual(await bootstrapWikiRegistry({ markdown: firstWiki, registryRoot }), {
       created: 2,
+      duplicates: [],
       removed: 0,
       unchanged: 0,
       updated: 0
@@ -39,6 +40,7 @@ describe("wiki registry bootstrap", () => {
 
     assert.deepEqual(await bootstrapWikiRegistry({ markdown: firstWiki, registryRoot }), {
       created: 0,
+      duplicates: [],
       removed: 0,
       unchanged: 2,
       updated: 0
@@ -55,6 +57,7 @@ describe("wiki registry bootstrap", () => {
 
     assert.deepEqual(await bootstrapWikiRegistry({ markdown: updatedWiki, registryRoot }), {
       created: 0,
+      duplicates: [],
       removed: 1,
       unchanged: 0,
       updated: 1
@@ -65,18 +68,37 @@ describe("wiki registry bootstrap", () => {
     await assert.rejects(readFile(join(registryRoot, "gitlab.com", "example", "MMM-Two.json"), "utf8"), { code: "ENOENT" });
   });
 
-  it("rejects duplicate wiki URLs instead of overwriting the same registry file", async (context) => {
+  it("keeps the first wiki entry and reports duplicate repository URLs", async (context) => {
     const registryRoot = await createRegistryRoot(context);
     const duplicateWiki = `
 ### Utilities
 | [MMM-One](https://github.com/example/MMM-One) | Example | First module |
-| [MMM-One Again](https://github.com/example/MMM-One) | Example | Duplicate module |
+| [MMM-One Again](https://github.com/EXAMPLE/mmm-one) | Other example | Duplicate module |
 `;
 
-    await assert.rejects(
-      bootstrapWikiRegistry({ markdown: duplicateWiki, registryRoot }),
-      /Duplicate Wiki repository URL/u
-    );
+    const reportRoot = await createRegistryRoot(context);
+    const duplicatesPath = join(reportRoot, "registry_duplicates.json");
+    const result = await bootstrapWikiRegistry({ duplicatesPath, markdown: duplicateWiki, registryRoot });
+    assert.deepEqual(result.duplicates, [{
+      duplicate: {
+        category: "Utilities",
+        description: "Duplicate module",
+        maintainer: "Other example",
+        name: "MMM-One Again",
+        url: "https://github.com/EXAMPLE/mmm-one"
+      },
+      kept: {
+        category: "Utilities",
+        description: "First module",
+        maintainer: "Example",
+        name: "MMM-One",
+        url: "https://github.com/example/MMM-One"
+      },
+      url: "https://github.com/example/mmm-one"
+    }]);
+    const entry = JSON.parse(await readFile(join(registryRoot, "github.com", "example", "MMM-One.json"), "utf8"));
+    assert.equal(entry.name, "MMM-One");
+    assert.deepEqual(JSON.parse(await readFile(duplicatesPath, "utf8")), result.duplicates);
   });
 
   it("allows duplicate module names for different repositories", async (context) => {

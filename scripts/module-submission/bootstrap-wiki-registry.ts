@@ -13,16 +13,25 @@ const WIKI_URL = "https://raw.githubusercontent.com/wiki/MagicMirrorOrg/MagicMir
 const currentDir = dirname(fileURLToPath(import.meta.url));
 const projectRoot = resolve(currentDir, "../..");
 const defaultRegistryRoot = resolve(projectRoot, "module-submissions/registry");
+const defaultDuplicatesPath = resolve(projectRoot, "website/data/registry_duplicates.json");
 const schemaPath = resolve(projectRoot, "module-submissions/registry.schema.json");
 
 interface BootstrapOptions {
+  duplicatesPath?: string | null;
   markdown?: string;
   prune?: boolean;
   registryRoot?: string;
 }
 
+export interface RegistryDuplicate {
+  duplicate: RegistryModule;
+  kept: RegistryModule;
+  url: string;
+}
+
 interface BootstrapResult {
   created: number;
+  duplicates: RegistryDuplicate[];
   removed: number;
   unchanged: number;
   updated: number;
@@ -95,9 +104,10 @@ async function readExisting(filePath: string): Promise<string | null> {
 }
 
 export async function bootstrapWikiRegistry({
+  registryRoot = defaultRegistryRoot,
+  duplicatesPath = registryRoot === defaultRegistryRoot ? defaultDuplicatesPath : null,
   markdown,
-  prune = !process.env.WIKI_FILE,
-  registryRoot = defaultRegistryRoot
+  prune = !process.env.WIKI_FILE
 }: BootstrapOptions = {}): Promise<BootstrapResult> {
   const source = markdown ?? await fetchWikiMarkdown();
   const { modules, issues } = parseModuleList(source);
@@ -107,12 +117,18 @@ export async function bootstrapWikiRegistry({
 
   const desiredFiles = new Map<string, string>();
   const desiredEntries: { filePath: string; module: RegistryModule }[] = [];
+  const modulesByUrl = new Map<string, RegistryModule>();
+  const duplicates: RegistryDuplicate[] = [];
   for (const parsedModule of modules) {
     const module = toRegistryModule(parsedModule);
-    const filePath = registryPath(registryRoot, module);
-    if (desiredFiles.has(filePath)) {
-      throw new Error(`Duplicate Wiki repository URL: ${module.url}`);
+    const normalizedUrl = module.url.toLowerCase();
+    const kept = modulesByUrl.get(normalizedUrl);
+    if (kept) {
+      duplicates.push({ duplicate: module, kept, url: normalizedUrl });
+      continue;
     }
+    const filePath = registryPath(registryRoot, module);
+    modulesByUrl.set(normalizedUrl, module);
     desiredFiles.set(filePath, `${JSON.stringify(module, null, 2)}\n`);
     desiredEntries.push({ filePath, module });
   }
@@ -152,10 +168,14 @@ export async function bootstrapWikiRegistry({
   }
 
   validateRegistryDirectory(registryRoot);
-  return { created, removed, unchanged, updated };
+  if (duplicatesPath) {
+    await mkdir(dirname(duplicatesPath), { recursive: true });
+    await writeFile(duplicatesPath, `${JSON.stringify(duplicates, null, 2)}\n`, "utf8");
+  }
+  return { created, duplicates, removed, unchanged, updated };
 }
 
 if (import.meta.main) {
   const result = await bootstrapWikiRegistry();
-  console.log(`Wiki registry sync: +${result.created} ~${result.updated} -${result.removed} =${result.unchanged}`);
+  console.log(`Wiki registry sync: +${result.created} ~${result.updated} -${result.removed} =${result.unchanged}; duplicates=${result.duplicates.length}`);
 }

@@ -109,6 +109,7 @@ jobs:
             cp "$WEBSITE_DATA/$file" "website/data/$file"
           done
           cp "$WEBSITE_DATA/skipped_modules.json" website/data/skipped_modules.json
+          cp "$WEBSITE_DATA/registry_duplicates.json" website/data/registry_duplicates.json
           rm -rf build-output
       - name: Save catalogue
         uses: actions/cache/save@v6
@@ -126,6 +127,7 @@ jobs:
           name: website-data
           path: |
             website/data/skipped_modules.json
+            website/data/registry_duplicates.json
             website/data/modules.json
           retention-days: 1
           if-no-files-found: warn
@@ -172,6 +174,38 @@ jobs:
         with:
           name: skipped-modules-report
           path: website/data/skipped_modules.json
+          retention-days: 30
+
+  validate-registry-duplicates:
+    needs: build
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    if: always()
+
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v7
+
+      - name: Use Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+
+      - name: Download pipeline data
+        uses: actions/download-artifact@v8
+        with:
+          name: website-data
+          path: website/data
+
+      - name: Validate no registry duplicates were reported
+        run: node scripts/validate-registry-duplicates.ts
+
+      - name: Upload duplicate registry report (if validation failed)
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: registry-duplicates-report
+          path: website/data/registry_duplicates.json
           retention-days: 30
 
   validate-archived-modules:
